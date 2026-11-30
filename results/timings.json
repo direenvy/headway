@@ -3,159 +3,159 @@
   {
    "origin": "2025-11-01",
    "train_rows": 207130,
-   "fit_seconds": 12.0,
-   "seconds": 14.2
+   "fit_seconds": 8.0,
+   "seconds": 9.5
   },
   {
    "origin": "2025-11-15",
    "train_rows": 209482,
-   "fit_seconds": 13.7,
-   "seconds": 16.0
+   "fit_seconds": 7.9,
+   "seconds": 9.3
   },
   {
    "origin": "2025-11-29",
    "train_rows": 211834,
-   "fit_seconds": 12.2,
-   "seconds": 14.4
+   "fit_seconds": 7.9,
+   "seconds": 9.3
   },
   {
    "origin": "2025-12-13",
    "train_rows": 214186,
-   "fit_seconds": 12.5,
-   "seconds": 14.7
+   "fit_seconds": 8.0,
+   "seconds": 9.4
   },
   {
    "origin": "2025-12-27",
    "train_rows": 216538,
-   "fit_seconds": 12.4,
-   "seconds": 14.6
+   "fit_seconds": 8.0,
+   "seconds": 9.4
   },
   {
    "origin": "2026-01-10",
    "train_rows": 218890,
-   "fit_seconds": 14.1,
-   "seconds": 16.3
+   "fit_seconds": 8.1,
+   "seconds": 9.5
   },
   {
    "origin": "2026-01-24",
    "train_rows": 221242,
-   "fit_seconds": 12.9,
-   "seconds": 15.1
+   "fit_seconds": 8.1,
+   "seconds": 9.3
   },
   {
    "origin": "2026-02-07",
    "train_rows": 223594,
-   "fit_seconds": 12.9,
-   "seconds": 15.1
+   "fit_seconds": 8.2,
+   "seconds": 9.6
   },
   {
    "origin": "2026-02-21",
    "train_rows": 225946,
-   "fit_seconds": 12.8,
-   "seconds": 15.0
+   "fit_seconds": 8.1,
+   "seconds": 9.4
   },
   {
    "origin": "2026-03-07",
    "train_rows": 228298,
-   "fit_seconds": 14.7,
-   "seconds": 16.8
+   "fit_seconds": 8.4,
+   "seconds": 9.7
   },
   {
    "origin": "2026-03-21",
    "train_rows": 230650,
-   "fit_seconds": 13.1,
-   "seconds": 15.1
+   "fit_seconds": 8.3,
+   "seconds": 9.6
   },
   {
    "origin": "2026-04-04",
    "train_rows": 233002,
-   "fit_seconds": 13.4,
-   "seconds": 15.4
+   "fit_seconds": 8.6,
+   "seconds": 9.9
   },
   {
    "origin": "2026-04-18",
    "train_rows": 235354,
-   "fit_seconds": 13.5,
-   "seconds": 15.6
+   "fit_seconds": 9.0,
+   "seconds": 10.4
   },
   {
    "origin": "2026-05-02",
    "train_rows": 237706,
-   "fit_seconds": 15.1,
-   "seconds": 17.2
+   "fit_seconds": 8.9,
+   "seconds": 10.3
   },
   {
    "origin": "2026-05-16",
    "train_rows": 240058,
-   "fit_seconds": 13.6,
-   "seconds": 15.6
+   "fit_seconds": 8.7,
+   "seconds": 10.0
   },
   {
    "origin": "2026-05-30",
    "train_rows": 242410,
-   "fit_seconds": 13.7,
-   "seconds": 15.7
+   "fit_seconds": 8.8,
+   "seconds": 10.2
   },
   {
    "origin": "2026-06-13",
    "train_rows": 244762,
-   "fit_seconds": 13.9,
-   "seconds": 16.0
+   "fit_seconds": 8.9,
+   "seconds": 10.3
   },
   {
    "origin": "2026-06-27",
    "train_rows": 247114,
-   "fit_seconds": 15.9,
-   "seconds": 18.1
+   "fit_seconds": 9.1,
+   "seconds": 10.3
   },
   {
    "origin": "2026-07-11",
    "train_rows": 249466,
-   "fit_seconds": 14.1,
-   "seconds": 16.1
+   "fit_seconds": 9.2,
+   "seconds": 10.6
   },
   {
    "origin": "2026-07-25",
    "train_rows": 251818,
-   "fit_seconds": 14.2,
-   "seconds": 16.4
+   "fit_seconds": 9.3,
+   "seconds": 10.8
   },
   {
    "origin": "2026-08-08",
    "train_rows": 254170,
-   "fit_seconds": 15.7,
-   "seconds": 17.8
+   "fit_seconds": 9.1,
+   "seconds": 10.5
   },
   {
    "origin": "2026-08-22",
    "train_rows": 256522,
-   "fit_seconds": 14.3,
-   "seconds": 16.4
+   "fit_seconds": 9.2,
+   "seconds": 10.5
   },
   {
    "origin": "2026-09-05",
    "train_rows": 258874,
-   "fit_seconds": 14.4,
-   "seconds": 16.6
+   "fit_seconds": 9.5,
+   "seconds": 10.8
   },
   {
    "origin": "2026-09-19",
    "train_rows": 261226,
-   "fit_seconds": 14.7,
-   "seconds": 16.8
+   "fit_seconds": 9.5,
+   "seconds": 10.9
   },
   {
    "origin": "2026-10-03",
    "train_rows": 263578,
-   "fit_seconds": 16.2,
-   "seconds": 18.4
+   "fit_seconds": 9.5,
+   "seconds": 10.8
   },
   {
    "origin": "2026-10-17",
    "train_rows": 265930,
-   "fit_seconds": 14.9,
-   "seconds": 17.1
+   "fit_seconds": 9.5,
+   "seconds": 10.9
   }
  ],
- "total_seconds": 421.7
+ "total_seconds": 264.3
 }

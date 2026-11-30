@@ -3,7 +3,7 @@
 "model": "ets",
 "day_type": "holiday",
 "n": 237,
-"mae": 34012.2619,
+"mae": 34012.2736,
 "wape": 0.4392,
 "bias": 0.3383,
 "mase": 3.3611
@@ -12,7 +12,7 @@
 "model": "ets",
 "day_type": "holiday-adjacent",
 "n": 306,
-"mae": 14572.1381,
+"mae": 14572.1493,
 "wape": 0.1351,
 "bias": 0.0169,
 "mase": 1.7981
@@ -21,7 +21,7 @@
 "model": "ets",
 "day_type": "weekday",
 "n": 2690,
-"mae": 8624.6594,
+"mae": 8624.6231,
 "wape": 0.0726,
 "bias": -0.0438,
 "mase": 1.0094
@@ -30,7 +30,7 @@
 "model": "ets",
 "day_type": "weekend",
 "n": 1135,
-"mae": 5768.1851,
+"mae": 5768.169,
 "wape": 0.0746,
 "bias": -0.0006,
 "mase": 0.8259

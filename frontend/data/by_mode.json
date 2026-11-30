@@ -3,10 +3,10 @@
 "mode": "bus_rkl",
 "model": "ets",
 "n": 364,
-"mae": 23381.3526,
+"mae": 23381.0436,
 "wape": 0.1097,
 "bias": -0.0051,
-"mase": 1.5555
+"mase": 1.5554
 },
 {
 "mode": "bus_rkl",
@@ -48,7 +48,7 @@
 "mode": "bus_rpn",
 "model": "ets",
 "n": 364,
-"mae": 2433.5994,
+"mae": 2433.5988,
 "wape": 0.0507,
 "bias": -0.0024,
 "mase": 1.1412
@@ -93,7 +93,7 @@
 "mode": "rail_ets",
 "model": "ets",
 "n": 364,
-"mae": 1987.3575,
+"mae": 1987.4257,
 "wape": 0.1194,
 "bias": 0.0028,
 "mase": 1.7888
@@ -138,7 +138,7 @@
 "mode": "rail_intercity",
 "model": "ets",
 "n": 364,
-"mae": 684.7095,
+"mae": 684.7099,
 "wape": 0.2174,
 "bias": -0.0231,
 "mase": 0.6612
@@ -183,7 +183,7 @@
 "mode": "rail_komuter",
 "model": "ets",
 "n": 364,
-"mae": 2810.6811,
+"mae": 2810.6785,
 "wape": 0.1189,
 "bias": -0.0273,
 "mase": 0.7946
@@ -228,7 +228,7 @@
 "mode": "rail_komuter_utara",
 "model": "ets",
 "n": 364,
-"mae": 1693.3846,
+"mae": 1693.385,
 "wape": 0.0979,
 "bias": -0.0256,
 "mase": 0.8616
@@ -273,7 +273,7 @@
 "mode": "rail_lrt_ampang",
 "model": "ets",
 "n": 364,
-"mae": 18507.3681,
+"mae": 18507.368,
 "wape": 0.0924,
 "bias": -0.0212,
 "mase": 1.2098
@@ -318,7 +318,7 @@
 "mode": "rail_lrt_kj",
 "model": "ets",
 "n": 364,
-"mae": 24666.4693,
+"mae": 24666.4612,
 "wape": 0.1001,
 "bias": -0.0221,
 "mase": 1.1482
@@ -363,7 +363,7 @@
 "mode": "rail_monorail",
 "model": "ets",
 "n": 364,
-"mae": 3857.8386,
+"mae": 3857.8268,
 "wape": 0.0672,
 "bias": 0.0001,
 "mase": 0.9556
@@ -408,7 +408,7 @@
 "mode": "rail_mrt_kajang",
 "model": "ets",
 "n": 364,
-"mae": 20337.0788,
+"mae": 20337.0813,
 "wape": 0.0771,
 "bias": -0.0166,
 "mase": 1.2973
@@ -453,7 +453,7 @@
 "mode": "rail_mrt_pjy",
 "model": "ets",
 "n": 364,
-"mae": 15461.8897,
+"mae": 15461.8498,
 "wape": 0.0952,
 "bias": -0.0226,
 "mase": 1.5696
@@ -498,7 +498,7 @@
 "mode": "rail_tebrau",
 "model": "ets",
 "n": 364,
-"mae": 296.9637,
+"mae": 296.963,
 "wape": 0.0345,
 "bias": -0.0007,
 "mase": 0.7339
