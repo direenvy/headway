@@ -2,91 +2,91 @@
 {
 "model": "ets",
 "outlier": false,
-"n": 4354,
-"mae": 9672.2791,
-"wape": 0.0918,
-"bias": -0.0156,
-"mase": 1.1296
+"n": 4353,
+"mae": 9868.5362,
+"wape": 0.0934,
+"bias": -0.0071,
+"mase": 1.1985
 },
 {
 "model": "ets",
 "outlier": true,
-"n": 14,
-"mae": 11007.2245,
-"wape": 0.7084,
-"bias": -0.7084,
-"mase": 9.8332
+"n": 15,
+"mae": 9959.1203,
+"wape": 0.6708,
+"bias": -0.6567,
+"mase": 9.7915
 },
 {
 "model": "lgbm",
 "outlier": false,
-"n": 4354,
-"mae": 5042.9522,
-"wape": 0.0479,
-"bias": 0.0078,
-"mase": 0.7353
+"n": 4353,
+"mae": 5164.8365,
+"wape": 0.0489,
+"bias": 0.0093,
+"mase": 0.7656
 },
 {
 "model": "lgbm",
 "outlier": true,
-"n": 14,
-"mae": 9924.3567,
-"wape": 0.6387,
-"bias": -0.6369,
-"mase": 9.1408
+"n": 15,
+"mae": 9296.1371,
+"wape": 0.6262,
+"bias": -0.6219,
+"mase": 9.2462
 },
 {
 "model": "lgbm_nohol",
 "outlier": false,
-"n": 4354,
-"mae": 7192.6776,
-"wape": 0.0683,
-"bias": 0.0182,
-"mase": 0.9098
+"n": 4353,
+"mae": 7582.727,
+"wape": 0.0718,
+"bias": 0.02,
+"mase": 0.959
 },
 {
 "model": "lgbm_nohol",
 "outlier": true,
-"n": 14,
-"mae": 10947.087,
-"wape": 0.7045,
-"bias": -0.7045,
-"mase": 9.8361
+"n": 15,
+"mae": 10295.0282,
+"wape": 0.6934,
+"bias": -0.6934,
+"mase": 10.0263
 },
 {
 "model": "seasonal_naive",
 "outlier": false,
-"n": 4354,
-"mae": 10241.8558,
-"wape": 0.0972,
-"bias": -0.0083,
-"mase": 1.2455
+"n": 4353,
+"mae": 10590.9802,
+"wape": 0.1003,
+"bias": -0.0092,
+"mase": 1.3064
 },
 {
 "model": "seasonal_naive",
 "outlier": true,
-"n": 14,
-"mae": 10692.0,
-"wape": 0.6881,
-"bias": -0.6844,
-"mase": 9.6878
+"n": 15,
+"mae": 10200.7333,
+"wape": 0.6871,
+"bias": -0.6834,
+"mase": 9.9183
 },
 {
 "model": "weekday_mean",
 "outlier": false,
-"n": 4354,
-"mae": 8978.6388,
-"wape": 0.0852,
-"bias": -0.0028,
-"mase": 1.1166
+"n": 4353,
+"mae": 9041.6102,
+"wape": 0.0856,
+"bias": -0.0012,
+"mase": 1.1458
 },
 {
 "model": "weekday_mean",
 "outlier": true,
-"n": 14,
-"mae": 11076.0714,
-"wape": 0.7128,
-"bias": -0.7128,
-"mase": 9.904
+"n": 15,
+"mae": 10570.0167,
+"wape": 0.712,
+"bias": -0.712,
+"mase": 10.1952
 }
 ]

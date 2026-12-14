@@ -1,7562 +1,7562 @@
 [
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "seasonal_naive",
-"yhat": 139912,
-"lo": 119774,
-"hi": 159420
+"yhat": 293517,
+"lo": 221596,
+"hi": 330563
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "seasonal_naive",
-"yhat": 239202,
-"lo": 202199,
-"hi": 270524
+"yhat": 296413,
+"lo": 258055,
+"hi": 382783
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "seasonal_naive",
-"yhat": 284322,
-"lo": 222413,
-"hi": 325959
+"yhat": 282080,
+"lo": 263817,
+"hi": 322966
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "seasonal_naive",
-"yhat": 295236,
-"lo": 260384,
-"hi": 376562
+"yhat": 284941,
+"lo": 270374,
+"hi": 350274
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "seasonal_naive",
-"yhat": 291615,
-"lo": 274236,
-"hi": 328890
+"yhat": 174117,
+"lo": 154847,
+"hi": 202737
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "seasonal_naive",
-"yhat": 287246,
-"lo": 273502,
-"hi": 347264
+"yhat": 150842,
+"lo": 130115,
+"hi": 182369
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "seasonal_naive",
-"yhat": 177109,
-"lo": 159741,
-"hi": 204762
+"yhat": 271218,
+"lo": 220645,
+"hi": 340084
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "seasonal_naive",
-"yhat": 139912,
-"lo": 117326,
-"hi": 165555
+"yhat": 293517,
+"lo": 246089,
+"hi": 339655
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "seasonal_naive",
-"yhat": 239202,
-"lo": 207139,
-"hi": 290312
+"yhat": 296413,
+"lo": 222602,
+"hi": 394491
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "seasonal_naive",
-"yhat": 284322,
-"lo": 243937,
-"hi": 329631
+"yhat": 282080,
+"lo": 228065,
+"hi": 345035
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "seasonal_naive",
-"yhat": 295236,
-"lo": 222163,
-"hi": 389094
+"yhat": 284941,
+"lo": 229578,
+"hi": 352041
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "seasonal_naive",
-"yhat": 291615,
-"lo": 235444,
-"hi": 356698
+"yhat": 174117,
+"lo": 149851,
+"hi": 210090
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "seasonal_naive",
-"yhat": 287246,
-"lo": 228709,
-"hi": 354888
+"yhat": 150842,
+"lo": 126598,
+"hi": 183751
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "seasonal_naive",
-"yhat": 177109,
-"lo": 152426,
-"hi": 213700
+"yhat": 271218,
+"lo": 238098,
+"hi": 310986
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "weekday_mean",
-"yhat": 145576,
-"lo": 123522,
-"hi": 164220
+"yhat": 291030,
+"lo": 221302,
+"hi": 336641
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "weekday_mean",
-"yhat": 268372,
-"lo": 221898,
-"hi": 309433
+"yhat": 298135,
+"lo": 248300,
+"hi": 343208
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "weekday_mean",
-"yhat": 289173,
-"lo": 219101,
-"hi": 334492
+"yhat": 294640,
+"lo": 265875,
+"hi": 329320
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "weekday_mean",
-"yhat": 292549,
-"lo": 243599,
-"hi": 335500
+"yhat": 288073,
+"lo": 266080,
+"hi": 330511
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "weekday_mean",
-"yhat": 289338,
-"lo": 262080,
-"hi": 321793
+"yhat": 175590,
+"lo": 155359,
+"hi": 196243
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "weekday_mean",
-"yhat": 280281,
-"lo": 260343,
-"hi": 318726
+"yhat": 155602,
+"lo": 134876,
+"hi": 187139
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "weekday_mean",
-"yhat": 166901,
-"lo": 147818,
-"hi": 185464
+"yhat": 244653,
+"lo": 198103,
+"hi": 283040
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "weekday_mean",
-"yhat": 145576,
-"lo": 124644,
-"hi": 168991
+"yhat": 291030,
+"lo": 243215,
+"hi": 337109
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "weekday_mean",
-"yhat": 268372,
-"lo": 228565,
-"hi": 310863
+"yhat": 298135,
+"lo": 240077,
+"hi": 339343
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "weekday_mean",
-"yhat": 289173,
-"lo": 238843,
-"hi": 331579
+"yhat": 294640,
+"lo": 247793,
+"hi": 331002
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "weekday_mean",
-"yhat": 292549,
-"lo": 236627,
-"hi": 332498
+"yhat": 288073,
+"lo": 237302,
+"hi": 324467
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "weekday_mean",
-"yhat": 289338,
-"lo": 242633,
-"hi": 325046
+"yhat": 175590,
+"lo": 155096,
+"hi": 201616
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "weekday_mean",
-"yhat": 280281,
-"lo": 230163,
-"hi": 315690
+"yhat": 155602,
+"lo": 132618,
+"hi": 178403
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "weekday_mean",
-"yhat": 166901,
-"lo": 147411,
-"hi": 191652
+"yhat": 244653,
+"lo": 210759,
+"hi": 278487
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "ets",
-"yhat": 149381,
-"lo": 135487,
-"hi": 164646
+"yhat": 287692,
+"lo": 262592,
+"hi": 316405
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "ets",
-"yhat": 272814,
-"lo": 230786,
-"hi": 308090
+"yhat": 291762,
+"lo": 268923,
+"hi": 332090
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "ets",
-"yhat": 286727,
-"lo": 239929,
-"hi": 321062
+"yhat": 291312,
+"lo": 272664,
+"hi": 338277
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "ets",
-"yhat": 290408,
-"lo": 257825,
-"hi": 331480
+"yhat": 285022,
+"lo": 268345,
+"hi": 339943
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "ets",
-"yhat": 289894,
-"lo": 267380,
-"hi": 323370
+"yhat": 174550,
+"lo": 156759,
+"hi": 207276
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "ets",
-"yhat": 283285,
-"lo": 263835,
-"hi": 321579
+"yhat": 151657,
+"lo": 136049,
+"hi": 180570
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "ets",
-"yhat": 172393,
-"lo": 157307,
-"hi": 197471
+"yhat": 271130,
+"lo": 225516,
+"hi": 354103
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "ets",
-"yhat": 149374,
-"lo": 132880,
-"hi": 174278
+"yhat": 287692,
+"lo": 255785,
+"hi": 363904
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "ets",
-"yhat": 272802,
-"lo": 235771,
-"hi": 340574
+"yhat": 291762,
+"lo": 228247,
+"hi": 358383
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "ets",
-"yhat": 286713,
-"lo": 242622,
-"hi": 352161
+"yhat": 291312,
+"lo": 234205,
+"hi": 345168
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "ets",
-"yhat": 290395,
-"lo": 227882,
-"hi": 350444
+"yhat": 285022,
+"lo": 226698,
+"hi": 347463
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "ets",
-"yhat": 289881,
-"lo": 239532,
-"hi": 340826
+"yhat": 174550,
+"lo": 151736,
+"hi": 210261
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "ets",
-"yhat": 283272,
-"lo": 226642,
-"hi": 332519
+"yhat": 151657,
+"lo": 129426,
+"hi": 181640
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "ets",
-"yhat": 172385,
-"lo": 151758,
-"hi": 207288
+"yhat": 271130,
+"lo": 238024,
+"hi": 328625
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm_nohol",
-"yhat": 142399,
-"lo": 123264,
-"hi": 153579
+"yhat": 296451,
+"lo": 253993,
+"hi": 321199
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm_nohol",
-"yhat": 282002,
-"lo": 251973,
-"hi": 302817
+"yhat": 301206,
+"lo": 269141,
+"hi": 334154
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm_nohol",
-"yhat": 286544,
-"lo": 236476,
-"hi": 310785
+"yhat": 294253,
+"lo": 275277,
+"hi": 320581
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm_nohol",
-"yhat": 292344,
-"lo": 258986,
-"hi": 318335
+"yhat": 289919,
+"lo": 269380,
+"hi": 328078
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm_nohol",
-"yhat": 289539,
-"lo": 268383,
-"hi": 313298
+"yhat": 179910,
+"lo": 164988,
+"hi": 200454
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm_nohol",
-"yhat": 284166,
-"lo": 263921,
-"hi": 317482
+"yhat": 161771,
+"lo": 146495,
+"hi": 191065
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm_nohol",
-"yhat": 170330,
-"lo": 154336,
-"hi": 186103
+"yhat": 275728,
+"lo": 229333,
+"hi": 308869
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm_nohol",
-"yhat": 144877,
-"lo": 128229,
-"hi": 165249
+"yhat": 296480,
+"lo": 257385,
+"hi": 332015
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm_nohol",
-"yhat": 283426,
-"lo": 245619,
-"hi": 310916
+"yhat": 300559,
+"lo": 248792,
+"hi": 338028
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm_nohol",
-"yhat": 287582,
-"lo": 249112,
-"hi": 317908
+"yhat": 294262,
+"lo": 242753,
+"hi": 322557
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm_nohol",
-"yhat": 294572,
-"lo": 242124,
-"hi": 323983
+"yhat": 285715,
+"lo": 233387,
+"hi": 309519
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm_nohol",
-"yhat": 290966,
-"lo": 242527,
-"hi": 316009
+"yhat": 177923,
+"lo": 156701,
+"hi": 202596
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm_nohol",
-"yhat": 282428,
-"lo": 227852,
-"hi": 309955
+"yhat": 160335,
+"lo": 140094,
+"hi": 180545
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm_nohol",
-"yhat": 168688,
-"lo": 147407,
-"hi": 191600
+"yhat": 267995,
+"lo": 232688,
+"hi": 291792
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm",
-"yhat": 143753,
-"lo": 124699,
-"hi": 155926
+"yhat": 296127,
+"lo": 270960,
+"hi": 313553
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm",
-"yhat": 274530,
-"lo": 256173,
-"hi": 293080
+"yhat": 301673,
+"lo": 277063,
+"hi": 330780
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm",
-"yhat": 286436,
-"lo": 257101,
-"hi": 307850
+"yhat": 292198,
+"lo": 275510,
+"hi": 318615
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm",
-"yhat": 293523,
-"lo": 268933,
-"hi": 318205
+"yhat": 290194,
+"lo": 271105,
+"hi": 318897
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm",
-"yhat": 289498,
-"lo": 272914,
-"hi": 311116
+"yhat": 180964,
+"lo": 163889,
+"hi": 196036
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm",
-"yhat": 281433,
-"lo": 263708,
-"hi": 306290
+"yhat": 161287,
+"lo": 146865,
+"hi": 180266
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm",
-"yhat": 185780,
-"lo": 168300,
-"hi": 200133
+"yhat": 278059,
+"lo": 253208,
+"hi": 308017
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm",
-"yhat": 168141,
-"lo": 149305,
-"hi": 187479
+"yhat": 296394,
+"lo": 264273,
+"hi": 324132
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm",
-"yhat": 166150,
-"lo": 151080,
-"hi": 181939
+"yhat": 301914,
+"lo": 262991,
+"hi": 326895
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm",
-"yhat": 262663,
-"lo": 235013,
-"hi": 290490
+"yhat": 291758,
+"lo": 255182,
+"hi": 313499
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm",
-"yhat": 282999,
-"lo": 247499,
-"hi": 305710
+"yhat": 288231,
+"lo": 248350,
+"hi": 311695
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm",
-"yhat": 281665,
-"lo": 244994,
-"hi": 303528
+"yhat": 176493,
+"lo": 154015,
+"hi": 199330
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm",
-"yhat": 270005,
-"lo": 231826,
-"hi": 296170
+"yhat": 158509,
+"lo": 137636,
+"hi": 180636
 },
 {
 "mode": "rail_lrt_kj",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm",
-"yhat": 164289,
-"lo": 142380,
-"hi": 185175
+"yhat": 267177,
+"lo": 239771,
+"hi": 284424
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "seasonal_naive",
-"yhat": 132824,
-"lo": 113706,
-"hi": 151344
+"yhat": 223944,
+"lo": 169071,
+"hi": 252209
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "seasonal_naive",
-"yhat": 195490,
-"lo": 165249,
-"hi": 221088
+"yhat": 227718,
+"lo": 198250,
+"hi": 294071
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "seasonal_naive",
-"yhat": 217151,
-"lo": 169868,
-"hi": 248951
+"yhat": 223159,
+"lo": 208711,
+"hi": 255505
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "seasonal_naive",
-"yhat": 222828,
-"lo": 196524,
-"hi": 284209
+"yhat": 227820,
+"lo": 216173,
+"hi": 280056
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "seasonal_naive",
-"yhat": 221406,
-"lo": 208211,
-"hi": 249707
+"yhat": 181507,
+"lo": 161420,
+"hi": 211342
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "seasonal_naive",
-"yhat": 223969,
-"lo": 213252,
-"hi": 270766
+"yhat": 156186,
+"lo": 134725,
+"hi": 188830
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "seasonal_naive",
-"yhat": 159283,
-"lo": 143663,
-"hi": 184153
+"yhat": 214758,
+"lo": 174713,
+"hi": 269288
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "seasonal_naive",
-"yhat": 132824,
-"lo": 111382,
-"hi": 157168
+"yhat": 223944,
+"lo": 187758,
+"hi": 259145
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "seasonal_naive",
-"yhat": 195490,
-"lo": 169286,
-"hi": 237260
+"yhat": 227718,
+"lo": 171013,
+"hi": 303066
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "seasonal_naive",
-"yhat": 217151,
-"lo": 186307,
-"hi": 251756
+"yhat": 223159,
+"lo": 180426,
+"hi": 272964
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "seasonal_naive",
-"yhat": 222828,
-"lo": 167677,
-"hi": 293667
+"yhat": 227820,
+"lo": 183555,
+"hi": 281468
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "seasonal_naive",
-"yhat": 221406,
-"lo": 178759,
-"hi": 270819
+"yhat": 181507,
+"lo": 156211,
+"hi": 219007
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "seasonal_naive",
-"yhat": 223969,
-"lo": 178327,
-"hi": 276711
+"yhat": 156186,
+"lo": 131083,
+"hi": 190261
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "seasonal_naive",
-"yhat": 159283,
-"lo": 137085,
-"hi": 192192
+"yhat": 214758,
+"lo": 188532,
+"hi": 246248
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "weekday_mean",
-"yhat": 138035,
-"lo": 117124,
-"hi": 155713
+"yhat": 226292,
+"lo": 172074,
+"hi": 261756
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "weekday_mean",
-"yhat": 213622,
-"lo": 176629,
-"hi": 246306
+"yhat": 243785,
+"lo": 203035,
+"hi": 280641
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "weekday_mean",
-"yhat": 223369,
-"lo": 169243,
-"hi": 258376
+"yhat": 251778,
+"lo": 227197,
+"hi": 281412
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "weekday_mean",
-"yhat": 225223,
-"lo": 187538,
-"hi": 258289
+"yhat": 239900,
+"lo": 221584,
+"hi": 275241
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "weekday_mean",
-"yhat": 223438,
-"lo": 202389,
-"hi": 248501
+"yhat": 168782,
+"lo": 149337,
+"hi": 188636
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "weekday_mean",
-"yhat": 222078,
-"lo": 206281,
-"hi": 252540
+"yhat": 149860,
+"lo": 129899,
+"hi": 180233
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "weekday_mean",
-"yhat": 167320,
-"lo": 148189,
-"hi": 185929
+"yhat": 199713,
+"lo": 161714,
+"hi": 231049
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "weekday_mean",
-"yhat": 138035,
-"lo": 118187,
-"hi": 160237
+"yhat": 226292,
+"lo": 189112,
+"hi": 262120
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "weekday_mean",
-"yhat": 213622,
-"lo": 181936,
-"hi": 247445
+"yhat": 243785,
+"lo": 196311,
+"hi": 277481
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "weekday_mean",
-"yhat": 223369,
-"lo": 184492,
-"hi": 256126
+"yhat": 251778,
+"lo": 211746,
+"hi": 282851
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "weekday_mean",
-"yhat": 225223,
-"lo": 182170,
-"hi": 255978
+"yhat": 239900,
+"lo": 197619,
+"hi": 270207
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "weekday_mean",
-"yhat": 223438,
-"lo": 187371,
-"hi": 251013
+"yhat": 168782,
+"lo": 149083,
+"hi": 193800
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "weekday_mean",
-"yhat": 222078,
-"lo": 182367,
-"hi": 250134
+"yhat": 149860,
+"lo": 127725,
+"hi": 171820
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "weekday_mean",
-"yhat": 167320,
-"lo": 147781,
-"hi": 192133
+"yhat": 199713,
+"lo": 172045,
+"hi": 227333
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "ets",
-"yhat": 138332,
-"lo": 125466,
-"hi": 152468
+"yhat": 229579,
+"lo": 209549,
+"hi": 252491
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "ets",
-"yhat": 211218,
-"lo": 178679,
-"hi": 238529
+"yhat": 232605,
+"lo": 214396,
+"hi": 264756
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "ets",
-"yhat": 216292,
-"lo": 180990,
-"hi": 242193
+"yhat": 233490,
+"lo": 218543,
+"hi": 271132
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "ets",
-"yhat": 217876,
-"lo": 193431,
-"hi": 248691
+"yhat": 233983,
+"lo": 220292,
+"hi": 279069
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "ets",
-"yhat": 218089,
-"lo": 201151,
-"hi": 243273
+"yhat": 172172,
+"lo": 154624,
+"hi": 204453
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "ets",
-"yhat": 219392,
-"lo": 204329,
-"hi": 249049
+"yhat": 148184,
+"lo": 132934,
+"hi": 176436
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "ets",
-"yhat": 161353,
-"lo": 147233,
-"hi": 184825
+"yhat": 222567,
+"lo": 185123,
+"hi": 290678
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "ets",
-"yhat": 138332,
-"lo": 123057,
-"hi": 161395
+"yhat": 229579,
+"lo": 204116,
+"hi": 290396
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "ets",
-"yhat": 211218,
-"lo": 182547,
-"hi": 263691
+"yhat": 232605,
+"lo": 181968,
+"hi": 285718
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "ets",
-"yhat": 216292,
-"lo": 183031,
-"hi": 265665
+"yhat": 233490,
+"lo": 187717,
+"hi": 276655
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "ets",
-"yhat": 217876,
-"lo": 170975,
-"hi": 262931
+"yhat": 233983,
+"lo": 186104,
+"hi": 285243
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "ets",
-"yhat": 218089,
-"lo": 180209,
-"hi": 256417
+"yhat": 172172,
+"lo": 149669,
+"hi": 207397
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "ets",
-"yhat": 219392,
-"lo": 175533,
-"hi": 257533
+"yhat": 148184,
+"lo": 126462,
+"hi": 177481
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "ets",
-"yhat": 161353,
-"lo": 142046,
-"hi": 194022
+"yhat": 222567,
+"lo": 195390,
+"hi": 269764
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm_nohol",
-"yhat": 132711,
-"lo": 114877,
-"hi": 143130
+"yhat": 229407,
+"lo": 196551,
+"hi": 248558
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm_nohol",
-"yhat": 215438,
-"lo": 192497,
-"hi": 231340
+"yhat": 232202,
+"lo": 207483,
+"hi": 257601
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm_nohol",
-"yhat": 219164,
-"lo": 180869,
-"hi": 237704
+"yhat": 237589,
+"lo": 222267,
+"hi": 258846
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm_nohol",
-"yhat": 221352,
-"lo": 196094,
-"hi": 241031
+"yhat": 235751,
+"lo": 219049,
+"hi": 266780
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm_nohol",
-"yhat": 219874,
-"lo": 203808,
-"hi": 237917
+"yhat": 172775,
+"lo": 158444,
+"hi": 192504
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm_nohol",
-"yhat": 220596,
-"lo": 204880,
-"hi": 246460
+"yhat": 156258,
+"lo": 141503,
+"hi": 184554
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm_nohol",
-"yhat": 161519,
-"lo": 146353,
-"hi": 176477
+"yhat": 219957,
+"lo": 182946,
+"hi": 246395
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm_nohol",
-"yhat": 135340,
-"lo": 119788,
-"hi": 154371
+"yhat": 231658,
+"lo": 201111,
+"hi": 259424
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm_nohol",
-"yhat": 219117,
-"lo": 189888,
-"hi": 240370
+"yhat": 234466,
+"lo": 194083,
+"hi": 263696
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm_nohol",
-"yhat": 221580,
-"lo": 191939,
-"hi": 244946
+"yhat": 240376,
+"lo": 198299,
+"hi": 263489
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm_nohol",
-"yhat": 223530,
-"lo": 183730,
-"hi": 245847
+"yhat": 237037,
+"lo": 193625,
+"hi": 256786
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm_nohol",
-"yhat": 221824,
-"lo": 184896,
-"hi": 240916
+"yhat": 172440,
+"lo": 151872,
+"hi": 196353
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm_nohol",
-"yhat": 219909,
-"lo": 177414,
-"hi": 241343
+"yhat": 155027,
+"lo": 135456,
+"hi": 174568
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm_nohol",
-"yhat": 159949,
-"lo": 139771,
-"hi": 181674
+"yhat": 215147,
+"lo": 186802,
+"hi": 234251
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm",
-"yhat": 133862,
-"lo": 116119,
-"hi": 145198
+"yhat": 230913,
+"lo": 211289,
+"hi": 244501
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm",
-"yhat": 213379,
-"lo": 199111,
-"hi": 227797
+"yhat": 233815,
+"lo": 214740,
+"hi": 256374
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm",
-"yhat": 221267,
-"lo": 198606,
-"hi": 237808
+"yhat": 237475,
+"lo": 223912,
+"hi": 258945
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm",
-"yhat": 224684,
-"lo": 205861,
-"hi": 243577
+"yhat": 239020,
+"lo": 223297,
+"hi": 262661
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm",
-"yhat": 223153,
-"lo": 210370,
-"hi": 239817
+"yhat": 177387,
+"lo": 160650,
+"hi": 192162
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm",
-"yhat": 223138,
-"lo": 209085,
-"hi": 242846
+"yhat": 156278,
+"lo": 142304,
+"hi": 174667
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm",
-"yhat": 166034,
-"lo": 150412,
-"hi": 178861
+"yhat": 220041,
+"lo": 200376,
+"hi": 243749
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm",
-"yhat": 148482,
-"lo": 131847,
-"hi": 165558
+"yhat": 232649,
+"lo": 207436,
+"hi": 254422
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm",
-"yhat": 156941,
-"lo": 142707,
-"hi": 171856
+"yhat": 235155,
+"lo": 204838,
+"hi": 254612
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm",
-"yhat": 213468,
-"lo": 190996,
-"hi": 236083
+"yhat": 238740,
+"lo": 208811,
+"hi": 256530
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm",
-"yhat": 218721,
-"lo": 191284,
-"hi": 236274
+"yhat": 237753,
+"lo": 204856,
+"hi": 257107
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm",
-"yhat": 218848,
-"lo": 190355,
-"hi": 235836
+"yhat": 173673,
+"lo": 151554,
+"hi": 196145
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm",
-"yhat": 215440,
-"lo": 184977,
-"hi": 236318
+"yhat": 153553,
+"lo": 133333,
+"hi": 174987
 },
 {
 "mode": "rail_lrt_ampang",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm",
-"yhat": 155227,
-"lo": 134526,
-"hi": 174962
+"yhat": 216518,
+"lo": 194308,
+"hi": 230495
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "seasonal_naive",
-"yhat": 180875,
-"lo": 154841,
-"hi": 206095
+"yhat": 305628,
+"lo": 230740,
+"hi": 344203
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "seasonal_naive",
-"yhat": 263921,
-"lo": 223094,
-"hi": 298480
+"yhat": 310820,
+"lo": 270598,
+"hi": 401388
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "seasonal_naive",
-"yhat": 294791,
-"lo": 230602,
-"hi": 337961
+"yhat": 305948,
+"lo": 286140,
+"hi": 350294
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "seasonal_naive",
-"yhat": 303475,
-"lo": 267651,
-"hi": 387071
+"yhat": 317828,
+"lo": 301579,
+"hi": 390701
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "seasonal_naive",
-"yhat": 302739,
-"lo": 284697,
-"hi": 341436
+"yhat": 238892,
+"lo": 212454,
+"hi": 278159
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "seasonal_naive",
-"yhat": 308090,
-"lo": 293348,
-"hi": 372463
+"yhat": 207478,
+"lo": 178969,
+"hi": 250843
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "seasonal_naive",
-"yhat": 231488,
-"lo": 208788,
-"hi": 267631
+"yhat": 292086,
+"lo": 237622,
+"hi": 366250
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "seasonal_naive",
-"yhat": 180875,
-"lo": 151677,
-"hi": 214025
+"yhat": 305628,
+"lo": 256243,
+"hi": 353669
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "seasonal_naive",
-"yhat": 263921,
-"lo": 228545,
-"hi": 320313
+"yhat": 310820,
+"lo": 233421,
+"hi": 413665
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "seasonal_naive",
-"yhat": 294791,
-"lo": 252919,
-"hi": 341768
+"yhat": 305948,
+"lo": 247362,
+"hi": 374229
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "seasonal_naive",
-"yhat": 303475,
-"lo": 228363,
-"hi": 399952
+"yhat": 317828,
+"lo": 256075,
+"hi": 392672
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "seasonal_naive",
-"yhat": 302739,
-"lo": 244425,
-"hi": 370304
+"yhat": 238892,
+"lo": 205599,
+"hi": 288248
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "seasonal_naive",
-"yhat": 308090,
-"lo": 245306,
-"hi": 380641
+"yhat": 207478,
+"lo": 174131,
+"hi": 252744
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "seasonal_naive",
-"yhat": 231488,
-"lo": 199227,
-"hi": 279314
+"yhat": 292086,
+"lo": 256417,
+"hi": 334914
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "weekday_mean",
-"yhat": 185863,
-"lo": 157706,
-"hi": 209667
+"yhat": 306448,
+"lo": 233026,
+"hi": 354475
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "weekday_mean",
-"yhat": 283093,
-"lo": 234069,
-"hi": 326405
+"yhat": 315942,
+"lo": 263131,
+"hi": 363707
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "weekday_mean",
-"yhat": 299626,
-"lo": 227022,
-"hi": 346584
+"yhat": 313514,
+"lo": 282906,
+"hi": 350415
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "weekday_mean",
-"yhat": 304019,
-"lo": 253149,
-"hi": 348653
+"yhat": 316214,
+"lo": 292073,
+"hi": 362798
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "weekday_mean",
-"yhat": 301794,
-"lo": 273363,
-"hi": 335646
+"yhat": 239158,
+"lo": 211603,
+"hi": 267288
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "weekday_mean",
-"yhat": 300028,
-"lo": 278686,
-"hi": 341182
+"yhat": 214739,
+"lo": 186137,
+"hi": 258261
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "weekday_mean",
-"yhat": 216099,
-"lo": 191391,
-"hi": 240133
+"yhat": 273691,
+"lo": 221617,
+"hi": 316635
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "weekday_mean",
-"yhat": 185863,
-"lo": 159138,
-"hi": 215758
+"yhat": 306448,
+"lo": 256099,
+"hi": 354968
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "weekday_mean",
-"yhat": 283093,
-"lo": 241102,
-"hi": 327914
+"yhat": 315942,
+"lo": 254416,
+"hi": 359611
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "weekday_mean",
-"yhat": 299626,
-"lo": 247477,
-"hi": 343566
+"yhat": 313514,
+"lo": 263666,
+"hi": 352205
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "weekday_mean",
-"yhat": 304019,
-"lo": 245904,
-"hi": 345534
+"yhat": 316214,
+"lo": 260483,
+"hi": 356163
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "weekday_mean",
-"yhat": 301794,
-"lo": 253078,
-"hi": 339038
+"yhat": 239158,
+"lo": 211245,
+"hi": 274606
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "weekday_mean",
-"yhat": 300028,
-"lo": 246379,
-"hi": 337932
+"yhat": 214739,
+"lo": 183021,
+"hi": 246206
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "weekday_mean",
-"yhat": 216099,
-"lo": 190864,
-"hi": 248146
+"yhat": 273691,
+"lo": 235775,
+"hi": 311542
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "ets",
-"yhat": 193984,
-"lo": 175941,
-"hi": 213805
+"yhat": 310823,
+"lo": 283705,
+"hi": 341844
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "ets",
-"yhat": 289866,
-"lo": 245210,
-"hi": 327346
+"yhat": 317411,
+"lo": 292564,
+"hi": 361285
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "ets",
-"yhat": 300955,
-"lo": 251835,
-"hi": 336995
+"yhat": 317755,
+"lo": 297414,
+"hi": 368983
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "ets",
-"yhat": 306987,
-"lo": 272544,
-"hi": 350404
+"yhat": 315496,
+"lo": 297036,
+"hi": 376288
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "ets",
-"yhat": 307023,
-"lo": 283178,
-"hi": 342476
+"yhat": 231595,
+"lo": 207990,
+"hi": 275017
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "ets",
-"yhat": 304828,
-"lo": 283899,
-"hi": 346033
+"yhat": 202267,
+"lo": 181451,
+"hi": 240830
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "ets",
-"yhat": 223193,
-"lo": 203662,
-"hi": 255661
+"yhat": 298023,
+"lo": 247885,
+"hi": 389226
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "ets",
-"yhat": 193984,
-"lo": 172563,
-"hi": 226324
+"yhat": 310823,
+"lo": 276350,
+"hi": 393163
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "ets",
-"yhat": 289866,
-"lo": 250519,
-"hi": 361877
+"yhat": 317411,
+"lo": 248312,
+"hi": 389889
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "ets",
-"yhat": 300955,
-"lo": 254674,
-"hi": 369654
+"yhat": 317754,
+"lo": 255463,
+"hi": 376499
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "ets",
-"yhat": 306987,
-"lo": 240903,
-"hi": 370468
+"yhat": 315495,
+"lo": 250936,
+"hi": 384612
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "ets",
-"yhat": 307023,
-"lo": 253696,
-"hi": 360981
+"yhat": 231595,
+"lo": 201325,
+"hi": 278977
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "ets",
-"yhat": 304828,
-"lo": 243889,
-"hi": 357822
+"yhat": 202267,
+"lo": 172617,
+"hi": 242257
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "ets",
-"yhat": 223193,
-"lo": 196487,
-"hi": 268383
+"yhat": 298023,
+"lo": 261633,
+"hi": 361221
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm_nohol",
-"yhat": 185203,
-"lo": 160316,
-"hi": 199744
+"yhat": 312609,
+"lo": 267837,
+"hi": 338706
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm_nohol",
-"yhat": 287815,
-"lo": 257167,
-"hi": 309059
+"yhat": 320930,
+"lo": 286765,
+"hi": 356035
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm_nohol",
-"yhat": 298888,
-"lo": 246663,
-"hi": 324172
+"yhat": 316044,
+"lo": 295663,
+"hi": 344322
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm_nohol",
-"yhat": 303581,
-"lo": 268941,
-"hi": 330571
+"yhat": 322003,
+"lo": 299191,
+"hi": 364385
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm_nohol",
-"yhat": 303032,
-"lo": 280889,
-"hi": 327898
+"yhat": 242931,
+"lo": 222782,
+"hi": 270671
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm_nohol",
-"yhat": 303474,
-"lo": 281853,
-"hi": 339053
+"yhat": 220691,
+"lo": 199851,
+"hi": 260654
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm_nohol",
-"yhat": 224285,
-"lo": 203225,
-"hi": 245054
+"yhat": 295295,
+"lo": 245608,
+"hi": 330788
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm_nohol",
-"yhat": 188640,
-"lo": 166963,
-"hi": 215165
+"yhat": 314156,
+"lo": 272730,
+"hi": 351810
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm_nohol",
-"yhat": 292481,
-"lo": 253466,
-"hi": 320850
+"yhat": 322644,
+"lo": 267073,
+"hi": 362866
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm_nohol",
-"yhat": 302113,
-"lo": 261699,
-"hi": 333971
+"yhat": 318074,
+"lo": 262397,
+"hi": 348658
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm_nohol",
-"yhat": 307256,
-"lo": 252549,
-"hi": 337933
+"yhat": 319780,
+"lo": 261213,
+"hi": 346422
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm_nohol",
-"yhat": 304878,
-"lo": 254123,
-"hi": 331119
+"yhat": 242395,
+"lo": 213483,
+"hi": 276008
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm_nohol",
-"yhat": 302578,
-"lo": 244108,
-"hi": 332068
+"yhat": 217576,
+"lo": 190109,
+"hi": 245002
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm_nohol",
-"yhat": 221307,
-"lo": 193387,
-"hi": 251365
+"yhat": 289586,
+"lo": 251434,
+"hi": 315300
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm",
-"yhat": 188033,
-"lo": 163110,
-"hi": 203956
+"yhat": 315112,
+"lo": 288331,
+"hi": 333654
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm",
-"yhat": 285817,
-"lo": 266706,
-"hi": 305129
+"yhat": 320477,
+"lo": 294333,
+"hi": 351398
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm",
-"yhat": 300681,
-"lo": 269888,
-"hi": 323160
+"yhat": 317502,
+"lo": 299368,
+"hi": 346206
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm",
-"yhat": 307092,
-"lo": 281365,
-"hi": 332914
+"yhat": 324307,
+"lo": 302975,
+"hi": 356385
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm",
-"yhat": 305402,
-"lo": 287907,
-"hi": 328208
+"yhat": 251641,
+"lo": 227897,
+"hi": 272600
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm",
-"yhat": 305171,
-"lo": 285952,
-"hi": 332126
+"yhat": 222834,
+"lo": 202908,
+"hi": 249054
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm",
-"yhat": 241625,
-"lo": 218891,
-"hi": 260293
+"yhat": 299682,
+"lo": 272899,
+"hi": 331970
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm",
-"yhat": 217538,
-"lo": 193167,
-"hi": 242557
+"yhat": 316486,
+"lo": 282187,
+"hi": 346104
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm",
-"yhat": 219408,
-"lo": 199508,
-"hi": 240259
+"yhat": 322023,
+"lo": 280507,
+"hi": 348667
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm",
-"yhat": 290422,
-"lo": 259850,
-"hi": 321191
+"yhat": 318160,
+"lo": 278275,
+"hi": 341869
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm",
-"yhat": 296038,
-"lo": 258903,
-"hi": 319796
+"yhat": 321554,
+"lo": 277062,
+"hi": 347730
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm",
-"yhat": 297980,
-"lo": 259185,
-"hi": 321109
+"yhat": 248236,
+"lo": 216621,
+"hi": 280355
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm",
-"yhat": 291804,
-"lo": 250543,
-"hi": 320081
+"yhat": 217289,
+"lo": 188676,
+"hi": 247620
 },
 {
 "mode": "rail_mrt_kajang",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm",
-"yhat": 211568,
-"lo": 183354,
-"hi": 238465
+"yhat": 293063,
+"lo": 263001,
+"hi": 311980
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "seasonal_naive",
-"yhat": 102354,
-"lo": 87622,
-"hi": 116625
+"yhat": 196006,
+"lo": 147979,
+"hi": 220745
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "seasonal_naive",
-"yhat": 160469,
-"lo": 135646,
-"hi": 181481
+"yhat": 198710,
+"lo": 172996,
+"hi": 256611
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "seasonal_naive",
-"yhat": 194200,
-"lo": 151914,
-"hi": 222639
+"yhat": 195344,
+"lo": 182697,
+"hi": 223658
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "seasonal_naive",
-"yhat": 197183,
-"lo": 173906,
-"hi": 251500
+"yhat": 197399,
+"lo": 187307,
+"hi": 242660
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "seasonal_naive",
-"yhat": 198395,
-"lo": 186571,
-"hi": 223755
+"yhat": 126541,
+"lo": 112537,
+"hi": 147341
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "seasonal_naive",
-"yhat": 193948,
-"lo": 184668,
-"hi": 234472
+"yhat": 109306,
+"lo": 94287,
+"hi": 132152
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "seasonal_naive",
-"yhat": 122946,
-"lo": 110889,
-"hi": 142142
+"yhat": 186956,
+"lo": 152095,
+"hi": 234427
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "seasonal_naive",
-"yhat": 102354,
-"lo": 85831,
-"hi": 121113
+"yhat": 196006,
+"lo": 164334,
+"hi": 226816
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "seasonal_naive",
-"yhat": 160469,
-"lo": 138960,
-"hi": 194757
+"yhat": 198710,
+"lo": 149228,
+"hi": 264460
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "seasonal_naive",
-"yhat": 194200,
-"lo": 166616,
-"hi": 225147
+"yhat": 195344,
+"lo": 157938,
+"hi": 238941
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "seasonal_naive",
-"yhat": 197183,
-"lo": 148379,
-"hi": 259869
+"yhat": 197399,
+"lo": 159045,
+"hi": 243884
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "seasonal_naive",
-"yhat": 198395,
-"lo": 160180,
-"hi": 242673
+"yhat": 126541,
+"lo": 108906,
+"hi": 152685
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "seasonal_naive",
-"yhat": 193948,
-"lo": 154424,
-"hi": 239620
+"yhat": 109306,
+"lo": 91738,
+"hi": 133153
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "seasonal_naive",
-"yhat": 122946,
-"lo": 105812,
-"hi": 148347
+"yhat": 186956,
+"lo": 164125,
+"hi": 214369
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "weekday_mean",
-"yhat": 105455,
-"lo": 89479,
-"hi": 118961
+"yhat": 196213,
+"lo": 149202,
+"hi": 226964
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "weekday_mean",
-"yhat": 185500,
-"lo": 153377,
-"hi": 213881
+"yhat": 203103,
+"lo": 169153,
+"hi": 233809
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "weekday_mean",
-"yhat": 197126,
-"lo": 149359,
-"hi": 228020
+"yhat": 203143,
+"lo": 183310,
+"hi": 227053
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "weekday_mean",
-"yhat": 199076,
-"lo": 165766,
-"hi": 228303
+"yhat": 196265,
+"lo": 181281,
+"hi": 225178
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "weekday_mean",
-"yhat": 196855,
-"lo": 178310,
-"hi": 218936
+"yhat": 125899,
+"lo": 111394,
+"hi": 140708
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "weekday_mean",
-"yhat": 190814,
-"lo": 177240,
-"hi": 216987
+"yhat": 111023,
+"lo": 96235,
+"hi": 133525
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "weekday_mean",
-"yhat": 119034,
-"lo": 105424,
-"hi": 132272
+"yhat": 170708,
+"lo": 138227,
+"hi": 197492
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "weekday_mean",
-"yhat": 105455,
-"lo": 90292,
-"hi": 122417
+"yhat": 196213,
+"lo": 163976,
+"hi": 227279
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "weekday_mean",
-"yhat": 185500,
-"lo": 157985,
-"hi": 214870
+"yhat": 203103,
+"lo": 163551,
+"hi": 231176
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "weekday_mean",
-"yhat": 197126,
-"lo": 162817,
-"hi": 226034
+"yhat": 203143,
+"lo": 170844,
+"hi": 228213
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "weekday_mean",
-"yhat": 199076,
-"lo": 161021,
-"hi": 226260
+"yhat": 196265,
+"lo": 161674,
+"hi": 221060
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "weekday_mean",
-"yhat": 196855,
-"lo": 165079,
-"hi": 221149
+"yhat": 125899,
+"lo": 111205,
+"hi": 144561
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "weekday_mean",
-"yhat": 190814,
-"lo": 156694,
-"hi": 214920
+"yhat": 111023,
+"lo": 94624,
+"hi": 127292
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "weekday_mean",
-"yhat": 119034,
-"lo": 105133,
-"hi": 136686
+"yhat": 170708,
+"lo": 147058,
+"hi": 194316
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "ets",
-"yhat": 105692,
-"lo": 95861,
-"hi": 116492
+"yhat": 196530,
+"lo": 179384,
+"hi": 216144
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "ets",
-"yhat": 187897,
-"lo": 158951,
-"hi": 212193
+"yhat": 198744,
+"lo": 183186,
+"hi": 226215
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "ets",
-"yhat": 193359,
-"lo": 161800,
-"hi": 216514
+"yhat": 198863,
+"lo": 186133,
+"hi": 230923
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "ets",
-"yhat": 195033,
-"lo": 173151,
-"hi": 222617
+"yhat": 193781,
+"lo": 182443,
+"hi": 231121
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "ets",
-"yhat": 194984,
-"lo": 179841,
-"hi": 217500
+"yhat": 125054,
+"lo": 112308,
+"hi": 148501
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "ets",
-"yhat": 190041,
-"lo": 176993,
-"hi": 215730
+"yhat": 108510,
+"lo": 97343,
+"hi": 129198
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "ets",
-"yhat": 122346,
-"lo": 111640,
-"hi": 140144
+"yhat": 189474,
+"lo": 157598,
+"hi": 247458
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "ets",
-"yhat": 105692,
-"lo": 94021,
-"hi": 123313
+"yhat": 196530,
+"lo": 174733,
+"hi": 248593
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "ets",
-"yhat": 187897,
-"lo": 162392,
-"hi": 234577
+"yhat": 198744,
+"lo": 155478,
+"hi": 244125
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "ets",
-"yhat": 193359,
-"lo": 163624,
-"hi": 237497
+"yhat": 198863,
+"lo": 159879,
+"hi": 235627
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "ets",
-"yhat": 195033,
-"lo": 153049,
-"hi": 235364
+"yhat": 193781,
+"lo": 154128,
+"hi": 236233
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "ets",
-"yhat": 194984,
-"lo": 161117,
-"hi": 229251
+"yhat": 125054,
+"lo": 108710,
+"hi": 150639
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "ets",
-"yhat": 190041,
-"lo": 152049,
-"hi": 223080
+"yhat": 108510,
+"lo": 92604,
+"hi": 129964
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "ets",
-"yhat": 122346,
-"lo": 107707,
-"hi": 147118
+"yhat": 189474,
+"lo": 166338,
+"hi": 229653
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm_nohol",
-"yhat": 103527,
-"lo": 89615,
-"hi": 111655
+"yhat": 199486,
+"lo": 170915,
+"hi": 216139
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm_nohol",
-"yhat": 194987,
-"lo": 174223,
-"hi": 209379
+"yhat": 203003,
+"lo": 181392,
+"hi": 225208
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm_nohol",
-"yhat": 196166,
-"lo": 161890,
-"hi": 212761
+"yhat": 201147,
+"lo": 188175,
+"hi": 219144
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm_nohol",
-"yhat": 198271,
-"lo": 175647,
-"hi": 215899
+"yhat": 200051,
+"lo": 185878,
+"hi": 226382
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm_nohol",
-"yhat": 196709,
-"lo": 182335,
-"hi": 212850
+"yhat": 128687,
+"lo": 118014,
+"hi": 143382
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm_nohol",
-"yhat": 194036,
-"lo": 180213,
-"hi": 216786
+"yhat": 115597,
+"lo": 104681,
+"hi": 136530
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm_nohol",
-"yhat": 122462,
-"lo": 110963,
-"hi": 133803
+"yhat": 190867,
+"lo": 158751,
+"hi": 213808
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm_nohol",
-"yhat": 105735,
-"lo": 93585,
-"hi": 120603
+"yhat": 200179,
+"lo": 173783,
+"hi": 224172
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm_nohol",
-"yhat": 196687,
-"lo": 170450,
-"hi": 215765
+"yhat": 203351,
+"lo": 168327,
+"hi": 228702
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm_nohol",
-"yhat": 197277,
-"lo": 170887,
-"hi": 218080
+"yhat": 201832,
+"lo": 166502,
+"hi": 221239
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm_nohol",
-"yhat": 200352,
-"lo": 164679,
-"hi": 220355
+"yhat": 198475,
+"lo": 162125,
+"hi": 215010
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm_nohol",
-"yhat": 197959,
-"lo": 165004,
-"hi": 214997
+"yhat": 126852,
+"lo": 111722,
+"hi": 144443
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm_nohol",
-"yhat": 192981,
-"lo": 155690,
-"hi": 211790
+"yhat": 114114,
+"lo": 99708,
+"hi": 128498
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm_nohol",
-"yhat": 120782,
-"lo": 105544,
-"hi": 137187
+"yhat": 185338,
+"lo": 160921,
+"hi": 201796
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm",
-"yhat": 104838,
-"lo": 90942,
-"hi": 113716
+"yhat": 200079,
+"lo": 183075,
+"hi": 211853
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm",
-"yhat": 191113,
-"lo": 178335,
-"hi": 204027
+"yhat": 203212,
+"lo": 186634,
+"hi": 222819
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm",
-"yhat": 197410,
-"lo": 177193,
-"hi": 212169
+"yhat": 201487,
+"lo": 189979,
+"hi": 219703
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm",
-"yhat": 199857,
-"lo": 183113,
-"hi": 216662
+"yhat": 200479,
+"lo": 187291,
+"hi": 220308
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm",
-"yhat": 198318,
-"lo": 186957,
-"hi": 213128
+"yhat": 131194,
+"lo": 118816,
+"hi": 142121
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm",
-"yhat": 192564,
-"lo": 180437,
-"hi": 209573
+"yhat": 116291,
+"lo": 105892,
+"hi": 129975
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm",
-"yhat": 131285,
-"lo": 118933,
-"hi": 141428
+"yhat": 192574,
+"lo": 175363,
+"hi": 213322
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm",
-"yhat": 120993,
-"lo": 107439,
-"hi": 134909
+"yhat": 200454,
+"lo": 178730,
+"hi": 219214
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm",
-"yhat": 121021,
-"lo": 110044,
-"hi": 132521
+"yhat": 203654,
+"lo": 177399,
+"hi": 220505
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm",
-"yhat": 182091,
-"lo": 162923,
-"hi": 201382
+"yhat": 201190,
+"lo": 175968,
+"hi": 216182
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm",
-"yhat": 191996,
-"lo": 167912,
-"hi": 207405
+"yhat": 199439,
+"lo": 171844,
+"hi": 215675
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm",
-"yhat": 192370,
-"lo": 167325,
-"hi": 207302
+"yhat": 127189,
+"lo": 110990,
+"hi": 143647
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm",
-"yhat": 185627,
-"lo": 159379,
-"hi": 203615
+"yhat": 113920,
+"lo": 98919,
+"hi": 129823
 },
 {
 "mode": "rail_mrt_pjy",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm",
-"yhat": 116628,
-"lo": 101075,
-"hi": 131456
+"yhat": 185361,
+"lo": 166347,
+"hi": 197326
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "seasonal_naive",
-"yhat": 45249,
-"lo": 38736,
-"hi": 51558
+"yhat": 60823,
+"lo": 45919,
+"hi": 68500
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "seasonal_naive",
-"yhat": 58520,
-"lo": 49467,
-"hi": 66183
+"yhat": 60756,
+"lo": 52894,
+"hi": 78459
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "seasonal_naive",
-"yhat": 57583,
-"lo": 45045,
-"hi": 66016
+"yhat": 60728,
+"lo": 56796,
+"hi": 69530
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "seasonal_naive",
-"yhat": 61006,
-"lo": 53804,
-"hi": 77811
+"yhat": 66937,
+"lo": 63515,
+"hi": 82285
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "seasonal_naive",
-"yhat": 60364,
-"lo": 56767,
-"hi": 68080
+"yhat": 58212,
+"lo": 51770,
+"hi": 67781
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "seasonal_naive",
-"yhat": 63312,
-"lo": 60283,
-"hi": 76541
+"yhat": 53347,
+"lo": 46017,
+"hi": 64497
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "seasonal_naive",
-"yhat": 54083,
+"yhat": 58481,
+"lo": 47576,
+"hi": 73330
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-08",
+"h": 8,
+"model": "seasonal_naive",
+"yhat": 60823,
+"lo": 50995,
+"hi": 70384
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-09",
+"h": 9,
+"model": "seasonal_naive",
+"yhat": 60756,
+"lo": 45627,
+"hi": 80859
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-10",
+"h": 10,
+"model": "seasonal_naive",
+"yhat": 60728,
+"lo": 49099,
+"hi": 74281
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-11",
+"h": 11,
+"model": "seasonal_naive",
+"yhat": 66937,
+"lo": 53931,
+"hi": 82700
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-12",
+"h": 12,
+"model": "seasonal_naive",
+"yhat": 58212,
+"lo": 50099,
+"hi": 70239
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-13",
+"h": 13,
+"model": "seasonal_naive",
+"yhat": 53347,
+"lo": 44773,
+"hi": 64986
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-14",
+"h": 14,
+"model": "seasonal_naive",
+"yhat": 58481,
+"lo": 51339,
+"hi": 67056
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-01",
+"h": 1,
+"model": "weekday_mean",
+"yhat": 60972,
+"lo": 46363,
+"hi": 70527
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-02",
+"h": 2,
+"model": "weekday_mean",
+"yhat": 63024,
+"lo": 52489,
+"hi": 72552
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-03",
+"h": 3,
+"model": "weekday_mean",
+"yhat": 63486,
+"lo": 57288,
+"hi": 70958
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-04",
+"h": 4,
+"model": "weekday_mean",
+"yhat": 66936,
+"lo": 61826,
+"hi": 76798
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-05",
+"h": 5,
+"model": "weekday_mean",
+"yhat": 58403,
+"lo": 51674,
+"hi": 65273
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-06",
+"h": 6,
+"model": "weekday_mean",
+"yhat": 53880,
+"lo": 46703,
+"hi": 64800
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-07",
+"h": 7,
+"model": "weekday_mean",
+"yhat": 57630,
+"lo": 46665,
+"hi": 66673
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-08",
+"h": 8,
+"model": "weekday_mean",
+"yhat": 60972,
+"lo": 50954,
+"hi": 70625
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-09",
+"h": 9,
+"model": "weekday_mean",
+"yhat": 63024,
+"lo": 50751,
+"hi": 71735
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-10",
+"h": 10,
+"model": "weekday_mean",
+"yhat": 63486,
+"lo": 53392,
+"hi": 71321
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-11",
+"h": 11,
+"model": "weekday_mean",
+"yhat": 66936,
+"lo": 55139,
+"hi": 75393
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-12",
+"h": 12,
+"model": "weekday_mean",
+"yhat": 58403,
+"lo": 51586,
+"hi": 67060
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-13",
+"h": 13,
+"model": "weekday_mean",
+"yhat": 53880,
+"lo": 45921,
+"hi": 61775
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-14",
+"h": 14,
+"model": "weekday_mean",
+"yhat": 57630,
+"lo": 49646,
+"hi": 65600
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-01",
+"h": 1,
+"model": "ets",
+"yhat": 61462,
+"lo": 56100,
+"hi": 67596
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-02",
+"h": 2,
+"model": "ets",
+"yhat": 62647,
+"lo": 57743,
+"hi": 71306
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-03",
+"h": 3,
+"model": "ets",
+"yhat": 63149,
+"lo": 59107,
+"hi": 73330
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-04",
+"h": 4,
+"model": "ets",
+"yhat": 66007,
+"lo": 62145,
+"hi": 78726
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-05",
+"h": 5,
+"model": "ets",
+"yhat": 57262,
+"lo": 51426,
+"hi": 67999
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-06",
+"h": 6,
+"model": "ets",
+"yhat": 50563,
+"lo": 45360,
+"hi": 60203
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-07",
+"h": 7,
+"model": "ets",
+"yhat": 60535,
+"lo": 50351,
+"hi": 79061
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-08",
+"h": 8,
+"model": "ets",
+"yhat": 61462,
+"lo": 54645,
+"hi": 77744
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-09",
+"h": 9,
+"model": "ets",
+"yhat": 62647,
+"lo": 49009,
+"hi": 76952
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-10",
+"h": 10,
+"model": "ets",
+"yhat": 63149,
+"lo": 50770,
+"hi": 74824
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-11",
+"h": 11,
+"model": "ets",
+"yhat": 66007,
+"lo": 52500,
+"hi": 80468
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-12",
+"h": 12,
+"model": "ets",
+"yhat": 57262,
+"lo": 49778,
+"hi": 68978
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-13",
+"h": 13,
+"model": "ets",
+"yhat": 50563,
+"lo": 43151,
+"hi": 60560
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-14",
+"h": 14,
+"model": "ets",
+"yhat": 60535,
+"lo": 53143,
+"hi": 73372
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-01",
+"h": 1,
+"model": "lgbm_nohol",
+"yhat": 62690,
+"lo": 53711,
+"hi": 67923
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-02",
+"h": 2,
+"model": "lgbm_nohol",
+"yhat": 62892,
+"lo": 56196,
+"hi": 69771
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-03",
+"h": 3,
+"model": "lgbm_nohol",
+"yhat": 63615,
+"lo": 59513,
+"hi": 69307
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-04",
+"h": 4,
+"model": "lgbm_nohol",
+"yhat": 68153,
+"lo": 63325,
+"hi": 77124
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-05",
+"h": 5,
+"model": "lgbm_nohol",
+"yhat": 61119,
+"lo": 56050,
+"hi": 68098
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-06",
+"h": 6,
+"model": "lgbm_nohol",
+"yhat": 55800,
+"lo": 50530,
+"hi": 65904
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-07",
+"h": 7,
+"model": "lgbm_nohol",
+"yhat": 62683,
+"lo": 52136,
+"hi": 70217
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-08",
+"h": 8,
+"model": "lgbm_nohol",
+"yhat": 63226,
+"lo": 54889,
+"hi": 70804
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-09",
+"h": 9,
+"model": "lgbm_nohol",
+"yhat": 63408,
+"lo": 52487,
+"hi": 71313
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-10",
+"h": 10,
+"model": "lgbm_nohol",
+"yhat": 63926,
+"lo": 52736,
+"hi": 70073
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-11",
+"h": 11,
+"model": "lgbm_nohol",
+"yhat": 68288,
+"lo": 55781,
+"hi": 73978
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-12",
+"h": 12,
+"model": "lgbm_nohol",
+"yhat": 61502,
+"lo": 54166,
+"hi": 70031
+},
+{
+"mode": "rail_monorail",
+"date": "2026-12-13",
+"h": 13,
+"model": "lgbm_nohol",
+"yhat": 55827,
 "lo": 48779,
-"hi": 62527
+"hi": 62864
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-08",
-"h": 8,
-"model": "seasonal_naive",
-"yhat": 45249,
-"lo": 37944,
-"hi": 53542
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-09",
-"h": 9,
-"model": "seasonal_naive",
-"yhat": 58520,
-"lo": 50676,
-"hi": 71024
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-10",
-"h": 10,
-"model": "seasonal_naive",
-"yhat": 57583,
-"lo": 49404,
-"hi": 66759
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-11",
-"h": 11,
-"model": "seasonal_naive",
-"yhat": 61006,
-"lo": 45906,
-"hi": 80400
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-12",
-"h": 12,
-"model": "seasonal_naive",
-"yhat": 60364,
-"lo": 48737,
-"hi": 73836
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-13",
-"h": 13,
-"model": "seasonal_naive",
-"yhat": 63312,
-"lo": 50410,
-"hi": 78221
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-14",
-"h": 14,
-"model": "seasonal_naive",
-"yhat": 54083,
-"lo": 46546,
-"hi": 65257
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-01",
-"h": 1,
-"model": "weekday_mean",
-"yhat": 47710,
-"lo": 40482,
-"hi": 53820
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-02",
-"h": 2,
-"model": "weekday_mean",
-"yhat": 57976,
-"lo": 47936,
-"hi": 66847
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-03",
-"h": 3,
-"model": "weekday_mean",
-"yhat": 59218,
-"lo": 44868,
-"hi": 68499
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-04",
-"h": 4,
-"model": "weekday_mean",
-"yhat": 59280,
-"lo": 49361,
-"hi": 67983
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-05",
-"h": 5,
-"model": "weekday_mean",
-"yhat": 59602,
-"lo": 53987,
-"hi": 66287
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-06",
-"h": 6,
-"model": "weekday_mean",
-"yhat": 61849,
-"lo": 57449,
-"hi": 70333
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-07",
-"h": 7,
-"model": "weekday_mean",
-"yhat": 53117,
-"lo": 47043,
-"hi": 59024
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-08",
-"h": 8,
-"model": "weekday_mean",
-"yhat": 47710,
-"lo": 40850,
-"hi": 55384
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-09",
-"h": 9,
-"model": "weekday_mean",
-"yhat": 57976,
-"lo": 49377,
-"hi": 67156
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-10",
-"h": 10,
-"model": "weekday_mean",
-"yhat": 59218,
-"lo": 48911,
-"hi": 67903
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-11",
-"h": 11,
-"model": "weekday_mean",
-"yhat": 59280,
-"lo": 47948,
-"hi": 67375
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-12",
-"h": 12,
-"model": "weekday_mean",
-"yhat": 59602,
-"lo": 49981,
-"hi": 66957
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-13",
-"h": 13,
-"model": "weekday_mean",
-"yhat": 61849,
-"lo": 50789,
-"hi": 69663
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-14",
-"h": 14,
-"model": "weekday_mean",
-"yhat": 53117,
-"lo": 46914,
-"hi": 60994
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-01",
-"h": 1,
-"model": "ets",
-"yhat": 47889,
-"lo": 43434,
-"hi": 52782
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-02",
-"h": 2,
-"model": "ets",
-"yhat": 57746,
-"lo": 48850,
-"hi": 65213
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-03",
-"h": 3,
-"model": "ets",
-"yhat": 58442,
-"lo": 48904,
-"hi": 65441
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-04",
-"h": 4,
-"model": "ets",
-"yhat": 59413,
-"lo": 52747,
-"hi": 67816
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-05",
-"h": 5,
-"model": "ets",
-"yhat": 59827,
-"lo": 55181,
-"hi": 66736
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-06",
-"h": 6,
-"model": "ets",
-"yhat": 62707,
-"lo": 58401,
-"hi": 71183
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-07",
-"h": 7,
-"model": "ets",
-"yhat": 54378,
-"lo": 49620,
-"hi": 62289
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-08",
-"h": 8,
-"model": "ets",
-"yhat": 47889,
-"lo": 42600,
-"hi": 55873
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-09",
-"h": 9,
-"model": "ets",
-"yhat": 57746,
-"lo": 49908,
-"hi": 72093
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-10",
-"h": 10,
-"model": "ets",
-"yhat": 58442,
-"lo": 49455,
-"hi": 71783
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-11",
-"h": 11,
-"model": "ets",
-"yhat": 59413,
-"lo": 46623,
-"hi": 71699
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-12",
-"h": 12,
-"model": "ets",
-"yhat": 59827,
-"lo": 49436,
-"hi": 70342
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-13",
-"h": 13,
-"model": "ets",
-"yhat": 62707,
-"lo": 50171,
-"hi": 73609
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-14",
-"h": 14,
-"model": "ets",
-"yhat": 54378,
-"lo": 47871,
-"hi": 65388
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-01",
-"h": 1,
-"model": "lgbm_nohol",
-"yhat": 47695,
-"lo": 41285,
-"hi": 51439
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-02",
-"h": 2,
-"model": "lgbm_nohol",
-"yhat": 58191,
-"lo": 51995,
-"hi": 62487
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-03",
-"h": 3,
-"model": "lgbm_nohol",
-"yhat": 59084,
-"lo": 48760,
-"hi": 64082
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-04",
-"h": 4,
-"model": "lgbm_nohol",
-"yhat": 60215,
-"lo": 53344,
-"hi": 65569
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-05",
-"h": 5,
-"model": "lgbm_nohol",
-"yhat": 59885,
-"lo": 55509,
-"hi": 64799
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-06",
-"h": 6,
-"model": "lgbm_nohol",
-"yhat": 63150,
-"lo": 58651,
-"hi": 70554
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-07",
-"h": 7,
-"model": "lgbm_nohol",
-"yhat": 55163,
-"lo": 49983,
-"hi": 60271
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-08",
-"h": 8,
-"model": "lgbm_nohol",
-"yhat": 48538,
-"lo": 42960,
-"hi": 55363
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-09",
-"h": 9,
-"model": "lgbm_nohol",
-"yhat": 59354,
-"lo": 51436,
-"hi": 65111
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-10",
-"h": 10,
-"model": "lgbm_nohol",
-"yhat": 59888,
-"lo": 51876,
-"hi": 66203
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-11",
-"h": 11,
-"model": "lgbm_nohol",
-"yhat": 61016,
-"lo": 50152,
-"hi": 67108
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-12",
-"h": 12,
-"model": "lgbm_nohol",
-"yhat": 60555,
-"lo": 50474,
-"hi": 65767
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-13",
-"h": 13,
-"model": "lgbm_nohol",
-"yhat": 62998,
-"lo": 50824,
-"hi": 69139
-},
-{
-"mode": "rail_monorail",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm_nohol",
-"yhat": 54376,
-"lo": 47516,
-"hi": 61761
+"yhat": 62931,
+"lo": 54640,
+"hi": 68519
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm",
-"yhat": 47919,
-"lo": 41568,
-"hi": 51977
+"yhat": 62232,
+"lo": 56943,
+"hi": 65894
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm",
-"yhat": 59177,
-"lo": 55220,
-"hi": 63176
+"yhat": 63813,
+"lo": 58607,
+"hi": 69970
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm",
-"yhat": 59061,
-"lo": 53012,
-"hi": 63477
+"yhat": 64025,
+"lo": 60368,
+"hi": 69813
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm",
-"yhat": 60400,
-"lo": 55339,
-"hi": 65478
+"yhat": 68662,
+"lo": 64145,
+"hi": 75453
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm",
-"yhat": 60475,
-"lo": 57011,
-"hi": 64991
+"yhat": 60893,
+"lo": 55147,
+"hi": 65965
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm",
-"yhat": 63870,
-"lo": 59848,
-"hi": 69512
+"yhat": 57366,
+"lo": 52236,
+"hi": 64116
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm",
-"yhat": 61225,
-"lo": 55464,
-"hi": 65955
+"yhat": 62476,
+"lo": 56892,
+"hi": 69207
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm",
-"yhat": 56536,
-"lo": 50203,
-"hi": 63039
+"yhat": 62670,
+"lo": 55878,
+"hi": 68535
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm",
-"yhat": 54813,
-"lo": 49842,
-"hi": 60022
+"yhat": 64291,
+"lo": 56002,
+"hi": 69610
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm",
-"yhat": 58088,
-"lo": 51973,
-"hi": 64242
+"yhat": 64489,
+"lo": 56405,
+"hi": 69295
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm",
-"yhat": 58860,
-"lo": 51476,
-"hi": 63583
+"yhat": 68437,
+"lo": 58968,
+"hi": 74008
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm",
-"yhat": 59299,
-"lo": 51579,
-"hi": 63902
+"yhat": 60119,
+"lo": 52462,
+"hi": 67898
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm",
-"yhat": 61162,
-"lo": 52514,
-"hi": 67089
+"yhat": 56460,
+"lo": 49025,
+"hi": 64341
 },
 {
 "mode": "rail_monorail",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm",
-"yhat": 52236,
-"lo": 45270,
-"hi": 58877
+"yhat": 61298,
+"lo": 55010,
+"hi": 65255
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "seasonal_naive",
-"yhat": 10150,
-"lo": 8689,
-"hi": 11565
+"yhat": 23574,
+"lo": 17797,
+"hi": 26549
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "seasonal_naive",
-"yhat": 19838,
-"lo": 16769,
-"hi": 22436
+"yhat": 23112,
+"lo": 20121,
+"hi": 29847
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "seasonal_naive",
-"yhat": 21934,
-"lo": 17158,
-"hi": 25146
+"yhat": 24005,
+"lo": 22451,
+"hi": 27485
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "seasonal_naive",
-"yhat": 22964,
-"lo": 20253,
-"hi": 29290
+"yhat": 23605,
+"lo": 22398,
+"hi": 29017
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "seasonal_naive",
-"yhat": 22819,
-"lo": 21459,
-"hi": 25736
+"yhat": 12509,
+"lo": 11125,
+"hi": 14565
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "seasonal_naive",
-"yhat": 22717,
-"lo": 21630,
-"hi": 27464
+"yhat": 11744,
+"lo": 10130,
+"hi": 14199
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "seasonal_naive",
-"yhat": 11737,
-"lo": 10586,
-"hi": 13570
+"yhat": 22619,
+"lo": 18401,
+"hi": 28362
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "seasonal_naive",
-"yhat": 10150,
-"lo": 8511,
-"hi": 12010
+"yhat": 23574,
+"lo": 19765,
+"hi": 27280
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "seasonal_naive",
-"yhat": 19838,
-"lo": 17179,
-"hi": 24077
+"yhat": 23112,
+"lo": 17357,
+"hi": 30760
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "seasonal_naive",
-"yhat": 21934,
-"lo": 18818,
-"hi": 25430
+"yhat": 24005,
+"lo": 19408,
+"hi": 29363
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "seasonal_naive",
-"yhat": 22964,
-"lo": 17280,
-"hi": 30265
+"yhat": 23605,
+"lo": 19018,
+"hi": 29164
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "seasonal_naive",
-"yhat": 22819,
-"lo": 18423,
-"hi": 27912
+"yhat": 12509,
+"lo": 10766,
+"hi": 15094
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "seasonal_naive",
-"yhat": 22717,
-"lo": 18087,
-"hi": 28067
+"yhat": 11744,
+"lo": 9856,
+"hi": 14306
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "seasonal_naive",
-"yhat": 11737,
-"lo": 10101,
-"hi": 14162
+"yhat": 22619,
+"lo": 19857,
+"hi": 25936
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "weekday_mean",
-"yhat": 11008,
-"lo": 9340,
-"hi": 12418
+"yhat": 23376,
+"lo": 17775,
+"hi": 27040
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "weekday_mean",
-"yhat": 22288,
-"lo": 18429,
-"hi": 25699
+"yhat": 23092,
+"lo": 19231,
+"hi": 26583
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "weekday_mean",
-"yhat": 23200,
-"lo": 17578,
-"hi": 26837
+"yhat": 23419,
+"lo": 21132,
+"hi": 26175
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "weekday_mean",
-"yhat": 23213,
-"lo": 19329,
-"hi": 26621
+"yhat": 23772,
+"lo": 21958,
+"hi": 27275
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "weekday_mean",
-"yhat": 23304,
-"lo": 21108,
-"hi": 25918
+"yhat": 12682,
+"lo": 11221,
+"hi": 14174
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "weekday_mean",
-"yhat": 23180,
-"lo": 21531,
-"hi": 26359
+"yhat": 13803,
+"lo": 11964,
+"hi": 16601
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "weekday_mean",
-"yhat": 11724,
-"lo": 10384,
-"hi": 13029
+"yhat": 20926,
+"lo": 16944,
+"hi": 24210
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "weekday_mean",
-"yhat": 11008,
-"lo": 9425,
-"hi": 12778
+"yhat": 23376,
+"lo": 19536,
+"hi": 27078
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "weekday_mean",
-"yhat": 22288,
-"lo": 18982,
-"hi": 25818
+"yhat": 23092,
+"lo": 18595,
+"hi": 26283
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "weekday_mean",
-"yhat": 23200,
-"lo": 19162,
-"hi": 26603
+"yhat": 23419,
+"lo": 19695,
+"hi": 26309
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "weekday_mean",
-"yhat": 23213,
-"lo": 18776,
-"hi": 26383
+"yhat": 23772,
+"lo": 19583,
+"hi": 26776
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "weekday_mean",
-"yhat": 23304,
-"lo": 19542,
-"hi": 26180
+"yhat": 12682,
+"lo": 11202,
+"hi": 14562
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "weekday_mean",
-"yhat": 23180,
-"lo": 19035,
-"hi": 26108
+"yhat": 13803,
+"lo": 11764,
+"hi": 15826
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "weekday_mean",
-"yhat": 11724,
-"lo": 10355,
-"hi": 13463
+"yhat": 20926,
+"lo": 18027,
+"hi": 23820
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "ets",
-"yhat": 11039,
-"lo": 10012,
-"hi": 12167
+"yhat": 23104,
+"lo": 21088,
+"hi": 25410
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "ets",
-"yhat": 21714,
-"lo": 18369,
-"hi": 24522
+"yhat": 22659,
+"lo": 20885,
+"hi": 25791
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "ets",
-"yhat": 21846,
-"lo": 18280,
-"hi": 24462
+"yhat": 23459,
+"lo": 21957,
+"hi": 27241
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "ets",
-"yhat": 21377,
-"lo": 18979,
-"hi": 24401
+"yhat": 23683,
+"lo": 22297,
+"hi": 28246
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "ets",
-"yhat": 22426,
-"lo": 20684,
-"hi": 25016
+"yhat": 12475,
+"lo": 11203,
+"hi": 14814
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "ets",
-"yhat": 22649,
-"lo": 21094,
-"hi": 25711
+"yhat": 11986,
+"lo": 10753,
+"hi": 14272
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "ets",
-"yhat": 11865,
-"lo": 10827,
-"hi": 13591
+"yhat": 22052,
+"lo": 18342,
+"hi": 28800
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "ets",
-"yhat": 11021,
-"lo": 9804,
-"hi": 12859
+"yhat": 23063,
+"lo": 20505,
+"hi": 29173
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "ets",
-"yhat": 21680,
-"lo": 18737,
-"hi": 27066
+"yhat": 22619,
+"lo": 17695,
+"hi": 27785
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "ets",
-"yhat": 21812,
-"lo": 18457,
-"hi": 26791
+"yhat": 23418,
+"lo": 18827,
+"hi": 27748
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "ets",
-"yhat": 21344,
-"lo": 16749,
-"hi": 25758
+"yhat": 23642,
+"lo": 18804,
+"hi": 28821
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "ets",
-"yhat": 22391,
-"lo": 18502,
-"hi": 26327
+"yhat": 12453,
+"lo": 10825,
+"hi": 15001
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "ets",
-"yhat": 22614,
-"lo": 18093,
-"hi": 26546
+"yhat": 11966,
+"lo": 10212,
+"hi": 14332
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "ets",
-"yhat": 11847,
-"lo": 10429,
-"hi": 14246
+"yhat": 22014,
+"lo": 19326,
+"hi": 26683
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm_nohol",
-"yhat": 10342,
-"lo": 8952,
-"hi": 11154
+"yhat": 23491,
+"lo": 20126,
+"hi": 25452
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm_nohol",
-"yhat": 21648,
-"lo": 19342,
-"hi": 23245
+"yhat": 23013,
+"lo": 20563,
+"hi": 25530
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm_nohol",
-"yhat": 22625,
-"lo": 18671,
-"hi": 24539
+"yhat": 23449,
+"lo": 21937,
+"hi": 25547
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm_nohol",
-"yhat": 22843,
-"lo": 20236,
-"hi": 24874
+"yhat": 23415,
+"lo": 21756,
+"hi": 26497
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm_nohol",
-"yhat": 22842,
-"lo": 21173,
-"hi": 24716
+"yhat": 12928,
+"lo": 11855,
+"hi": 14404
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm_nohol",
-"yhat": 22705,
-"lo": 21087,
-"hi": 25367
+"yhat": 14271,
+"lo": 12923,
+"hi": 16855
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm_nohol",
-"yhat": 12058,
-"lo": 10926,
-"hi": 13175
+"yhat": 22038,
+"lo": 18330,
+"hi": 24687
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm_nohol",
-"yhat": 10625,
-"lo": 9404,
-"hi": 12119
+"yhat": 23572,
+"lo": 20464,
+"hi": 26397
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm_nohol",
-"yhat": 21923,
-"lo": 18998,
-"hi": 24049
+"yhat": 23062,
+"lo": 19090,
+"hi": 25937
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm_nohol",
-"yhat": 22789,
-"lo": 19740,
-"hi": 25192
+"yhat": 23515,
+"lo": 19398,
+"hi": 25776
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm_nohol",
-"yhat": 23057,
-"lo": 18951,
-"hi": 25359
+"yhat": 23189,
+"lo": 18942,
+"hi": 25121
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm_nohol",
-"yhat": 23015,
-"lo": 19183,
-"hi": 24996
+"yhat": 12958,
+"lo": 11412,
+"hi": 14755
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm_nohol",
-"yhat": 22696,
-"lo": 18310,
-"hi": 24908
+"yhat": 14285,
+"lo": 12482,
+"hi": 16086
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm_nohol",
-"yhat": 11999,
-"lo": 10485,
-"hi": 13629
+"yhat": 21606,
+"lo": 18759,
+"hi": 23524
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm",
-"yhat": 10269,
-"lo": 8908,
-"hi": 11138
+"yhat": 23281,
+"lo": 21302,
+"hi": 24651
 },
 {
 "mode": "rail_komuter",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm",
-"yhat": 21537,
-"lo": 20096,
-"hi": 22992
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-03",
-"h": 3,
-"model": "lgbm",
-"yhat": 22568,
-"lo": 20256,
-"hi": 24255
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-04",
-"h": 4,
-"model": "lgbm",
-"yhat": 22988,
-"lo": 21062,
-"hi": 24922
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-05",
-"h": 5,
-"model": "lgbm",
-"yhat": 23428,
-"lo": 22086,
-"hi": 25178
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-06",
-"h": 6,
-"model": "lgbm",
-"yhat": 23744,
-"lo": 22248,
-"hi": 25841
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-07",
-"h": 7,
-"model": "lgbm",
-"yhat": 14102,
-"lo": 12775,
-"hi": 15192
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-08",
-"h": 8,
-"model": "lgbm",
-"yhat": 13449,
-"lo": 11942,
-"hi": 14996
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-09",
-"h": 9,
-"model": "lgbm",
-"yhat": 15175,
-"lo": 13799,
-"hi": 16618
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-10",
-"h": 10,
-"model": "lgbm",
-"yhat": 21323,
-"lo": 19078,
-"hi": 23582
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-11",
-"h": 11,
-"model": "lgbm",
-"yhat": 22307,
-"lo": 19509,
-"hi": 24098
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-12",
-"h": 12,
-"model": "lgbm",
-"yhat": 22471,
-"lo": 19546,
-"hi": 24216
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-13",
-"h": 13,
-"model": "lgbm",
-"yhat": 22024,
-"lo": 18910,
-"hi": 24159
-},
-{
-"mode": "rail_komuter",
-"date": "2026-11-14",
-"h": 14,
-"model": "lgbm",
-"yhat": 11587,
-"lo": 10042,
-"hi": 13060
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-01",
-"h": 1,
-"model": "seasonal_naive",
-"yhat": 20044,
-"lo": 17159,
-"hi": 22839
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-02",
-"h": 2,
-"model": "seasonal_naive",
-"yhat": 16387,
-"lo": 13852,
-"hi": 18533
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-03",
-"h": 3,
-"model": "seasonal_naive",
-"yhat": 14120,
-"lo": 11045,
-"hi": 16188
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-04",
-"h": 4,
-"model": "seasonal_naive",
-"yhat": 14073,
-"lo": 12412,
-"hi": 17950
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-05",
-"h": 5,
-"model": "seasonal_naive",
-"yhat": 16715,
-"lo": 15719,
-"hi": 18852
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-06",
-"h": 6,
-"model": "seasonal_naive",
-"yhat": 20034,
-"lo": 19075,
-"hi": 24220
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-07",
-"h": 7,
-"model": "seasonal_naive",
-"yhat": 18528,
-"lo": 16711,
-"hi": 21421
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-08",
-"h": 8,
-"model": "seasonal_naive",
-"yhat": 20044,
-"lo": 16808,
-"hi": 23718
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-09",
-"h": 9,
-"model": "seasonal_naive",
-"yhat": 16387,
-"lo": 14190,
-"hi": 19889
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-10",
-"h": 10,
-"model": "seasonal_naive",
-"yhat": 14120,
-"lo": 12114,
-"hi": 16370
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-11",
-"h": 11,
-"model": "seasonal_naive",
-"yhat": 14073,
-"lo": 10590,
-"hi": 18547
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-12",
-"h": 12,
-"model": "seasonal_naive",
-"yhat": 16715,
-"lo": 13495,
-"hi": 20446
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-13",
-"h": 13,
-"model": "seasonal_naive",
-"yhat": 20034,
-"lo": 15951,
-"hi": 24752
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-14",
-"h": 14,
-"model": "seasonal_naive",
-"yhat": 18528,
-"lo": 15946,
-"hi": 22356
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-01",
-"h": 1,
-"model": "weekday_mean",
-"yhat": 20950,
-"lo": 17776,
-"hi": 23633
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-02",
-"h": 2,
-"model": "weekday_mean",
-"yhat": 17030,
-"lo": 14081,
-"hi": 19636
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-03",
-"h": 3,
-"model": "weekday_mean",
-"yhat": 14571,
-"lo": 11040,
-"hi": 16854
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-04",
-"h": 4,
-"model": "weekday_mean",
-"yhat": 14370,
-"lo": 11965,
-"hi": 16479
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-05",
-"h": 5,
-"model": "weekday_mean",
-"yhat": 18129,
-"lo": 16421,
-"hi": 20162
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-06",
-"h": 6,
-"model": "weekday_mean",
-"yhat": 22246,
-"lo": 20664,
-"hi": 25298
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-07",
-"h": 7,
-"model": "weekday_mean",
-"yhat": 19240,
-"lo": 17040,
-"hi": 21380
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-08",
-"h": 8,
-"model": "weekday_mean",
-"yhat": 20950,
-"lo": 17937,
-"hi": 24319
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-09",
-"h": 9,
-"model": "weekday_mean",
-"yhat": 17030,
-"lo": 14504,
-"hi": 19727
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-10",
-"h": 10,
-"model": "weekday_mean",
-"yhat": 14571,
-"lo": 12035,
-"hi": 16708
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-11",
-"h": 11,
-"model": "weekday_mean",
-"yhat": 14370,
-"lo": 11622,
-"hi": 16332
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-12",
-"h": 12,
-"model": "weekday_mean",
-"yhat": 18129,
-"lo": 15202,
-"hi": 20366
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-13",
-"h": 13,
-"model": "weekday_mean",
-"yhat": 22246,
-"lo": 18268,
+"yhat": 22852,
+"lo": 20988,
 "hi": 25057
 },
 {
+"mode": "rail_komuter",
+"date": "2026-12-03",
+"h": 3,
+"model": "lgbm",
+"yhat": 22969,
+"lo": 21657,
+"hi": 25045
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-04",
+"h": 4,
+"model": "lgbm",
+"yhat": 23261,
+"lo": 21731,
+"hi": 25562
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-05",
+"h": 5,
+"model": "lgbm",
+"yhat": 12774,
+"lo": 11568,
+"hi": 13838
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-06",
+"h": 6,
+"model": "lgbm",
+"yhat": 13501,
+"lo": 12294,
+"hi": 15090
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-07",
+"h": 7,
+"model": "lgbm",
+"yhat": 22050,
+"lo": 20079,
+"hi": 24426
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-08",
+"h": 8,
+"model": "lgbm",
+"yhat": 23541,
+"lo": 20990,
+"hi": 25744
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-09",
+"h": 9,
+"model": "lgbm",
+"yhat": 23179,
+"lo": 20190,
+"hi": 25097
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-10",
+"h": 10,
+"model": "lgbm",
+"yhat": 23701,
+"lo": 20729,
+"hi": 25467
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-11",
+"h": 11,
+"model": "lgbm",
+"yhat": 14930,
+"lo": 12864,
+"hi": 16145
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-12",
+"h": 12,
+"model": "lgbm",
+"yhat": 13126,
+"lo": 11455,
+"hi": 14825
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-13",
+"h": 13,
+"model": "lgbm",
+"yhat": 14357,
+"lo": 12466,
+"hi": 16361
+},
+{
+"mode": "rail_komuter",
+"date": "2026-12-14",
+"h": 14,
+"model": "lgbm",
+"yhat": 21150,
+"lo": 18981,
+"hi": 22516
+},
+{
 "mode": "rail_komuter_utara",
-"date": "2026-11-14",
+"date": "2026-12-01",
+"h": 1,
+"model": "seasonal_naive",
+"yhat": 13803,
+"lo": 10421,
+"hi": 15545
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-02",
+"h": 2,
+"model": "seasonal_naive",
+"yhat": 14003,
+"lo": 12191,
+"hi": 18084
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-03",
+"h": 3,
+"model": "seasonal_naive",
+"yhat": 18181,
+"lo": 17004,
+"hi": 20816
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-04",
+"h": 4,
+"model": "seasonal_naive",
+"yhat": 21443,
+"lo": 20347,
+"hi": 26360
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-05",
+"h": 5,
+"model": "seasonal_naive",
+"yhat": 19662,
+"lo": 17486,
+"hi": 22894
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-06",
+"h": 6,
+"model": "seasonal_naive",
+"yhat": 20407,
+"lo": 17603,
+"hi": 24672
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-07",
+"h": 7,
+"model": "seasonal_naive",
+"yhat": 17088,
+"lo": 13901,
+"hi": 21427
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-08",
+"h": 8,
+"model": "seasonal_naive",
+"yhat": 13803,
+"lo": 11572,
+"hi": 15973
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-09",
+"h": 9,
+"model": "seasonal_naive",
+"yhat": 14003,
+"lo": 10516,
+"hi": 18637
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-10",
+"h": 10,
+"model": "seasonal_naive",
+"yhat": 18181,
+"lo": 14699,
+"hi": 22239
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-11",
+"h": 11,
+"model": "seasonal_naive",
+"yhat": 21443,
+"lo": 17276,
+"hi": 26493
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-12",
+"h": 12,
+"model": "seasonal_naive",
+"yhat": 19662,
+"lo": 16922,
+"hi": 23724
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-13",
+"h": 13,
+"model": "seasonal_naive",
+"yhat": 20407,
+"lo": 17127,
+"hi": 24859
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-14",
+"h": 14,
+"model": "seasonal_naive",
+"yhat": 17088,
+"lo": 15001,
+"hi": 19594
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-01",
+"h": 1,
+"model": "weekday_mean",
+"yhat": 15898,
+"lo": 12089,
+"hi": 18390
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-02",
+"h": 2,
+"model": "weekday_mean",
+"yhat": 14896,
+"lo": 12406,
+"hi": 17149
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-03",
+"h": 3,
+"model": "weekday_mean",
+"yhat": 19011,
+"lo": 17155,
+"hi": 21248
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-04",
+"h": 4,
+"model": "weekday_mean",
+"yhat": 22072,
+"lo": 20387,
+"hi": 25324
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-05",
+"h": 5,
+"model": "weekday_mean",
+"yhat": 19722,
+"lo": 17450,
+"hi": 22042
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-06",
+"h": 6,
+"model": "weekday_mean",
+"yhat": 20511,
+"lo": 17779,
+"hi": 24668
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-07",
+"h": 7,
+"model": "weekday_mean",
+"yhat": 19035,
+"lo": 15413,
+"hi": 22022
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-08",
+"h": 8,
+"model": "weekday_mean",
+"yhat": 15898,
+"lo": 13286,
+"hi": 18416
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-09",
+"h": 9,
+"model": "weekday_mean",
+"yhat": 14896,
+"lo": 11995,
+"hi": 16956
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-10",
+"h": 10,
+"model": "weekday_mean",
+"yhat": 19011,
+"lo": 15988,
+"hi": 21357
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-11",
+"h": 11,
+"model": "weekday_mean",
+"yhat": 22072,
+"lo": 18182,
+"hi": 24861
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-12",
+"h": 12,
+"model": "weekday_mean",
+"yhat": 19722,
+"lo": 17420,
+"hi": 22646
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-13",
+"h": 13,
+"model": "weekday_mean",
+"yhat": 20511,
+"lo": 17481,
+"hi": 23517
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-14",
 "h": 14,
 "model": "weekday_mean",
-"yhat": 19240,
-"lo": 16993,
-"hi": 22093
+"yhat": 19035,
+"lo": 16398,
+"hi": 21667
 },
 {
 "mode": "rail_komuter_utara",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "ets",
-"yhat": 19773,
-"lo": 17934,
-"hi": 21794
+"yhat": 15354,
+"lo": 14014,
+"hi": 16886
 },
 {
 "mode": "rail_komuter_utara",
-"date": "2026-11-02",
+"date": "2026-12-02",
 "h": 2,
 "model": "ets",
-"yhat": 16744,
-"lo": 14164,
-"hi": 18909
+"yhat": 15293,
+"lo": 14096,
+"hi": 17407
 },
 {
 "mode": "rail_komuter_utara",
-"date": "2026-11-03",
+"date": "2026-12-03",
 "h": 3,
 "model": "ets",
-"yhat": 14853,
-"lo": 12429,
-"hi": 16632
+"yhat": 18019,
+"lo": 16866,
+"hi": 20925
 },
 {
 "mode": "rail_komuter_utara",
-"date": "2026-11-04",
+"date": "2026-12-04",
 "h": 4,
 "model": "ets",
-"yhat": 14849,
-"lo": 13183,
-"hi": 16949
+"yhat": 20884,
+"lo": 19662,
+"hi": 24908
 },
 {
 "mode": "rail_komuter_utara",
-"date": "2026-11-05",
+"date": "2026-12-05",
 "h": 5,
 "model": "ets",
-"yhat": 17541,
-"lo": 16178,
-"hi": 19566
+"yhat": 18636,
+"lo": 16736,
+"hi": 22130
 },
 {
 "mode": "rail_komuter_utara",
-"date": "2026-11-06",
+"date": "2026-12-06",
 "h": 6,
 "model": "ets",
-"yhat": 20392,
-"lo": 18992,
-"hi": 23148
+"yhat": 20239,
+"lo": 18156,
+"hi": 24098
 },
 {
 "mode": "rail_komuter_utara",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "ets",
-"yhat": 18161,
-"lo": 16572,
-"hi": 20803
+"yhat": 17300,
+"lo": 14390,
+"hi": 22595
 },
 {
 "mode": "rail_komuter_utara",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "ets",
-"yhat": 19773,
-"lo": 17590,
-"hi": 23070
+"yhat": 15354,
+"lo": 13651,
+"hi": 19421
 },
 {
 "mode": "rail_komuter_utara",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "ets",
-"yhat": 16744,
-"lo": 14471,
-"hi": 20904
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-10",
-"h": 10,
-"model": "ets",
-"yhat": 14853,
-"lo": 12569,
-"hi": 18244
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-11",
-"h": 11,
-"model": "ets",
-"yhat": 14849,
-"lo": 11652,
-"hi": 17919
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-12",
-"h": 12,
-"model": "ets",
-"yhat": 17541,
-"lo": 14494,
-"hi": 20624
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-13",
-"h": 13,
-"model": "ets",
-"yhat": 20392,
-"lo": 16315,
-"hi": 23937
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-14",
-"h": 14,
-"model": "ets",
-"yhat": 18161,
-"lo": 15988,
-"hi": 21838
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-01",
-"h": 1,
-"model": "lgbm_nohol",
-"yhat": 20038,
-"lo": 17345,
-"hi": 21611
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-02",
-"h": 2,
-"model": "lgbm_nohol",
-"yhat": 16338,
-"lo": 14598,
-"hi": 17544
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-03",
-"h": 3,
-"model": "lgbm_nohol",
-"yhat": 14151,
-"lo": 11678,
-"hi": 15348
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-04",
-"h": 4,
-"model": "lgbm_nohol",
-"yhat": 13947,
-"lo": 12356,
-"hi": 15188
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-05",
-"h": 5,
-"model": "lgbm_nohol",
-"yhat": 18059,
-"lo": 16739,
-"hi": 19540
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-06",
-"h": 6,
-"model": "lgbm_nohol",
-"yhat": 21366,
-"lo": 19844,
-"hi": 23871
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-07",
-"h": 7,
-"model": "lgbm_nohol",
-"yhat": 19413,
-"lo": 17590,
-"hi": 21211
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-08",
-"h": 8,
-"model": "lgbm_nohol",
-"yhat": 20828,
-"lo": 18434,
-"hi": 23757
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-09",
-"h": 9,
-"model": "lgbm_nohol",
-"yhat": 16933,
-"lo": 14674,
-"hi": 18576
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-10",
-"h": 10,
-"model": "lgbm_nohol",
-"yhat": 14436,
-"lo": 12505,
-"hi": 15959
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-11",
-"h": 11,
-"model": "lgbm_nohol",
-"yhat": 14180,
-"lo": 11655,
-"hi": 15596
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-12",
-"h": 12,
-"model": "lgbm_nohol",
-"yhat": 18338,
-"lo": 15285,
-"hi": 19917
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-13",
-"h": 13,
-"model": "lgbm_nohol",
-"yhat": 21525,
-"lo": 17365,
-"hi": 23623
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-14",
-"h": 14,
-"model": "lgbm_nohol",
-"yhat": 19372,
-"lo": 16928,
-"hi": 22003
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-01",
-"h": 1,
-"model": "lgbm",
-"yhat": 20132,
-"lo": 17464,
-"hi": 21837
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-02",
-"h": 2,
-"model": "lgbm",
-"yhat": 16862,
-"lo": 15735,
-"hi": 18002
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-03",
-"h": 3,
-"model": "lgbm",
-"yhat": 14850,
-"lo": 13329,
-"hi": 15960
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-04",
-"h": 4,
-"model": "lgbm",
-"yhat": 16618,
-"lo": 15225,
-"hi": 18015
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-05",
-"h": 5,
-"model": "lgbm",
-"yhat": 19943,
-"lo": 18801,
-"hi": 21433
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-06",
-"h": 6,
-"model": "lgbm",
-"yhat": 20716,
-"lo": 19411,
-"hi": 22546
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-07",
-"h": 7,
-"model": "lgbm",
-"yhat": 20434,
-"lo": 18511,
-"hi": 22013
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-08",
-"h": 8,
-"model": "lgbm",
-"yhat": 22524,
-"lo": 20001,
-"hi": 25115
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-09",
-"h": 9,
-"model": "lgbm",
-"yhat": 20005,
-"lo": 18191,
-"hi": 21907
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-10",
-"h": 10,
-"model": "lgbm",
-"yhat": 17810,
-"lo": 15935,
-"hi": 19697
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-11",
-"h": 11,
-"model": "lgbm",
-"yhat": 16812,
-"lo": 14703,
-"hi": 18161
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-12",
-"h": 12,
-"model": "lgbm",
-"yhat": 17864,
-"lo": 15538,
-"hi": 19250
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-13",
-"h": 13,
-"model": "lgbm",
-"yhat": 21137,
-"lo": 18148,
-"hi": 23186
-},
-{
-"mode": "rail_komuter_utara",
-"date": "2026-11-14",
-"h": 14,
-"model": "lgbm",
-"yhat": 18731,
-"lo": 16233,
-"hi": 21113
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-01",
-"h": 1,
-"model": "seasonal_naive",
-"yhat": 20340,
-"lo": 17412,
-"hi": 23176
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-02",
-"h": 2,
-"model": "seasonal_naive",
-"yhat": 16611,
-"lo": 14041,
+"yhat": 15293,
+"lo": 11964,
 "hi": 18786
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-03",
-"h": 3,
-"model": "seasonal_naive",
-"yhat": 13296,
-"lo": 10401,
-"hi": 15243
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-04",
-"h": 4,
-"model": "seasonal_naive",
-"yhat": 13235,
-"lo": 11673,
-"hi": 16881
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-05",
-"h": 5,
-"model": "seasonal_naive",
-"yhat": 14396,
-"lo": 13538,
-"hi": 16236
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-06",
-"h": 6,
-"model": "seasonal_naive",
-"yhat": 19567,
-"lo": 18631,
-"hi": 23656
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-07",
-"h": 7,
-"model": "seasonal_naive",
-"yhat": 18507,
-"lo": 16692,
-"hi": 21397
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-08",
-"h": 8,
-"model": "seasonal_naive",
-"yhat": 20340,
-"lo": 17056,
-"hi": 24068
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-09",
-"h": 9,
-"model": "seasonal_naive",
-"yhat": 16611,
-"lo": 14384,
-"hi": 20160
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-10",
-"h": 10,
-"model": "seasonal_naive",
-"yhat": 13296,
-"lo": 11407,
-"hi": 15415
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-11",
-"h": 11,
-"model": "seasonal_naive",
-"yhat": 13235,
-"lo": 9959,
-"hi": 17443
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-12",
-"h": 12,
-"model": "seasonal_naive",
-"yhat": 14396,
-"lo": 11623,
-"hi": 17609
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-13",
-"h": 13,
-"model": "seasonal_naive",
-"yhat": 19567,
-"lo": 15579,
-"hi": 24175
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-14",
-"h": 14,
-"model": "seasonal_naive",
-"yhat": 18507,
-"lo": 15928,
-"hi": 22331
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-01",
-"h": 1,
-"model": "weekday_mean",
-"yhat": 20954,
-"lo": 17780,
-"hi": 23638
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-02",
-"h": 2,
-"model": "weekday_mean",
-"yhat": 16649,
-"lo": 13766,
-"hi": 19196
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-03",
-"h": 3,
-"model": "weekday_mean",
-"yhat": 13412,
-"lo": 10162,
-"hi": 15514
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-04",
-"h": 4,
-"model": "weekday_mean",
-"yhat": 13403,
-"lo": 11160,
-"hi": 15371
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-05",
-"h": 5,
-"model": "weekday_mean",
-"yhat": 15644,
-"lo": 14170,
-"hi": 17399
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-06",
-"h": 6,
-"model": "weekday_mean",
-"yhat": 19900,
-"lo": 18484,
-"hi": 22629
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-07",
-"h": 7,
-"model": "weekday_mean",
-"yhat": 19141,
-"lo": 16953,
-"hi": 21270
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-08",
-"h": 8,
-"model": "weekday_mean",
-"yhat": 20954,
-"lo": 17941,
-"hi": 24325
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-09",
-"h": 9,
-"model": "weekday_mean",
-"yhat": 16649,
-"lo": 14179,
-"hi": 19285
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-10",
-"h": 10,
-"model": "weekday_mean",
-"yhat": 13412,
-"lo": 11078,
-"hi": 15379
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-11",
-"h": 11,
-"model": "weekday_mean",
-"yhat": 13403,
-"lo": 10841,
-"hi": 15233
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-12",
-"h": 12,
-"model": "weekday_mean",
-"yhat": 15644,
-"lo": 13119,
-"hi": 17575
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-13",
-"h": 13,
-"model": "weekday_mean",
-"yhat": 19900,
-"lo": 16341,
-"hi": 22414
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-14",
-"h": 14,
-"model": "weekday_mean",
-"yhat": 19141,
-"lo": 16906,
-"hi": 21980
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-01",
-"h": 1,
-"model": "ets",
-"yhat": 19649,
-"lo": 17821,
-"hi": 21656
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-02",
-"h": 2,
-"model": "ets",
-"yhat": 16078,
-"lo": 13601,
-"hi": 18157
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-03",
-"h": 3,
-"model": "ets",
-"yhat": 13996,
-"lo": 11712,
-"hi": 15672
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-04",
-"h": 4,
-"model": "ets",
-"yhat": 14104,
-"lo": 12521,
-"hi": 16098
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-05",
-"h": 5,
-"model": "ets",
-"yhat": 15794,
-"lo": 14567,
-"hi": 17618
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-06",
-"h": 6,
-"model": "ets",
-"yhat": 19289,
-"lo": 17964,
-"hi": 21896
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-07",
-"h": 7,
-"model": "ets",
-"yhat": 18519,
-"lo": 16899,
-"hi": 21213
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-08",
-"h": 8,
-"model": "ets",
-"yhat": 19662,
-"lo": 17490,
-"hi": 22940
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-09",
-"h": 9,
-"model": "ets",
-"yhat": 16088,
-"lo": 13904,
-"hi": 20085
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-10",
+"mode": "rail_komuter_utara",
+"date": "2026-12-10",
 "h": 10,
 "model": "ets",
-"yhat": 14005,
-"lo": 11851,
-"hi": 17202
+"yhat": 18019,
+"lo": 14487,
+"hi": 21351
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-11",
+"mode": "rail_komuter_utara",
+"date": "2026-12-11",
 "h": 11,
 "model": "ets",
-"yhat": 14113,
-"lo": 11074,
-"hi": 17031
+"yhat": 20884,
+"lo": 16610,
+"hi": 25459
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-12",
+"mode": "rail_komuter_utara",
+"date": "2026-12-12",
 "h": 12,
 "model": "ets",
-"yhat": 15804,
-"lo": 13059,
-"hi": 18582
+"yhat": 18636,
+"lo": 16200,
+"hi": 22449
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-13",
+"mode": "rail_komuter_utara",
+"date": "2026-12-13",
 "h": 13,
 "model": "ets",
-"yhat": 19301,
-"lo": 15442,
-"hi": 22656
+"yhat": 20239,
+"lo": 17272,
+"hi": 24241
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-14",
+"mode": "rail_komuter_utara",
+"date": "2026-12-14",
 "h": 14,
 "model": "ets",
-"yhat": 18531,
-"lo": 16313,
-"hi": 22283
+"yhat": 17300,
+"lo": 15188,
+"hi": 20969
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-01",
+"mode": "rail_komuter_utara",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm_nohol",
-"yhat": 20356,
-"lo": 17620,
-"hi": 21954
+"yhat": 14480,
+"lo": 12406,
+"hi": 15689
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-02",
+"mode": "rail_komuter_utara",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm_nohol",
-"yhat": 16375,
-"lo": 14631,
-"hi": 17583
+"yhat": 14312,
+"lo": 12788,
+"hi": 15877
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-03",
+"mode": "rail_komuter_utara",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm_nohol",
-"yhat": 13305,
-"lo": 10980,
-"hi": 14431
+"yhat": 18906,
+"lo": 17687,
+"hi": 20598
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-04",
+"mode": "rail_komuter_utara",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm_nohol",
-"yhat": 13407,
-"lo": 11877,
-"hi": 14599
+"yhat": 21603,
+"lo": 20073,
+"hi": 24447
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-05",
+"mode": "rail_komuter_utara",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm_nohol",
-"yhat": 16267,
-"lo": 15079,
-"hi": 17602
+"yhat": 20197,
+"lo": 18522,
+"hi": 22503
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-06",
+"mode": "rail_komuter_utara",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm_nohol",
-"yhat": 19705,
-"lo": 18301,
-"hi": 22015
+"yhat": 20815,
+"lo": 18849,
+"hi": 24584
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-07",
+"mode": "rail_komuter_utara",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm_nohol",
-"yhat": 19149,
-"lo": 17351,
-"hi": 20922
+"yhat": 17846,
+"lo": 14843,
+"hi": 19991
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-08",
+"mode": "rail_komuter_utara",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm_nohol",
-"yhat": 20890,
-"lo": 18490,
-"hi": 23828
+"yhat": 15077,
+"lo": 13089,
+"hi": 16885
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-09",
+"mode": "rail_komuter_utara",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm_nohol",
-"yhat": 16834,
-"lo": 14589,
-"hi": 18467
+"yhat": 14996,
+"lo": 12413,
+"hi": 16866
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-10",
+"mode": "rail_komuter_utara",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm_nohol",
-"yhat": 13522,
-"lo": 11713,
-"hi": 14948
+"yhat": 19063,
+"lo": 15726,
+"hi": 20896
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-11",
+"mode": "rail_komuter_utara",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm_nohol",
-"yhat": 13594,
-"lo": 11173,
-"hi": 14951
+"yhat": 21456,
+"lo": 17526,
+"hi": 23243
 },
 {
-"mode": "rail_ets",
-"date": "2026-11-12",
+"mode": "rail_komuter_utara",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm_nohol",
-"yhat": 16419,
-"lo": 13686,
-"hi": 17833
+"yhat": 20133,
+"lo": 17732,
+"hi": 22925
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-13",
+"h": 13,
+"model": "lgbm_nohol",
+"yhat": 20428,
+"lo": 17849,
+"hi": 23003
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-14",
+"h": 14,
+"model": "lgbm_nohol",
+"yhat": 17776,
+"lo": 15434,
+"hi": 19354
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-01",
+"h": 1,
+"model": "lgbm",
+"yhat": 14320,
+"lo": 13103,
+"hi": 15163
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-02",
+"h": 2,
+"model": "lgbm",
+"yhat": 14214,
+"lo": 13054,
+"hi": 15585
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-03",
+"h": 3,
+"model": "lgbm",
+"yhat": 18820,
+"lo": 17745,
+"hi": 20522
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-04",
+"h": 4,
+"model": "lgbm",
+"yhat": 21371,
+"lo": 19965,
+"hi": 23485
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-05",
+"h": 5,
+"model": "lgbm",
+"yhat": 19988,
+"lo": 18102,
+"hi": 21653
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-06",
+"h": 6,
+"model": "lgbm",
+"yhat": 20437,
+"lo": 18609,
+"hi": 22842
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-07",
+"h": 7,
+"model": "lgbm",
+"yhat": 17873,
+"lo": 16276,
+"hi": 19799
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-08",
+"h": 8,
+"model": "lgbm",
+"yhat": 14808,
+"lo": 13203,
+"hi": 16194
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-09",
+"h": 9,
+"model": "lgbm",
+"yhat": 14963,
+"lo": 13034,
+"hi": 16201
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-10",
+"h": 10,
+"model": "lgbm",
+"yhat": 19044,
+"lo": 16656,
+"hi": 20463
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-11",
+"h": 11,
+"model": "lgbm",
+"yhat": 21462,
+"lo": 18493,
+"hi": 23210
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-12",
+"h": 12,
+"model": "lgbm",
+"yhat": 19784,
+"lo": 17265,
+"hi": 22344
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-13",
+"h": 13,
+"model": "lgbm",
+"yhat": 20121,
+"lo": 17471,
+"hi": 22929
+},
+{
+"mode": "rail_komuter_utara",
+"date": "2026-12-14",
+"h": 14,
+"model": "lgbm",
+"yhat": 18066,
+"lo": 16213,
+"hi": 19233
 },
 {
 "mode": "rail_ets",
-"date": "2026-11-13",
+"date": "2026-12-01",
+"h": 1,
+"model": "seasonal_naive",
+"yhat": 13744,
+"lo": 10376,
+"hi": 15479
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-02",
+"h": 2,
+"model": "seasonal_naive",
+"yhat": 14600,
+"lo": 12711,
+"hi": 18854
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-03",
+"h": 3,
+"model": "seasonal_naive",
+"yhat": 16787,
+"lo": 15700,
+"hi": 19220
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-04",
+"h": 4,
+"model": "seasonal_naive",
+"yhat": 20506,
+"lo": 19458,
+"hi": 25208
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-05",
+"h": 5,
+"model": "seasonal_naive",
+"yhat": 19782,
+"lo": 17593,
+"hi": 23034
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-06",
+"h": 6,
+"model": "seasonal_naive",
+"yhat": 21562,
+"lo": 18599,
+"hi": 26069
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-07",
+"h": 7,
+"model": "seasonal_naive",
+"yhat": 16996,
+"lo": 13827,
+"hi": 21312
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-08",
+"h": 8,
+"model": "seasonal_naive",
+"yhat": 13744,
+"lo": 11523,
+"hi": 15905
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-09",
+"h": 9,
+"model": "seasonal_naive",
+"yhat": 14600,
+"lo": 10964,
+"hi": 19431
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-10",
+"h": 10,
+"model": "seasonal_naive",
+"yhat": 16787,
+"lo": 13572,
+"hi": 20534
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-11",
+"h": 11,
+"model": "seasonal_naive",
+"yhat": 20506,
+"lo": 16522,
+"hi": 25335
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-12",
+"h": 12,
+"model": "seasonal_naive",
+"yhat": 19782,
+"lo": 17025,
+"hi": 23869
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-13",
 "h": 13,
-"model": "lgbm_nohol",
-"yhat": 19727,
-"lo": 15915,
+"model": "seasonal_naive",
+"yhat": 21562,
+"lo": 18096,
+"hi": 26266
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-14",
+"h": 14,
+"model": "seasonal_naive",
+"yhat": 16996,
+"lo": 14920,
+"hi": 19488
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-01",
+"h": 1,
+"model": "weekday_mean",
+"yhat": 15238,
+"lo": 11587,
+"hi": 17626
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-02",
+"h": 2,
+"model": "weekday_mean",
+"yhat": 15639,
+"lo": 13024,
+"hi": 18003
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-03",
+"h": 3,
+"model": "weekday_mean",
+"yhat": 17519,
+"lo": 15808,
+"hi": 19581
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-04",
+"h": 4,
+"model": "weekday_mean",
+"yhat": 20982,
+"lo": 19381,
+"hi": 24074
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-05",
+"h": 5,
+"model": "weekday_mean",
+"yhat": 20336,
+"lo": 17992,
+"hi": 22728
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-06",
+"h": 6,
+"model": "weekday_mean",
+"yhat": 21002,
+"lo": 18205,
+"hi": 25259
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-07",
+"h": 7,
+"model": "weekday_mean",
+"yhat": 18713,
+"lo": 15152,
 "hi": 21649
 },
 {
 "mode": "rail_ets",
-"date": "2026-11-14",
-"h": 14,
-"model": "lgbm_nohol",
-"yhat": 19108,
-"lo": 16697,
-"hi": 21703
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-01",
-"h": 1,
-"model": "lgbm",
-"yhat": 20679,
-"lo": 17938,
-"hi": 22430
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-02",
-"h": 2,
-"model": "lgbm",
-"yhat": 16348,
-"lo": 15255,
-"hi": 17453
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-03",
-"h": 3,
-"model": "lgbm",
-"yhat": 13288,
-"lo": 11927,
-"hi": 14281
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-04",
-"h": 4,
-"model": "lgbm",
-"yhat": 13232,
-"lo": 12123,
-"hi": 14344
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-05",
-"h": 5,
-"model": "lgbm",
-"yhat": 15798,
-"lo": 14893,
-"hi": 16977
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-06",
-"h": 6,
-"model": "lgbm",
-"yhat": 19715,
-"lo": 18474,
-"hi": 21457
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-07",
-"h": 7,
-"model": "lgbm",
-"yhat": 19006,
-"lo": 17218,
-"hi": 20474
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-08",
-"h": 8,
-"model": "lgbm",
-"yhat": 20854,
-"lo": 18518,
-"hi": 23253
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-09",
-"h": 9,
-"model": "lgbm",
-"yhat": 16727,
-"lo": 15210,
-"hi": 18316
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-10",
-"h": 10,
-"model": "lgbm",
-"yhat": 13407,
-"lo": 11995,
-"hi": 14827
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-11",
-"h": 11,
-"model": "lgbm",
-"yhat": 13363,
-"lo": 11687,
-"hi": 14436
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-12",
-"h": 12,
-"model": "lgbm",
-"yhat": 15941,
-"lo": 13866,
-"hi": 17179
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-13",
-"h": 13,
-"model": "lgbm",
-"yhat": 19726,
-"lo": 16937,
-"hi": 21638
-},
-{
-"mode": "rail_ets",
-"date": "2026-11-14",
-"h": 14,
-"model": "lgbm",
-"yhat": 18966,
-"lo": 16436,
-"hi": 21377
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-01",
-"h": 1,
-"model": "seasonal_naive",
-"yhat": 3003,
-"lo": 2571,
-"hi": 3422
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-02",
-"h": 2,
-"model": "seasonal_naive",
-"yhat": 2275,
-"lo": 1923,
-"hi": 2573
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-03",
-"h": 3,
-"model": "seasonal_naive",
-"yhat": 1910,
-"lo": 1494,
-"hi": 2190
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-04",
-"h": 4,
-"model": "seasonal_naive",
-"yhat": 1702,
-"lo": 1501,
-"hi": 2171
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-05",
-"h": 5,
-"model": "seasonal_naive",
-"yhat": 3496,
-"lo": 3288,
-"hi": 3943
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-06",
-"h": 6,
-"model": "seasonal_naive",
-"yhat": 3348,
-"lo": 3188,
-"hi": 4048
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-07",
-"h": 7,
-"model": "seasonal_naive",
-"yhat": 4282,
-"lo": 3862,
-"hi": 4951
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-08",
-"h": 8,
-"model": "seasonal_naive",
-"yhat": 3003,
-"lo": 2518,
-"hi": 3554
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-09",
-"h": 9,
-"model": "seasonal_naive",
-"yhat": 2275,
-"lo": 1970,
-"hi": 2761
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-10",
-"h": 10,
-"model": "seasonal_naive",
-"yhat": 1910,
-"lo": 1639,
-"hi": 2215
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-11",
-"h": 11,
-"model": "seasonal_naive",
-"yhat": 1702,
-"lo": 1280,
-"hi": 2243
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-12",
-"h": 12,
-"model": "seasonal_naive",
-"yhat": 3496,
-"lo": 2822,
-"hi": 4276
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-13",
-"h": 13,
-"model": "seasonal_naive",
-"yhat": 3348,
-"lo": 2666,
-"hi": 4137
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-14",
-"h": 14,
-"model": "seasonal_naive",
-"yhat": 4282,
-"lo": 3685,
-"hi": 5167
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-01",
-"h": 1,
-"model": "weekday_mean",
-"yhat": 3299,
-"lo": 2799,
-"hi": 3721
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-02",
-"h": 2,
-"model": "weekday_mean",
-"yhat": 2011,
-"lo": 1663,
-"hi": 2319
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-03",
-"h": 3,
-"model": "weekday_mean",
-"yhat": 1694,
-"lo": 1283,
-"hi": 1959
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-04",
-"h": 4,
-"model": "weekday_mean",
-"yhat": 1695,
-"lo": 1411,
-"hi": 1944
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-05",
-"h": 5,
-"model": "weekday_mean",
-"yhat": 3023,
-"lo": 2738,
-"hi": 3362
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-06",
-"h": 6,
-"model": "weekday_mean",
-"yhat": 3299,
-"lo": 3064,
-"hi": 3751
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-07",
-"h": 7,
-"model": "weekday_mean",
-"yhat": 3799,
-"lo": 3364,
-"hi": 4221
-},
-{
-"mode": "rail_intercity",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "weekday_mean",
-"yhat": 3299,
-"lo": 2824,
-"hi": 3830
+"yhat": 15238,
+"lo": 12734,
+"hi": 17650
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-09",
+"mode": "rail_ets",
+"date": "2026-12-09",
 "h": 9,
 "model": "weekday_mean",
-"yhat": 2011,
-"lo": 1713,
-"hi": 2330
+"yhat": 15639,
+"lo": 12593,
+"hi": 17800
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-10",
+"mode": "rail_ets",
+"date": "2026-12-10",
 "h": 10,
 "model": "weekday_mean",
-"yhat": 1694,
-"lo": 1399,
-"hi": 1942
+"yhat": 17519,
+"lo": 14733,
+"hi": 19681
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-11",
+"mode": "rail_ets",
+"date": "2026-12-11",
 "h": 11,
 "model": "weekday_mean",
-"yhat": 1695,
-"lo": 1371,
-"hi": 1926
+"yhat": 20982,
+"lo": 17284,
+"hi": 23633
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-12",
+"mode": "rail_ets",
+"date": "2026-12-12",
 "h": 12,
 "model": "weekday_mean",
-"yhat": 3023,
-"lo": 2535,
-"hi": 3396
+"yhat": 20336,
+"lo": 17962,
+"hi": 23350
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-13",
+"mode": "rail_ets",
+"date": "2026-12-13",
 "h": 13,
 "model": "weekday_mean",
-"yhat": 3299,
-"lo": 2709,
-"hi": 3716
+"yhat": 21002,
+"lo": 17900,
+"hi": 24080
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-14",
+"mode": "rail_ets",
+"date": "2026-12-14",
 "h": 14,
 "model": "weekday_mean",
-"yhat": 3799,
-"lo": 3355,
-"hi": 4362
+"yhat": 18713,
+"lo": 16120,
+"hi": 21301
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-01",
+"mode": "rail_ets",
+"date": "2026-12-01",
 "h": 1,
 "model": "ets",
-"yhat": 3798,
-"lo": 3444,
-"hi": 4186
+"yhat": 14804,
+"lo": 13512,
+"hi": 16281
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-02",
+"mode": "rail_ets",
+"date": "2026-12-02",
 "h": 2,
 "model": "ets",
-"yhat": 2392,
-"lo": 2024,
-"hi": 2702
+"yhat": 14923,
+"lo": 13755,
+"hi": 16986
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-03",
+"mode": "rail_ets",
+"date": "2026-12-03",
 "h": 3,
 "model": "ets",
-"yhat": 2227,
-"lo": 1863,
-"hi": 2494
+"yhat": 16628,
+"lo": 15563,
+"hi": 19309
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-04",
+"mode": "rail_ets",
+"date": "2026-12-04",
 "h": 4,
 "model": "ets",
-"yhat": 2345,
-"lo": 2082,
-"hi": 2676
+"yhat": 20396,
+"lo": 19203,
+"hi": 24327
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-05",
+"mode": "rail_ets",
+"date": "2026-12-05",
 "h": 5,
 "model": "ets",
-"yhat": 3238,
-"lo": 2986,
-"hi": 3612
+"yhat": 19586,
+"lo": 17589,
+"hi": 23258
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-06",
+"mode": "rail_ets",
+"date": "2026-12-06",
 "h": 6,
 "model": "ets",
-"yhat": 3893,
-"lo": 3626,
-"hi": 4420
+"yhat": 20817,
+"lo": 18675,
+"hi": 24786
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-07",
+"mode": "rail_ets",
+"date": "2026-12-07",
 "h": 7,
 "model": "ets",
-"yhat": 4280,
-"lo": 3905,
-"hi": 4903
+"yhat": 16996,
+"lo": 14137,
+"hi": 22198
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-08",
+"mode": "rail_ets",
+"date": "2026-12-08",
 "h": 8,
 "model": "ets",
-"yhat": 3796,
-"lo": 3377,
-"hi": 4429
+"yhat": 14804,
+"lo": 13162,
+"hi": 18726
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-09",
+"mode": "rail_ets",
+"date": "2026-12-09",
 "h": 9,
 "model": "ets",
-"yhat": 2391,
-"lo": 2066,
-"hi": 2985
+"yhat": 14923,
+"lo": 11674,
+"hi": 18331
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-10",
+"mode": "rail_ets",
+"date": "2026-12-10",
 "h": 10,
 "model": "ets",
-"yhat": 2226,
-"lo": 1883,
-"hi": 2734
+"yhat": 16628,
+"lo": 13368,
+"hi": 19702
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-11",
+"mode": "rail_ets",
+"date": "2026-12-11",
 "h": 11,
 "model": "ets",
-"yhat": 2344,
-"lo": 1839,
-"hi": 2829
+"yhat": 20396,
+"lo": 16223,
+"hi": 24865
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-12",
+"mode": "rail_ets",
+"date": "2026-12-12",
 "h": 12,
 "model": "ets",
-"yhat": 3236,
-"lo": 2674,
-"hi": 3805
+"yhat": 19586,
+"lo": 17026,
+"hi": 23593
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-13",
+"mode": "rail_ets",
+"date": "2026-12-13",
 "h": 13,
 "model": "ets",
-"yhat": 3892,
-"lo": 3113,
-"hi": 4568
+"yhat": 20817,
+"lo": 17765,
+"hi": 24933
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-14",
+"mode": "rail_ets",
+"date": "2026-12-14",
 "h": 14,
 "model": "ets",
-"yhat": 4278,
-"lo": 3766,
-"hi": 5145
+"yhat": 16996,
+"lo": 14921,
+"hi": 20600
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-01",
+"mode": "rail_ets",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm_nohol",
-"yhat": 3275,
-"lo": 2835,
-"hi": 3532
+"yhat": 14758,
+"lo": 12644,
+"hi": 15990
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-02",
+"mode": "rail_ets",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm_nohol",
-"yhat": 2137,
-"lo": 1909,
-"hi": 2294
+"yhat": 15645,
+"lo": 13979,
+"hi": 17356
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-03",
+"mode": "rail_ets",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm_nohol",
-"yhat": 1801,
-"lo": 1486,
-"hi": 1954
+"yhat": 18078,
+"lo": 16912,
+"hi": 19696
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-04",
+"mode": "rail_ets",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm_nohol",
-"yhat": 1827,
-"lo": 1618,
-"hi": 1989
+"yhat": 21025,
+"lo": 19536,
+"hi": 23793
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-05",
+"mode": "rail_ets",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm_nohol",
-"yhat": 2905,
-"lo": 2692,
-"hi": 3143
+"yhat": 20365,
+"lo": 18676,
+"hi": 22691
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-06",
+"mode": "rail_ets",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm_nohol",
-"yhat": 3410,
-"lo": 3167,
-"hi": 3810
+"yhat": 21429,
+"lo": 19406,
+"hi": 25310
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-07",
+"mode": "rail_ets",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm_nohol",
-"yhat": 3807,
-"lo": 3449,
-"hi": 4159
+"yhat": 18323,
+"lo": 15240,
+"hi": 20525
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-08",
+"mode": "rail_ets",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm_nohol",
-"yhat": 3281,
-"lo": 2904,
-"hi": 3742
+"yhat": 15295,
+"lo": 13278,
+"hi": 17129
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-09",
+"mode": "rail_ets",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm_nohol",
-"yhat": 2077,
-"lo": 1800,
-"hi": 2279
+"yhat": 16281,
+"lo": 13477,
+"hi": 18311
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-10",
+"mode": "rail_ets",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm_nohol",
-"yhat": 1778,
-"lo": 1540,
-"hi": 1966
+"yhat": 18321,
+"lo": 15114,
+"hi": 20083
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-11",
+"mode": "rail_ets",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm_nohol",
-"yhat": 1803,
-"lo": 1482,
-"hi": 1983
+"yhat": 20931,
+"lo": 17097,
+"hi": 22675
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-12",
+"mode": "rail_ets",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm_nohol",
-"yhat": 2877,
-"lo": 2398,
-"hi": 3124
+"yhat": 20346,
+"lo": 17920,
+"hi": 23168
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-13",
+"mode": "rail_ets",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm_nohol",
-"yhat": 3363,
-"lo": 2713,
-"hi": 3691
+"yhat": 21464,
+"lo": 18754,
+"hi": 24169
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-14",
+"mode": "rail_ets",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm_nohol",
-"yhat": 3738,
-"lo": 3266,
-"hi": 4246
+"yhat": 18383,
+"lo": 15961,
+"hi": 20015
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-01",
+"mode": "rail_ets",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm",
-"yhat": 3300,
-"lo": 2863,
-"hi": 3580
+"yhat": 14479,
+"lo": 13249,
+"hi": 15332
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-02",
+"mode": "rail_ets",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm",
-"yhat": 2084,
-"lo": 1945,
-"hi": 2225
+"yhat": 15136,
+"lo": 13901,
+"hi": 16597
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-03",
+"mode": "rail_ets",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm",
-"yhat": 1737,
-"lo": 1559,
-"hi": 1867
+"yhat": 17580,
+"lo": 16576,
+"hi": 19169
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-04",
+"mode": "rail_ets",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm",
-"yhat": 1726,
-"lo": 1582,
-"hi": 1872
+"yhat": 20782,
+"lo": 19415,
+"hi": 22838
 },
 {
-"mode": "rail_intercity",
-"date": "2026-11-05",
+"mode": "rail_ets",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm",
-"yhat": 2788,
-"lo": 2629,
-"hi": 2997
+"yhat": 20150,
+"lo": 18249,
+"hi": 21829
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-06",
+"h": 6,
+"model": "lgbm",
+"yhat": 21466,
+"lo": 19547,
+"hi": 23992
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-07",
+"h": 7,
+"model": "lgbm",
+"yhat": 17941,
+"lo": 16337,
+"hi": 19874
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-08",
+"h": 8,
+"model": "lgbm",
+"yhat": 14905,
+"lo": 13290,
+"hi": 16300
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-09",
+"h": 9,
+"model": "lgbm",
+"yhat": 15872,
+"lo": 13825,
+"hi": 17185
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-10",
+"h": 10,
+"model": "lgbm",
+"yhat": 18031,
+"lo": 15771,
+"hi": 19375
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-11",
+"h": 11,
+"model": "lgbm",
+"yhat": 20973,
+"lo": 18071,
+"hi": 22681
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-12",
+"h": 12,
+"model": "lgbm",
+"yhat": 20122,
+"lo": 17559,
+"hi": 22726
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-13",
+"h": 13,
+"model": "lgbm",
+"yhat": 21585,
+"lo": 18743,
+"hi": 24599
+},
+{
+"mode": "rail_ets",
+"date": "2026-12-14",
+"h": 14,
+"model": "lgbm",
+"yhat": 18317,
+"lo": 16438,
+"hi": 19500
 },
 {
 "mode": "rail_intercity",
-"date": "2026-11-06",
-"h": 6,
-"model": "lgbm",
-"yhat": 3352,
+"date": "2026-12-01",
+"h": 1,
+"model": "seasonal_naive",
+"yhat": 1454,
+"lo": 1097,
+"hi": 1638
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-02",
+"h": 2,
+"model": "seasonal_naive",
+"yhat": 1428,
+"lo": 1243,
+"hi": 1844
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-03",
+"h": 3,
+"model": "seasonal_naive",
+"yhat": 2894,
+"lo": 2707,
+"hi": 3314
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-04",
+"h": 4,
+"model": "seasonal_naive",
+"yhat": 2668,
+"lo": 2532,
+"hi": 3280
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-05",
+"h": 5,
+"model": "seasonal_naive",
+"yhat": 3532,
 "lo": 3141,
-"hi": 3648
+"hi": 4113
 },
 {
 "mode": "rail_intercity",
-"date": "2026-11-07",
+"date": "2026-12-06",
+"h": 6,
+"model": "seasonal_naive",
+"yhat": 3506,
+"lo": 3024,
+"hi": 4239
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-07",
 "h": 7,
-"model": "lgbm",
-"yhat": 3764,
-"lo": 3410,
-"hi": 4055
+"model": "seasonal_naive",
+"yhat": 1709,
+"lo": 1390,
+"hi": 2143
 },
 {
 "mode": "rail_intercity",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
-"model": "lgbm",
-"yhat": 3253,
-"lo": 2889,
-"hi": 3627
+"model": "seasonal_naive",
+"yhat": 1454,
+"lo": 1219,
+"hi": 1683
 },
 {
 "mode": "rail_intercity",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
-"model": "lgbm",
-"yhat": 2035,
-"lo": 1851,
-"hi": 2229
+"model": "seasonal_naive",
+"yhat": 1428,
+"lo": 1072,
+"hi": 1901
 },
 {
 "mode": "rail_intercity",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
-"model": "lgbm",
-"yhat": 1725,
-"lo": 1543,
-"hi": 1908
+"model": "seasonal_naive",
+"yhat": 2894,
+"lo": 2340,
+"hi": 3540
 },
 {
 "mode": "rail_intercity",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
-"model": "lgbm",
-"yhat": 1732,
+"model": "seasonal_naive",
+"yhat": 2668,
+"lo": 2149,
+"hi": 3297
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-12",
+"h": 12,
+"model": "seasonal_naive",
+"yhat": 3532,
+"lo": 3040,
+"hi": 4262
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-13",
+"h": 13,
+"model": "seasonal_naive",
+"yhat": 3506,
+"lo": 2942,
+"hi": 4271
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-14",
+"h": 14,
+"model": "seasonal_naive",
+"yhat": 1709,
+"lo": 1500,
+"hi": 1960
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-01",
+"h": 1,
+"model": "weekday_mean",
+"yhat": 1839,
+"lo": 1398,
+"hi": 2127
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-02",
+"h": 2,
+"model": "weekday_mean",
+"yhat": 1863,
+"lo": 1552,
+"hi": 2145
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-03",
+"h": 3,
+"model": "weekday_mean",
+"yhat": 2864,
+"lo": 2584,
+"hi": 3201
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-04",
+"h": 4,
+"model": "weekday_mean",
+"yhat": 3376,
+"lo": 3118,
+"hi": 3874
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-05",
+"h": 5,
+"model": "weekday_mean",
+"yhat": 3940,
+"lo": 3486,
+"hi": 4404
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-06",
+"h": 6,
+"model": "weekday_mean",
+"yhat": 3633,
+"lo": 3149,
+"hi": 4370
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-07",
+"h": 7,
+"model": "weekday_mean",
+"yhat": 2642,
+"lo": 2139,
+"hi": 3057
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-08",
+"h": 8,
+"model": "weekday_mean",
+"yhat": 1839,
+"lo": 1537,
+"hi": 2130
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-09",
+"h": 9,
+"model": "weekday_mean",
+"yhat": 1863,
+"lo": 1500,
+"hi": 2121
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-10",
+"h": 10,
+"model": "weekday_mean",
+"yhat": 2864,
+"lo": 2408,
+"hi": 3217
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-11",
+"h": 11,
+"model": "weekday_mean",
+"yhat": 3376,
+"lo": 2781,
+"hi": 3803
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-12",
+"h": 12,
+"model": "weekday_mean",
+"yhat": 3940,
+"lo": 3480,
+"hi": 4525
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-13",
+"h": 13,
+"model": "weekday_mean",
+"yhat": 3633,
+"lo": 3096,
+"hi": 4166
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-14",
+"h": 14,
+"model": "weekday_mean",
+"yhat": 2642,
+"lo": 2276,
+"hi": 3008
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-01",
+"h": 1,
+"model": "ets",
+"yhat": 1570,
+"lo": 1433,
+"hi": 1726
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-02",
+"h": 2,
+"model": "ets",
+"yhat": 1650,
+"lo": 1521,
+"hi": 1879
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-03",
+"h": 3,
+"model": "ets",
+"yhat": 2285,
+"lo": 2139,
+"hi": 2653
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-04",
+"h": 4,
+"model": "ets",
+"yhat": 2729,
+"lo": 2569,
+"hi": 3255
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-05",
+"h": 5,
+"model": "ets",
+"yhat": 3004,
+"lo": 2698,
+"hi": 3568
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-06",
+"h": 6,
+"model": "ets",
+"yhat": 2667,
+"lo": 2393,
+"hi": 3176
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-07",
+"h": 7,
+"model": "ets",
+"yhat": 1709,
+"lo": 1421,
+"hi": 2232
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-08",
+"h": 8,
+"model": "ets",
+"yhat": 1570,
+"lo": 1395,
+"hi": 1986
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-09",
+"h": 9,
+"model": "ets",
+"yhat": 1650,
+"lo": 1291,
+"hi": 2028
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-10",
+"h": 10,
+"model": "ets",
+"yhat": 2285,
+"lo": 1837,
+"hi": 2707
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-11",
+"h": 11,
+"model": "ets",
+"yhat": 2729,
+"lo": 2171,
+"hi": 3327
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-12",
+"h": 12,
+"model": "ets",
+"yhat": 3004,
+"lo": 2612,
+"hi": 3619
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-13",
+"h": 13,
+"model": "ets",
+"yhat": 2667,
+"lo": 2276,
+"hi": 3195
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-14",
+"h": 14,
+"model": "ets",
+"yhat": 1709,
+"lo": 1500,
+"hi": 2072
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-01",
+"h": 1,
+"model": "lgbm_nohol",
+"yhat": 1549,
+"lo": 1327,
+"hi": 1678
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-02",
+"h": 2,
+"model": "lgbm_nohol",
+"yhat": 1621,
+"lo": 1449,
+"hi": 1799
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-03",
+"h": 3,
+"model": "lgbm_nohol",
+"yhat": 2822,
+"lo": 2640,
+"hi": 3075
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-04",
+"h": 4,
+"model": "lgbm_nohol",
+"yhat": 2918,
+"lo": 2711,
+"hi": 3302
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-05",
+"h": 5,
+"model": "lgbm_nohol",
+"yhat": 3496,
+"lo": 3206,
+"hi": 3895
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-06",
+"h": 6,
+"model": "lgbm_nohol",
+"yhat": 3328,
+"lo": 3013,
+"hi": 3930
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-07",
+"h": 7,
+"model": "lgbm_nohol",
+"yhat": 2120,
+"lo": 1763,
+"hi": 2375
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-08",
+"h": 8,
+"model": "lgbm_nohol",
+"yhat": 1753,
+"lo": 1522,
+"hi": 1963
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-09",
+"h": 9,
+"model": "lgbm_nohol",
+"yhat": 1829,
 "lo": 1514,
-"hi": 1871
+"hi": 2057
 },
 {
 "mode": "rail_intercity",
-"date": "2026-11-12",
-"h": 12,
-"model": "lgbm",
-"yhat": 2771,
-"lo": 2410,
-"hi": 2986
+"date": "2026-12-10",
+"h": 10,
+"model": "lgbm_nohol",
+"yhat": 2957,
+"lo": 2439,
+"hi": 3241
 },
 {
 "mode": "rail_intercity",
-"date": "2026-11-13",
-"h": 13,
-"model": "lgbm",
-"yhat": 3343,
-"lo": 2870,
-"hi": 3667
+"date": "2026-12-11",
+"h": 11,
+"model": "lgbm_nohol",
+"yhat": 3026,
+"lo": 2471,
+"hi": 3278
 },
 {
 "mode": "rail_intercity",
-"date": "2026-11-14",
-"h": 14,
-"model": "lgbm",
-"yhat": 3725,
-"lo": 3228,
-"hi": 4198
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-01",
-"h": 1,
-"model": "seasonal_naive",
-"yhat": 7001,
-"lo": 5993,
-"hi": 7977
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-02",
-"h": 2,
-"model": "seasonal_naive",
-"yhat": 8325,
-"lo": 7037,
-"hi": 9415
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-03",
-"h": 3,
-"model": "seasonal_naive",
-"yhat": 8062,
-"lo": 6306,
-"hi": 9243
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-04",
-"h": 4,
-"model": "seasonal_naive",
-"yhat": 8258,
-"lo": 7283,
-"hi": 10533
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-05",
-"h": 5,
-"model": "seasonal_naive",
-"yhat": 8314,
-"lo": 7818,
-"hi": 9377
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-06",
-"h": 6,
-"model": "seasonal_naive",
-"yhat": 9488,
-"lo": 9034,
-"hi": 11471
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-07",
-"h": 7,
-"model": "seasonal_naive",
-"yhat": 8443,
-"lo": 7615,
-"hi": 9761
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-08",
-"h": 8,
-"model": "seasonal_naive",
-"yhat": 7001,
-"lo": 5871,
-"hi": 8284
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-09",
-"h": 9,
-"model": "seasonal_naive",
-"yhat": 8325,
-"lo": 7209,
-"hi": 10104
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-10",
-"h": 10,
-"model": "seasonal_naive",
-"yhat": 8062,
-"lo": 6917,
-"hi": 9347
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-11",
-"h": 11,
-"model": "seasonal_naive",
-"yhat": 8258,
-"lo": 6214,
-"hi": 10884
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-12",
-"h": 12,
-"model": "seasonal_naive",
-"yhat": 8314,
-"lo": 6712,
-"hi": 10170
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-13",
-"h": 13,
-"model": "seasonal_naive",
-"yhat": 9488,
-"lo": 7554,
-"hi": 11723
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-14",
-"h": 14,
-"model": "seasonal_naive",
-"yhat": 8443,
-"lo": 7266,
-"hi": 10188
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-01",
-"h": 1,
-"model": "weekday_mean",
-"yhat": 7133,
-"lo": 6052,
-"hi": 8047
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-02",
-"h": 2,
-"model": "weekday_mean",
-"yhat": 8360,
-"lo": 6912,
-"hi": 9639
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-03",
-"h": 3,
-"model": "weekday_mean",
-"yhat": 8208,
-"lo": 6219,
-"hi": 9494
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-04",
-"h": 4,
-"model": "weekday_mean",
-"yhat": 8379,
-"lo": 6977,
-"hi": 9609
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-05",
-"h": 5,
-"model": "weekday_mean",
-"yhat": 8343,
-"lo": 7557,
-"hi": 9279
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-06",
-"h": 6,
-"model": "weekday_mean",
-"yhat": 9616,
-"lo": 8932,
-"hi": 10936
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-07",
-"h": 7,
-"model": "weekday_mean",
-"yhat": 8548,
-"lo": 7570,
-"hi": 9498
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-08",
-"h": 8,
-"model": "weekday_mean",
-"yhat": 7133,
-"lo": 6107,
-"hi": 8281
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-09",
-"h": 9,
-"model": "weekday_mean",
-"yhat": 8360,
-"lo": 7119,
-"hi": 9683
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-10",
-"h": 10,
-"model": "weekday_mean",
-"yhat": 8208,
-"lo": 6779,
-"hi": 9412
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-11",
-"h": 11,
-"model": "weekday_mean",
-"yhat": 8379,
-"lo": 6777,
-"hi": 9523
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-12",
-"h": 12,
-"model": "weekday_mean",
-"yhat": 8343,
-"lo": 6996,
-"hi": 9373
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-13",
-"h": 13,
-"model": "weekday_mean",
-"yhat": 9616,
-"lo": 7897,
-"hi": 10832
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-14",
-"h": 14,
-"model": "weekday_mean",
-"yhat": 8548,
-"lo": 7549,
-"hi": 9815
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-01",
-"h": 1,
-"model": "ets",
-"yhat": 7085,
-"lo": 6426,
-"hi": 7809
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-02",
-"h": 2,
-"model": "ets",
-"yhat": 8247,
-"lo": 6976,
-"hi": 9313
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-03",
-"h": 3,
-"model": "ets",
-"yhat": 8352,
-"lo": 6989,
-"hi": 9352
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-04",
-"h": 4,
-"model": "ets",
-"yhat": 8439,
-"lo": 7492,
-"hi": 9632
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-05",
-"h": 5,
-"model": "ets",
-"yhat": 8424,
-"lo": 7770,
-"hi": 9397
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-06",
-"h": 6,
-"model": "ets",
-"yhat": 9301,
-"lo": 8663,
-"hi": 10559
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-07",
-"h": 7,
-"model": "ets",
-"yhat": 8343,
-"lo": 7613,
-"hi": 9556
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-08",
-"h": 8,
-"model": "ets",
-"yhat": 7085,
-"lo": 6302,
-"hi": 8266
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-09",
-"h": 9,
-"model": "ets",
-"yhat": 8247,
-"lo": 7127,
-"hi": 10296
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-10",
-"h": 10,
-"model": "ets",
-"yhat": 8352,
-"lo": 7067,
-"hi": 10259
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-11",
-"h": 11,
-"model": "ets",
-"yhat": 8439,
-"lo": 6622,
-"hi": 10184
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-12",
-"h": 12,
-"model": "ets",
-"yhat": 8424,
-"lo": 6961,
-"hi": 9905
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-13",
-"h": 13,
-"model": "ets",
-"yhat": 9301,
-"lo": 7442,
-"hi": 10919
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-14",
-"h": 14,
-"model": "ets",
-"yhat": 8343,
-"lo": 7344,
-"hi": 10032
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-01",
-"h": 1,
-"model": "lgbm_nohol",
-"yhat": 7022,
-"lo": 6078,
-"hi": 7574
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-02",
-"h": 2,
-"model": "lgbm_nohol",
-"yhat": 8255,
-"lo": 7376,
-"hi": 8865
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-03",
-"h": 3,
-"model": "lgbm_nohol",
-"yhat": 8184,
-"lo": 6753,
-"hi": 8876
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-04",
-"h": 4,
-"model": "lgbm_nohol",
-"yhat": 8369,
-"lo": 7414,
-"hi": 9113
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-05",
-"h": 5,
-"model": "lgbm_nohol",
-"yhat": 8427,
-"lo": 7811,
-"hi": 9119
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-06",
-"h": 6,
-"model": "lgbm_nohol",
-"yhat": 9619,
-"lo": 8934,
-"hi": 10747
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-07",
-"h": 7,
-"model": "lgbm_nohol",
-"yhat": 8573,
-"lo": 7768,
-"hi": 9367
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-08",
-"h": 8,
-"model": "lgbm_nohol",
-"yhat": 7140,
-"lo": 6319,
-"hi": 8144
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-09",
-"h": 9,
-"model": "lgbm_nohol",
-"yhat": 8463,
-"lo": 7334,
-"hi": 9283
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-10",
-"h": 10,
-"model": "lgbm_nohol",
-"yhat": 8333,
-"lo": 7218,
-"hi": 9212
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-11",
-"h": 11,
-"model": "lgbm_nohol",
-"yhat": 8521,
-"lo": 7004,
-"hi": 9372
-},
-{
-"mode": "rail_tebrau",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm_nohol",
-"yhat": 8564,
-"lo": 7138,
-"hi": 9301
+"yhat": 3572,
+"lo": 3146,
+"hi": 4067
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-11-13",
+"mode": "rail_intercity",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm_nohol",
-"yhat": 9618,
-"lo": 7759,
-"hi": 10556
+"yhat": 3486,
+"lo": 3046,
+"hi": 3925
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-11-14",
+"mode": "rail_intercity",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm_nohol",
-"yhat": 8523,
-"lo": 7448,
-"hi": 9681
+"yhat": 2261,
+"lo": 1963,
+"hi": 2462
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-11-01",
+"mode": "rail_intercity",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm",
-"yhat": 6996,
-"lo": 6068,
-"hi": 7588
+"yhat": 1434,
+"lo": 1312,
+"hi": 1519
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-11-02",
+"mode": "rail_intercity",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm",
-"yhat": 8310,
-"lo": 7754,
-"hi": 8871
+"yhat": 1510,
+"lo": 1387,
+"hi": 1656
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-11-03",
+"mode": "rail_intercity",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm",
-"yhat": 8224,
-"lo": 7381,
-"hi": 8838
+"yhat": 2778,
+"lo": 2619,
+"hi": 3029
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-04",
+"h": 4,
+"model": "lgbm",
+"yhat": 2884,
+"lo": 2694,
+"hi": 3169
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-05",
+"h": 5,
+"model": "lgbm",
+"yhat": 3456,
+"lo": 3129,
+"hi": 3743
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-06",
+"h": 6,
+"model": "lgbm",
+"yhat": 3244,
+"lo": 2954,
+"hi": 3626
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-07",
+"h": 7,
+"model": "lgbm",
+"yhat": 1988,
+"lo": 1810,
+"hi": 2202
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-08",
+"h": 8,
+"model": "lgbm",
+"yhat": 1640,
+"lo": 1462,
+"hi": 1794
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-09",
+"h": 9,
+"model": "lgbm",
+"yhat": 1734,
+"lo": 1510,
+"hi": 1877
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-10",
+"h": 10,
+"model": "lgbm",
+"yhat": 3005,
+"lo": 2628,
+"hi": 3229
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-11",
+"h": 11,
+"model": "lgbm",
+"yhat": 3068,
+"lo": 2644,
+"hi": 3318
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-12",
+"h": 12,
+"model": "lgbm",
+"yhat": 3585,
+"lo": 3128,
+"hi": 4049
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-13",
+"h": 13,
+"model": "lgbm",
+"yhat": 3483,
+"lo": 3024,
+"hi": 3969
+},
+{
+"mode": "rail_intercity",
+"date": "2026-12-14",
+"h": 14,
+"model": "lgbm",
+"yhat": 2183,
+"lo": 1959,
+"hi": 2324
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-04",
+"date": "2026-12-01",
+"h": 1,
+"model": "seasonal_naive",
+"yhat": 8858,
+"lo": 6687,
+"hi": 9976
+},
+{
+"mode": "rail_tebrau",
+"date": "2026-12-02",
+"h": 2,
+"model": "seasonal_naive",
+"yhat": 9068,
+"lo": 7894,
+"hi": 11711
+},
+{
+"mode": "rail_tebrau",
+"date": "2026-12-03",
+"h": 3,
+"model": "seasonal_naive",
+"yhat": 8961,
+"lo": 8381,
+"hi": 10260
+},
+{
+"mode": "rail_tebrau",
+"date": "2026-12-04",
 "h": 4,
-"model": "lgbm",
-"yhat": 8450,
+"model": "seasonal_naive",
+"yhat": 9799,
+"lo": 9298,
+"hi": 12046
+},
+{
+"mode": "rail_tebrau",
+"date": "2026-12-05",
+"h": 5,
+"model": "seasonal_naive",
+"yhat": 8705,
 "lo": 7742,
-"hi": 9161
+"hi": 10136
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-05",
-"h": 5,
-"model": "lgbm",
-"yhat": 8564,
-"lo": 8074,
-"hi": 9204
+"date": "2026-12-06",
+"h": 6,
+"model": "seasonal_naive",
+"yhat": 7512,
+"lo": 6480,
+"hi": 9082
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-06",
-"h": 6,
-"model": "lgbm",
-"yhat": 9652,
-"lo": 9044,
-"hi": 10505
+"date": "2026-12-07",
+"h": 7,
+"model": "seasonal_naive",
+"yhat": 8644,
+"lo": 7032,
+"hi": 10839
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-07",
-"h": 7,
-"model": "lgbm",
-"yhat": 8811,
-"lo": 7982,
-"hi": 9492
+"date": "2026-12-08",
+"h": 8,
+"model": "seasonal_naive",
+"yhat": 8858,
+"lo": 7427,
+"hi": 10251
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-08",
-"h": 8,
-"model": "lgbm",
-"yhat": 7629,
-"lo": 6774,
-"hi": 8507
+"date": "2026-12-09",
+"h": 9,
+"model": "seasonal_naive",
+"yhat": 9068,
+"lo": 6810,
+"hi": 12069
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-09",
-"h": 9,
-"model": "lgbm",
-"yhat": 8359,
-"lo": 7601,
-"hi": 9153
+"date": "2026-12-10",
+"h": 10,
+"model": "seasonal_naive",
+"yhat": 8961,
+"lo": 7245,
+"hi": 10961
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-10",
-"h": 10,
-"model": "lgbm",
-"yhat": 8422,
-"lo": 7535,
-"hi": 9314
+"date": "2026-12-11",
+"h": 11,
+"model": "seasonal_naive",
+"yhat": 9799,
+"lo": 7895,
+"hi": 12107
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-11",
-"h": 11,
-"model": "lgbm",
-"yhat": 8452,
-"lo": 7392,
-"hi": 9131
+"date": "2026-12-12",
+"h": 12,
+"model": "seasonal_naive",
+"yhat": 8705,
+"lo": 7492,
+"hi": 10504
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-12",
-"h": 12,
-"model": "lgbm",
-"yhat": 8483,
-"lo": 7378,
-"hi": 9141
+"date": "2026-12-13",
+"h": 13,
+"model": "seasonal_naive",
+"yhat": 7512,
+"lo": 6304,
+"hi": 9151
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-13",
-"h": 13,
-"model": "lgbm",
-"yhat": 9473,
-"lo": 8133,
-"hi": 10391
+"date": "2026-12-14",
+"h": 14,
+"model": "seasonal_naive",
+"yhat": 8644,
+"lo": 7588,
+"hi": 9912
 },
 {
 "mode": "rail_tebrau",
-"date": "2026-11-14",
-"h": 14,
-"model": "lgbm",
-"yhat": 8452,
-"lo": 7325,
-"hi": 9527
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-01",
-"h": 1,
-"model": "seasonal_naive",
-"yhat": 141070,
-"lo": 120766,
-"hi": 160740
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-02",
-"h": 2,
-"model": "seasonal_naive",
-"yhat": 193581,
-"lo": 163635,
-"hi": 218929
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-03",
-"h": 3,
-"model": "seasonal_naive",
-"yhat": 242291,
-"lo": 189534,
-"hi": 277773
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-04",
-"h": 4,
-"model": "seasonal_naive",
-"yhat": 243507,
-"lo": 214762,
-"hi": 310584
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-05",
-"h": 5,
-"model": "seasonal_naive",
-"yhat": 241515,
-"lo": 227122,
-"hi": 272386
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-06",
-"h": 6,
-"model": "seasonal_naive",
-"yhat": 252141,
-"lo": 240076,
-"hi": 304824
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-07",
-"h": 7,
-"model": "seasonal_naive",
-"yhat": 190358,
-"lo": 171691,
-"hi": 220080
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-08",
-"h": 8,
-"model": "seasonal_naive",
-"yhat": 141070,
-"lo": 118297,
-"hi": 166925
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-09",
-"h": 9,
-"model": "seasonal_naive",
-"yhat": 193581,
-"lo": 167633,
-"hi": 234944
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-10",
-"h": 10,
-"model": "seasonal_naive",
-"yhat": 242291,
-"lo": 207876,
-"hi": 280902
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-11",
-"h": 11,
-"model": "seasonal_naive",
-"yhat": 243507,
-"lo": 183238,
-"hi": 320920
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-12",
-"h": 12,
-"model": "seasonal_naive",
-"yhat": 241515,
-"lo": 194994,
-"hi": 295416
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-13",
-"h": 13,
-"model": "seasonal_naive",
-"yhat": 252141,
-"lo": 200758,
-"hi": 311517
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-14",
-"h": 14,
-"model": "seasonal_naive",
-"yhat": 190358,
-"lo": 163829,
-"hi": 229687
-},
-{
-"mode": "bus_rkl",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "weekday_mean",
-"yhat": 176514,
-"lo": 149774,
-"hi": 199121
+"yhat": 8626,
+"lo": 6559,
+"hi": 9978
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-02",
+"mode": "rail_tebrau",
+"date": "2026-12-02",
 "h": 2,
 "model": "weekday_mean",
-"yhat": 230203,
-"lo": 190338,
-"hi": 265423
+"yhat": 8848,
+"lo": 7369,
+"hi": 10186
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-03",
+"mode": "rail_tebrau",
+"date": "2026-12-03",
 "h": 3,
 "model": "weekday_mean",
-"yhat": 246646,
-"lo": 186879,
-"hi": 285300
+"yhat": 8918,
+"lo": 8047,
+"hi": 9968
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-04",
+"mode": "rail_tebrau",
+"date": "2026-12-04",
 "h": 4,
 "model": "weekday_mean",
-"yhat": 250175,
-"lo": 208315,
-"hi": 286904
+"yhat": 9627,
+"lo": 8892,
+"hi": 11046
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-05",
+"mode": "rail_tebrau",
+"date": "2026-12-05",
 "h": 5,
 "model": "weekday_mean",
-"yhat": 247031,
-"lo": 223759,
-"hi": 274741
+"yhat": 8713,
+"lo": 7709,
+"hi": 9738
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-06",
+"mode": "rail_tebrau",
+"date": "2026-12-06",
 "h": 6,
 "model": "weekday_mean",
-"yhat": 237315,
-"lo": 220434,
-"hi": 269867
+"yhat": 7525,
+"lo": 6522,
+"hi": 9050
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-07",
+"mode": "rail_tebrau",
+"date": "2026-12-07",
 "h": 7,
 "model": "weekday_mean",
-"yhat": 164458,
-"lo": 145654,
-"hi": 182748
+"yhat": 8278,
+"lo": 6703,
+"hi": 9578
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-08",
+"mode": "rail_tebrau",
+"date": "2026-12-08",
 "h": 8,
 "model": "weekday_mean",
-"yhat": 176514,
-"lo": 151134,
-"hi": 204906
+"yhat": 8626,
+"lo": 7208,
+"hi": 9992
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-09",
+"mode": "rail_tebrau",
+"date": "2026-12-09",
 "h": 9,
 "model": "weekday_mean",
-"yhat": 230203,
-"lo": 196057,
-"hi": 266650
+"yhat": 8848,
+"lo": 7125,
+"hi": 10071
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-10",
+"mode": "rail_tebrau",
+"date": "2026-12-10",
 "h": 10,
 "model": "weekday_mean",
-"yhat": 246646,
-"lo": 203718,
-"hi": 282815
+"yhat": 8918,
+"lo": 7500,
+"hi": 10019
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-11",
+"mode": "rail_tebrau",
+"date": "2026-12-11",
 "h": 11,
 "model": "weekday_mean",
-"yhat": 250175,
-"lo": 202352,
-"hi": 284337
+"yhat": 9627,
+"lo": 7930,
+"hi": 10844
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-12",
+"mode": "rail_tebrau",
+"date": "2026-12-12",
 "h": 12,
 "model": "weekday_mean",
-"yhat": 247031,
-"lo": 207156,
-"hi": 277518
+"yhat": 8713,
+"lo": 7696,
+"hi": 10005
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-13",
+"mode": "rail_tebrau",
+"date": "2026-12-13",
 "h": 13,
 "model": "weekday_mean",
-"yhat": 237315,
-"lo": 194880,
-"hi": 267296
+"yhat": 7525,
+"lo": 6413,
+"hi": 8628
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-14",
+"mode": "rail_tebrau",
+"date": "2026-12-14",
 "h": 14,
 "model": "weekday_mean",
-"yhat": 164458,
-"lo": 145253,
-"hi": 188846
+"yhat": 8278,
+"lo": 7131,
+"hi": 9424
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-01",
+"mode": "rail_tebrau",
+"date": "2026-12-01",
 "h": 1,
 "model": "ets",
-"yhat": 166965,
-"lo": 151435,
-"hi": 184026
+"yhat": 8794,
+"lo": 8026,
+"hi": 9671
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-02",
+"mode": "rail_tebrau",
+"date": "2026-12-02",
 "h": 2,
 "model": "ets",
-"yhat": 251229,
-"lo": 212526,
-"hi": 283713
+"yhat": 8901,
+"lo": 8204,
+"hi": 10131
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-03",
+"mode": "rail_tebrau",
+"date": "2026-12-03",
 "h": 3,
 "model": "ets",
-"yhat": 256734,
-"lo": 214831,
-"hi": 287477
+"yhat": 8882,
+"lo": 8313,
+"hi": 10314
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-04",
+"mode": "rail_tebrau",
+"date": "2026-12-04",
 "h": 4,
 "model": "ets",
-"yhat": 258121,
-"lo": 229160,
-"hi": 294626
+"yhat": 9768,
+"lo": 9197,
+"hi": 11651
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-05",
+"mode": "rail_tebrau",
+"date": "2026-12-05",
 "h": 5,
 "model": "ets",
-"yhat": 258154,
-"lo": 238105,
-"hi": 287965
+"yhat": 8774,
+"lo": 7880,
+"hi": 10420
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-06",
+"mode": "rail_tebrau",
+"date": "2026-12-06",
 "h": 6,
 "model": "ets",
-"yhat": 253925,
-"lo": 236491,
-"hi": 288250
+"yhat": 7462,
+"lo": 6694,
+"hi": 8885
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-07",
+"mode": "rail_tebrau",
+"date": "2026-12-07",
 "h": 7,
 "model": "ets",
-"yhat": 180227,
-"lo": 164456,
-"hi": 206444
+"yhat": 8657,
+"lo": 7201,
+"hi": 11307
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-08",
+"mode": "rail_tebrau",
+"date": "2026-12-08",
 "h": 8,
 "model": "ets",
-"yhat": 166965,
-"lo": 148528,
-"hi": 194801
+"yhat": 8793,
+"lo": 7818,
+"hi": 11123
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-09",
+"mode": "rail_tebrau",
+"date": "2026-12-09",
 "h": 9,
 "model": "ets",
-"yhat": 251229,
-"lo": 217126,
-"hi": 313642
+"yhat": 8900,
+"lo": 6963,
+"hi": 10933
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-10",
+"mode": "rail_tebrau",
+"date": "2026-12-10",
 "h": 10,
 "model": "ets",
-"yhat": 256734,
-"lo": 217253,
-"hi": 315338
+"yhat": 8881,
+"lo": 7140,
+"hi": 10523
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-11",
+"mode": "rail_tebrau",
+"date": "2026-12-11",
 "h": 11,
 "model": "ets",
-"yhat": 258121,
-"lo": 202555,
-"hi": 311497
+"yhat": 9768,
+"lo": 7769,
+"hi": 11908
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-12",
+"mode": "rail_tebrau",
+"date": "2026-12-12",
 "h": 12,
 "model": "ets",
-"yhat": 258154,
-"lo": 213316,
-"hi": 303524
+"yhat": 8774,
+"lo": 7627,
+"hi": 10569
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-13",
+"mode": "rail_tebrau",
+"date": "2026-12-13",
 "h": 13,
 "model": "ets",
-"yhat": 253925,
-"lo": 203162,
-"hi": 298070
+"yhat": 7462,
+"lo": 6368,
+"hi": 8938
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-14",
+"mode": "rail_tebrau",
+"date": "2026-12-14",
 "h": 14,
 "model": "ets",
-"yhat": 180227,
-"lo": 158662,
-"hi": 216717
+"yhat": 8657,
+"lo": 7600,
+"hi": 10493
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-01",
+"mode": "rail_tebrau",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm_nohol",
-"yhat": 163061,
-"lo": 141149,
-"hi": 175863
+"yhat": 9155,
+"lo": 7843,
+"hi": 9919
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-02",
+"mode": "rail_tebrau",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm_nohol",
-"yhat": 245443,
-"lo": 219307,
-"hi": 263560
+"yhat": 9188,
+"lo": 8210,
+"hi": 10193
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-03",
+"mode": "rail_tebrau",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm_nohol",
-"yhat": 246259,
-"lo": 203229,
-"hi": 267091
+"yhat": 9200,
+"lo": 8607,
+"hi": 10023
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-04",
+"mode": "rail_tebrau",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm_nohol",
-"yhat": 249625,
-"lo": 221141,
-"hi": 271817
+"yhat": 9901,
+"lo": 9200,
+"hi": 11204
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-05",
+"mode": "rail_tebrau",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm_nohol",
-"yhat": 246361,
-"lo": 228360,
-"hi": 266577
+"yhat": 9161,
+"lo": 8402,
+"hi": 10208
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-06",
+"mode": "rail_tebrau",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm_nohol",
-"yhat": 246464,
-"lo": 228905,
-"hi": 275360
+"yhat": 7970,
+"lo": 7217,
+"hi": 9414
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-07",
+"mode": "rail_tebrau",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm_nohol",
-"yhat": 169616,
-"lo": 153689,
-"hi": 185323
+"yhat": 8889,
+"lo": 7394,
+"hi": 9958
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-08",
+"mode": "rail_tebrau",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm_nohol",
-"yhat": 166587,
-"lo": 147444,
-"hi": 190011
+"yhat": 9250,
+"lo": 8030,
+"hi": 10358
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-09",
+"mode": "rail_tebrau",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm_nohol",
-"yhat": 250181,
-"lo": 216808,
-"hi": 274447
+"yhat": 9235,
+"lo": 7645,
+"hi": 10387
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-10",
+"mode": "rail_tebrau",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm_nohol",
-"yhat": 248847,
-"lo": 215559,
-"hi": 275088
+"yhat": 9239,
+"lo": 7622,
+"hi": 10128
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-11",
+"mode": "rail_tebrau",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm_nohol",
-"yhat": 251736,
-"lo": 206914,
-"hi": 276869
+"yhat": 9871,
+"lo": 8063,
+"hi": 10693
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-12",
+"mode": "rail_tebrau",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm_nohol",
-"yhat": 248074,
-"lo": 206775,
-"hi": 269425
+"yhat": 9200,
+"lo": 8103,
+"hi": 10476
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-13",
+"mode": "rail_tebrau",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm_nohol",
-"yhat": 244415,
-"lo": 197185,
-"hi": 268237
+"yhat": 8137,
+"lo": 7110,
+"hi": 9163
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-14",
+"mode": "rail_tebrau",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm_nohol",
-"yhat": 167168,
-"lo": 146079,
-"hi": 189874
+"yhat": 8970,
+"lo": 7788,
+"hi": 9766
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-01",
+"mode": "rail_tebrau",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm",
-"yhat": 166279,
-"lo": 144239,
-"hi": 180360
+"yhat": 9122,
+"lo": 8346,
+"hi": 9658
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-02",
+"mode": "rail_tebrau",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm",
-"yhat": 241891,
-"lo": 225717,
-"hi": 258236
+"yhat": 9151,
+"lo": 8404,
+"hi": 10034
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-03",
+"mode": "rail_tebrau",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm",
-"yhat": 248022,
-"lo": 222621,
-"hi": 266564
+"yhat": 9102,
+"lo": 8582,
+"hi": 9925
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-04",
+"mode": "rail_tebrau",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm",
-"yhat": 249568,
-"lo": 228660,
-"hi": 270553
+"yhat": 9835,
+"lo": 9188,
+"hi": 10808
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-05",
+"mode": "rail_tebrau",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm",
-"yhat": 247042,
-"lo": 232890,
-"hi": 265490
+"yhat": 9127,
+"lo": 8266,
+"hi": 9888
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-06",
+"mode": "rail_tebrau",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm",
-"yhat": 246718,
-"lo": 231179,
-"hi": 268509
+"yhat": 7984,
+"lo": 7270,
+"hi": 8924
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-07",
+"mode": "rail_tebrau",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm",
-"yhat": 179234,
-"lo": 162371,
-"hi": 193082
+"yhat": 8755,
+"lo": 7972,
+"hi": 9698
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-08",
+"mode": "rail_tebrau",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm",
-"yhat": 172927,
-"lo": 153554,
-"hi": 192815
+"yhat": 9281,
+"lo": 8275,
+"hi": 10149
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-09",
+"mode": "rail_tebrau",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm",
-"yhat": 164240,
-"lo": 149344,
-"hi": 179848
+"yhat": 9301,
+"lo": 8102,
+"hi": 10071
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-10",
+"mode": "rail_tebrau",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm",
-"yhat": 235908,
-"lo": 211074,
-"hi": 260901
+"yhat": 9262,
+"lo": 8101,
+"hi": 9953
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-11",
+"mode": "rail_tebrau",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm",
-"yhat": 244180,
-"lo": 213550,
-"hi": 263777
+"yhat": 9957,
+"lo": 8579,
+"hi": 10768
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-12",
+"mode": "rail_tebrau",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm",
-"yhat": 243239,
-"lo": 211570,
-"hi": 262119
+"yhat": 9195,
+"lo": 8024,
+"hi": 10385
 },
 {
-"mode": "bus_rkl",
-"date": "2026-11-13",
+"mode": "rail_tebrau",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm",
-"yhat": 238251,
-"lo": 204562,
-"hi": 261339
+"yhat": 8038,
+"lo": 6979,
+"hi": 9160
+},
+{
+"mode": "rail_tebrau",
+"date": "2026-12-14",
+"h": 14,
+"model": "lgbm",
+"yhat": 8907,
+"lo": 7994,
+"hi": 9482
 },
 {
 "mode": "bus_rkl",
-"date": "2026-11-14",
-"h": 14,
-"model": "lgbm",
-"yhat": 165754,
-"lo": 143649,
-"hi": 186826
-},
-{
-"mode": "bus_rpn",
-"date": "2026-11-01",
+"date": "2026-12-01",
 "h": 1,
 "model": "seasonal_naive",
-"yhat": 38130,
-"lo": 32642,
-"hi": 43447
+"yhat": 244376,
+"lo": 184496,
+"hi": 275220
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-02",
+"mode": "bus_rkl",
+"date": "2026-12-02",
 "h": 2,
 "model": "seasonal_naive",
-"yhat": 44633,
-"lo": 37728,
-"hi": 50477
+"yhat": 247945,
+"lo": 215859,
+"hi": 320192
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-03",
+"mode": "bus_rkl",
+"date": "2026-12-03",
 "h": 3,
 "model": "seasonal_naive",
-"yhat": 46530,
-"lo": 36398,
-"hi": 53344
+"yhat": 244022,
+"lo": 228223,
+"hi": 279392
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-04",
+"mode": "bus_rkl",
+"date": "2026-12-04",
 "h": 4,
 "model": "seasonal_naive",
-"yhat": 48739,
-"lo": 42985,
-"hi": 62165
+"yhat": 235899,
+"lo": 223839,
+"hi": 289987
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-05",
+"mode": "bus_rkl",
+"date": "2026-12-05",
 "h": 5,
 "model": "seasonal_naive",
-"yhat": 45120,
-"lo": 42431,
-"hi": 50888
+"yhat": 160596,
+"lo": 142823,
+"hi": 186994
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-06",
+"mode": "bus_rkl",
+"date": "2026-12-06",
 "h": 6,
 "model": "seasonal_naive",
-"yhat": 52712,
-"lo": 50190,
-"hi": 63726
+"yhat": 146964,
+"lo": 126770,
+"hi": 177681
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-07",
+"mode": "bus_rkl",
+"date": "2026-12-07",
 "h": 7,
 "model": "seasonal_naive",
-"yhat": 45713,
-"lo": 41230,
-"hi": 52851
+"yhat": 227392,
+"lo": 184991,
+"hi": 285130
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-08",
+"mode": "bus_rkl",
+"date": "2026-12-08",
 "h": 8,
 "model": "seasonal_naive",
-"yhat": 38130,
-"lo": 31975,
-"hi": 45119
+"yhat": 244376,
+"lo": 204888,
+"hi": 282789
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-09",
+"mode": "bus_rkl",
+"date": "2026-12-09",
 "h": 9,
 "model": "seasonal_naive",
-"yhat": 44633,
-"lo": 38650,
-"hi": 54170
+"yhat": 247945,
+"lo": 186203,
+"hi": 329986
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-10",
+"mode": "bus_rkl",
+"date": "2026-12-10",
 "h": 10,
 "model": "seasonal_naive",
-"yhat": 46530,
-"lo": 39921,
-"hi": 53945
+"yhat": 244022,
+"lo": 197294,
+"hi": 298483
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-11",
+"mode": "bus_rkl",
+"date": "2026-12-11",
 "h": 11,
 "model": "seasonal_naive",
-"yhat": 48739,
-"lo": 36676,
-"hi": 64234
+"yhat": 235899,
+"lo": 190064,
+"hi": 291450
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-12",
+"mode": "bus_rkl",
+"date": "2026-12-12",
 "h": 12,
 "model": "seasonal_naive",
-"yhat": 45120,
-"lo": 36429,
-"hi": 55190
+"yhat": 160596,
+"lo": 138215,
+"hi": 193776
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-13",
+"mode": "bus_rkl",
+"date": "2026-12-13",
 "h": 13,
 "model": "seasonal_naive",
-"yhat": 52712,
-"lo": 41970,
-"hi": 65125
+"yhat": 146964,
+"lo": 123343,
+"hi": 179027
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-14",
+"mode": "bus_rkl",
+"date": "2026-12-14",
 "h": 14,
 "model": "seasonal_naive",
-"yhat": 45713,
-"lo": 39342,
-"hi": 55158
+"yhat": 227392,
+"lo": 199624,
+"hi": 260734
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-01",
+"mode": "bus_rkl",
+"date": "2026-12-01",
 "h": 1,
 "model": "weekday_mean",
-"yhat": 43553,
-"lo": 36955,
-"hi": 49131
+"yhat": 240110,
+"lo": 182582,
+"hi": 277741
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-02",
+"mode": "bus_rkl",
+"date": "2026-12-02",
 "h": 2,
 "model": "weekday_mean",
-"yhat": 48000,
-"lo": 39688,
-"hi": 55344
+"yhat": 247101,
+"lo": 205796,
+"hi": 284458
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-03",
+"mode": "bus_rkl",
+"date": "2026-12-03",
 "h": 3,
 "model": "weekday_mean",
-"yhat": 49262,
-"lo": 37325,
-"hi": 56983
+"yhat": 244439,
+"lo": 220575,
+"hi": 273210
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-04",
+"mode": "bus_rkl",
+"date": "2026-12-04",
 "h": 4,
 "model": "weekday_mean",
-"yhat": 50086,
-"lo": 41706,
-"hi": 57440
+"yhat": 237328,
+"lo": 219209,
+"hi": 272291
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-05",
+"mode": "bus_rkl",
+"date": "2026-12-05",
 "h": 5,
 "model": "weekday_mean",
-"yhat": 48332,
-"lo": 43779,
-"hi": 53754
+"yhat": 161112,
+"lo": 142550,
+"hi": 180063
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-06",
+"mode": "bus_rkl",
+"date": "2026-12-06",
 "h": 6,
 "model": "weekday_mean",
-"yhat": 52136,
-"lo": 48427,
-"hi": 59287
+"yhat": 150071,
+"lo": 130082,
+"hi": 180487
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-07",
+"mode": "bus_rkl",
+"date": "2026-12-07",
 "h": 7,
 "model": "weekday_mean",
-"yhat": 44291,
-"lo": 39227,
-"hi": 49217
+"yhat": 211388,
+"lo": 171168,
+"hi": 244556
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-08",
+"mode": "bus_rkl",
+"date": "2026-12-08",
 "h": 8,
 "model": "weekday_mean",
-"yhat": 43553,
-"lo": 37290,
-"hi": 50558
+"yhat": 240110,
+"lo": 200661,
+"hi": 278127
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-09",
+"mode": "bus_rkl",
+"date": "2026-12-09",
 "h": 9,
 "model": "weekday_mean",
-"yhat": 48000,
-"lo": 40880,
-"hi": 55600
+"yhat": 247101,
+"lo": 198981,
+"hi": 281255
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-10",
+"mode": "bus_rkl",
+"date": "2026-12-10",
 "h": 10,
 "model": "weekday_mean",
-"yhat": 49262,
-"lo": 40688,
-"hi": 56487
+"yhat": 244439,
+"lo": 205574,
+"hi": 274606
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-11",
+"mode": "bus_rkl",
+"date": "2026-12-11",
 "h": 11,
 "model": "weekday_mean",
-"yhat": 50086,
-"lo": 40512,
-"hi": 56926
+"yhat": 237328,
+"lo": 195501,
+"hi": 267311
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-12",
+"mode": "bus_rkl",
+"date": "2026-12-12",
 "h": 12,
 "model": "weekday_mean",
-"yhat": 48332,
-"lo": 40530,
-"hi": 54297
+"yhat": 161112,
+"lo": 142308,
+"hi": 184993
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-13",
+"mode": "bus_rkl",
+"date": "2026-12-13",
 "h": 13,
 "model": "weekday_mean",
-"yhat": 52136,
-"lo": 42813,
-"hi": 58723
+"yhat": 150071,
+"lo": 127905,
+"hi": 172062
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-14",
+"mode": "bus_rkl",
+"date": "2026-12-14",
 "h": 14,
 "model": "weekday_mean",
-"yhat": 44291,
-"lo": 39119,
-"hi": 50859
+"yhat": 211388,
+"lo": 182103,
+"hi": 240623
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-01",
+"mode": "bus_rkl",
+"date": "2026-12-01",
 "h": 1,
 "model": "ets",
-"yhat": 45804,
-"lo": 41544,
-"hi": 50485
+"yhat": 231829,
+"lo": 211603,
+"hi": 254966
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-02",
+"mode": "bus_rkl",
+"date": "2026-12-02",
 "h": 2,
 "model": "ets",
-"yhat": 46659,
-"lo": 39471,
-"hi": 52693
+"yhat": 233479,
+"lo": 215202,
+"hi": 265751
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-03",
+"mode": "bus_rkl",
+"date": "2026-12-03",
 "h": 3,
 "model": "ets",
-"yhat": 47345,
-"lo": 39617,
-"hi": 53014
+"yhat": 233798,
+"lo": 218831,
+"hi": 271490
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-04",
+"mode": "bus_rkl",
+"date": "2026-12-04",
 "h": 4,
 "model": "ets",
-"yhat": 47873,
-"lo": 42502,
-"hi": 54644
+"yhat": 230123,
+"lo": 216658,
+"hi": 274465
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-05",
+"mode": "bus_rkl",
+"date": "2026-12-05",
 "h": 5,
 "model": "ets",
-"yhat": 47243,
-"lo": 43574,
-"hi": 52699
+"yhat": 162624,
+"lo": 146049,
+"hi": 193115
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-06",
+"mode": "bus_rkl",
+"date": "2026-12-06",
 "h": 6,
 "model": "ets",
-"yhat": 49837,
-"lo": 46415,
-"hi": 56574
+"yhat": 151936,
+"lo": 136300,
+"hi": 180903
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-07",
+"mode": "bus_rkl",
+"date": "2026-12-07",
 "h": 7,
 "model": "ets",
-"yhat": 44400,
-"lo": 40514,
-"hi": 50858
+"yhat": 225408,
+"lo": 187487,
+"hi": 294390
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-08",
+"mode": "bus_rkl",
+"date": "2026-12-08",
 "h": 8,
 "model": "ets",
-"yhat": 45804,
-"lo": 40746,
-"hi": 53441
+"yhat": 231829,
+"lo": 206117,
+"hi": 293243
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-09",
+"mode": "bus_rkl",
+"date": "2026-12-09",
 "h": 9,
 "model": "ets",
-"yhat": 46659,
-"lo": 40326,
-"hi": 58251
+"yhat": 233479,
+"lo": 182651,
+"hi": 286791
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-10",
+"mode": "bus_rkl",
+"date": "2026-12-10",
 "h": 10,
 "model": "ets",
-"yhat": 47345,
-"lo": 40064,
-"hi": 58152
+"yhat": 233798,
+"lo": 187965,
+"hi": 277020
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-11",
+"mode": "bus_rkl",
+"date": "2026-12-11",
 "h": 11,
 "model": "ets",
-"yhat": 47873,
-"lo": 37568,
-"hi": 57773
+"yhat": 230123,
+"lo": 183033,
+"hi": 280537
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-12",
+"mode": "bus_rkl",
+"date": "2026-12-12",
 "h": 12,
 "model": "ets",
-"yhat": 47243,
-"lo": 39038,
-"hi": 55547
+"yhat": 162624,
+"lo": 141369,
+"hi": 195896
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-13",
+"mode": "bus_rkl",
+"date": "2026-12-13",
 "h": 13,
 "model": "ets",
-"yhat": 49837,
-"lo": 39874,
-"hi": 58501
+"yhat": 151936,
+"lo": 129664,
+"hi": 181975
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-14",
+"mode": "bus_rkl",
+"date": "2026-12-14",
 "h": 14,
 "model": "ets",
-"yhat": 44400,
-"lo": 39087,
-"hi": 53389
+"yhat": 225408,
+"lo": 197885,
+"hi": 273208
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-01",
+"mode": "bus_rkl",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm_nohol",
-"yhat": 41644,
-"lo": 36048,
-"hi": 44913
+"yhat": 241846,
+"lo": 207209,
+"hi": 262036
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-02",
+"mode": "bus_rkl",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm_nohol",
-"yhat": 47889,
-"lo": 42789,
-"hi": 51423
+"yhat": 245264,
+"lo": 219154,
+"hi": 272092
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-03",
+"mode": "bus_rkl",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm_nohol",
-"yhat": 48627,
-"lo": 40130,
-"hi": 52740
+"yhat": 241129,
+"lo": 225579,
+"hi": 262703
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-04",
+"mode": "bus_rkl",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm_nohol",
-"yhat": 49797,
-"lo": 44114,
-"hi": 54224
+"yhat": 236239,
+"lo": 219503,
+"hi": 267332
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-05",
+"mode": "bus_rkl",
+"date": "2026-12-05",
 "h": 5,
 "model": "lgbm_nohol",
-"yhat": 48892,
-"lo": 45319,
-"hi": 52904
+"yhat": 162528,
+"lo": 149047,
+"hi": 181087
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-06",
+"mode": "bus_rkl",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm_nohol",
-"yhat": 52789,
-"lo": 49028,
-"hi": 58978
+"yhat": 154537,
+"lo": 139944,
+"hi": 182521
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-07",
+"mode": "bus_rkl",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm_nohol",
-"yhat": 46129,
-"lo": 41798,
-"hi": 50401
+"yhat": 222438,
+"lo": 185010,
+"hi": 249174
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-08",
+"mode": "bus_rkl",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm_nohol",
-"yhat": 42774,
-"lo": 37859,
-"hi": 48789
+"yhat": 243270,
+"lo": 211191,
+"hi": 272427
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-09",
+"mode": "bus_rkl",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm_nohol",
-"yhat": 49078,
-"lo": 42531,
-"hi": 53838
+"yhat": 246354,
+"lo": 203924,
+"hi": 277066
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-10",
+"mode": "bus_rkl",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm_nohol",
-"yhat": 49420,
-"lo": 42809,
-"hi": 54632
+"yhat": 242873,
+"lo": 200359,
+"hi": 266226
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-11",
+"mode": "bus_rkl",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm_nohol",
-"yhat": 50245,
-"lo": 41299,
-"hi": 55262
+"yhat": 235474,
+"lo": 192347,
+"hi": 255092
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-12",
+"mode": "bus_rkl",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm_nohol",
-"yhat": 49479,
-"lo": 41242,
-"hi": 53738
+"yhat": 160505,
+"lo": 141360,
+"hi": 182763
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-13",
+"mode": "bus_rkl",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm_nohol",
-"yhat": 52658,
-"lo": 42482,
-"hi": 57790
+"yhat": 153103,
+"lo": 133775,
+"hi": 172402
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-14",
+"mode": "bus_rkl",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm_nohol",
-"yhat": 45533,
-"lo": 39788,
-"hi": 51717
+"yhat": 218205,
+"lo": 189457,
+"hi": 237581
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-01",
+"mode": "bus_rkl",
+"date": "2026-12-01",
 "h": 1,
 "model": "lgbm",
-"yhat": 41504,
-"lo": 36003,
-"hi": 45019
+"yhat": 241893,
+"lo": 221335,
+"hi": 256127
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-02",
+"mode": "bus_rkl",
+"date": "2026-12-02",
 "h": 2,
 "model": "lgbm",
-"yhat": 48359,
-"lo": 45126,
-"hi": 51627
+"yhat": 247010,
+"lo": 226859,
+"hi": 270843
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-03",
+"mode": "bus_rkl",
+"date": "2026-12-03",
 "h": 3,
 "model": "lgbm",
-"yhat": 48833,
-"lo": 43832,
-"hi": 52484
+"yhat": 243780,
+"lo": 229857,
+"hi": 265819
 },
 {
-"mode": "bus_rpn",
-"date": "2026-11-04",
+"mode": "bus_rkl",
+"date": "2026-12-04",
 "h": 4,
 "model": "lgbm",
-"yhat": 49710,
-"lo": 45546,
-"hi": 53890
+"yhat": 236820,
+"lo": 221242,
+"hi": 260245
+},
+{
+"mode": "bus_rkl",
+"date": "2026-12-05",
+"h": 5,
+"model": "lgbm",
+"yhat": 162052,
+"lo": 146762,
+"hi": 175549
+},
+{
+"mode": "bus_rkl",
+"date": "2026-12-06",
+"h": 6,
+"model": "lgbm",
+"yhat": 154637,
+"lo": 140810,
+"hi": 172833
+},
+{
+"mode": "bus_rkl",
+"date": "2026-12-07",
+"h": 7,
+"model": "lgbm",
+"yhat": 233041,
+"lo": 212213,
+"hi": 258149
+},
+{
+"mode": "bus_rkl",
+"date": "2026-12-08",
+"h": 8,
+"model": "lgbm",
+"yhat": 242647,
+"lo": 216350,
+"hi": 265355
+},
+{
+"mode": "bus_rkl",
+"date": "2026-12-09",
+"h": 9,
+"model": "lgbm",
+"yhat": 248133,
+"lo": 216144,
+"hi": 268665
+},
+{
+"mode": "bus_rkl",
+"date": "2026-12-10",
+"h": 10,
+"model": "lgbm",
+"yhat": 243636,
+"lo": 213094,
+"hi": 261792
+},
+{
+"mode": "bus_rkl",
+"date": "2026-12-11",
+"h": 11,
+"model": "lgbm",
+"yhat": 234300,
+"lo": 201881,
+"hi": 253374
+},
+{
+"mode": "bus_rkl",
+"date": "2026-12-12",
+"h": 12,
+"model": "lgbm",
+"yhat": 160763,
+"lo": 140288,
+"hi": 181565
+},
+{
+"mode": "bus_rkl",
+"date": "2026-12-13",
+"h": 13,
+"model": "lgbm",
+"yhat": 152792,
+"lo": 132672,
+"hi": 174120
+},
+{
+"mode": "bus_rkl",
+"date": "2026-12-14",
+"h": 14,
+"model": "lgbm",
+"yhat": 225703,
+"lo": 202551,
+"hi": 240272
 },
 {
 "mode": "bus_rpn",
-"date": "2026-11-05",
+"date": "2026-12-01",
+"h": 1,
+"model": "seasonal_naive",
+"yhat": 46544,
+"lo": 35139,
+"hi": 52419
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-02",
+"h": 2,
+"model": "seasonal_naive",
+"yhat": 47133,
+"lo": 41034,
+"hi": 60867
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-03",
+"h": 3,
+"model": "seasonal_naive",
+"yhat": 45640,
+"lo": 42685,
+"hi": 52255
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-04",
+"h": 4,
+"model": "seasonal_naive",
+"yhat": 50047,
+"lo": 47488,
+"hi": 61522
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-05",
 "h": 5,
-"model": "lgbm",
+"model": "seasonal_naive",
+"yhat": 45366,
+"lo": 40345,
+"hi": 52823
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-06",
+"h": 6,
+"model": "seasonal_naive",
+"yhat": 43636,
+"lo": 37640,
+"hi": 52757
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-07",
+"h": 7,
+"model": "seasonal_naive",
+"yhat": 47966,
+"lo": 39022,
+"hi": 60145
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-08",
+"h": 8,
+"model": "seasonal_naive",
+"yhat": 46544,
+"lo": 39023,
+"hi": 53860
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-09",
+"h": 9,
+"model": "seasonal_naive",
+"yhat": 47133,
+"lo": 35396,
+"hi": 62729
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-10",
+"h": 10,
+"model": "seasonal_naive",
+"yhat": 45640,
+"lo": 36900,
+"hi": 55826
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-11",
+"h": 11,
+"model": "seasonal_naive",
+"yhat": 50047,
+"lo": 40323,
+"hi": 61833
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-12",
+"h": 12,
+"model": "seasonal_naive",
+"yhat": 45366,
+"lo": 39043,
+"hi": 54739
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-13",
+"h": 13,
+"model": "seasonal_naive",
+"yhat": 43636,
+"lo": 36622,
+"hi": 53156
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-14",
+"h": 14,
+"model": "seasonal_naive",
+"yhat": 47966,
+"lo": 42108,
+"hi": 54999
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-01",
+"h": 1,
+"model": "weekday_mean",
+"yhat": 47311,
+"lo": 35975,
+"hi": 54725
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-02",
+"h": 2,
+"model": "weekday_mean",
+"yhat": 49159,
+"lo": 40941,
+"hi": 56591
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-03",
+"h": 3,
+"model": "weekday_mean",
+"yhat": 47674,
+"lo": 43019,
+"hi": 53285
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-04",
+"h": 4,
+"model": "weekday_mean",
+"yhat": 50315,
+"lo": 46473,
+"hi": 57727
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-05",
+"h": 5,
+"model": "weekday_mean",
+"yhat": 44080,
+"lo": 39001,
+"hi": 49264
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-06",
+"h": 6,
+"model": "weekday_mean",
+"yhat": 44569,
+"lo": 38633,
+"hi": 53603
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-07",
+"h": 7,
+"model": "weekday_mean",
+"yhat": 46300,
+"lo": 37490,
+"hi": 53564
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-08",
+"h": 8,
+"model": "weekday_mean",
+"yhat": 47311,
+"lo": 39538,
+"hi": 54801
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-09",
+"h": 9,
+"model": "weekday_mean",
+"yhat": 49159,
+"lo": 39586,
+"hi": 55953
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-10",
+"h": 10,
+"model": "weekday_mean",
+"yhat": 47674,
+"lo": 40094,
+"hi": 53558
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-11",
+"h": 11,
+"model": "weekday_mean",
+"yhat": 50315,
+"lo": 41447,
+"hi": 56671
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-12",
+"h": 12,
+"model": "weekday_mean",
+"yhat": 44080,
+"lo": 38935,
+"hi": 50613
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-13",
+"h": 13,
+"model": "weekday_mean",
+"yhat": 44569,
+"lo": 37986,
+"hi": 51100
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-14",
+"h": 14,
+"model": "weekday_mean",
+"yhat": 46300,
+"lo": 39885,
+"hi": 52703
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-01",
+"h": 1,
+"model": "ets",
+"yhat": 47227,
+"lo": 43107,
+"hi": 51941
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-02",
+"h": 2,
+"model": "ets",
+"yhat": 47691,
+"lo": 43957,
+"hi": 54283
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-03",
+"h": 3,
+"model": "ets",
+"yhat": 47073,
+"lo": 44060,
+"hi": 54662
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-04",
+"h": 4,
+"model": "ets",
+"yhat": 49587,
+"lo": 46685,
+"hi": 59142
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-05",
+"h": 5,
+"model": "ets",
+"yhat": 44094,
+"lo": 39600,
+"hi": 52361
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-06",
+"h": 6,
+"model": "ets",
+"yhat": 45272,
+"lo": 40613,
+"hi": 53903
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-07",
+"h": 7,
+"model": "ets",
+"yhat": 46391,
+"lo": 38586,
+"hi": 60588
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-08",
+"h": 8,
+"model": "ets",
+"yhat": 47211,
+"lo": 41975,
+"hi": 59718
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-09",
+"h": 9,
+"model": "ets",
+"yhat": 47675,
+"lo": 37296,
+"hi": 58561
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-10",
+"h": 10,
+"model": "ets",
+"yhat": 47057,
+"lo": 37832,
+"hi": 55757
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-11",
+"h": 11,
+"model": "ets",
+"yhat": 49570,
+"lo": 39427,
+"hi": 60430
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-12",
+"h": 12,
+"model": "ets",
+"yhat": 44079,
+"lo": 38318,
+"hi": 53098
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-13",
+"h": 13,
+"model": "ets",
+"yhat": 45257,
+"lo": 38623,
+"hi": 54205
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-14",
+"h": 14,
+"model": "ets",
+"yhat": 46376,
+"lo": 40713,
+"hi": 56211
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-01",
+"h": 1,
+"model": "lgbm_nohol",
+"yhat": 48271,
+"lo": 41358,
+"hi": 52301
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-02",
+"h": 2,
+"model": "lgbm_nohol",
+"yhat": 49198,
+"lo": 43960,
+"hi": 54579
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-03",
+"h": 3,
+"model": "lgbm_nohol",
+"yhat": 48644,
+"lo": 45507,
+"hi": 52996
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-04",
+"h": 4,
+"model": "lgbm_nohol",
+"yhat": 50854,
+"lo": 47251,
+"hi": 57547
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-05",
+"h": 5,
+"model": "lgbm_nohol",
+"yhat": 46367,
+"lo": 42521,
+"hi": 51662
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-06",
+"h": 6,
+"model": "lgbm_nohol",
+"yhat": 47313,
+"lo": 42845,
+"hi": 55880
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-07",
+"h": 7,
+"model": "lgbm_nohol",
+"yhat": 48012,
+"lo": 39934,
+"hi": 53783
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-08",
+"h": 8,
+"model": "lgbm_nohol",
+"yhat": 48597,
+"lo": 42188,
+"hi": 54421
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-09",
+"h": 9,
+"model": "lgbm_nohol",
+"yhat": 49407,
+"lo": 40897,
+"hi": 55566
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-10",
+"h": 10,
+"model": "lgbm_nohol",
 "yhat": 48812,
-"lo": 46016,
-"hi": 52457
+"lo": 40267,
+"hi": 53505
 },
 {
 "mode": "bus_rpn",
-"date": "2026-11-06",
+"date": "2026-12-11",
+"h": 11,
+"model": "lgbm_nohol",
+"yhat": 51020,
+"lo": 41676,
+"hi": 55271
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-12",
+"h": 12,
+"model": "lgbm_nohol",
+"yhat": 46838,
+"lo": 41251,
+"hi": 53333
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-13",
+"h": 13,
+"model": "lgbm_nohol",
+"yhat": 47287,
+"lo": 41317,
+"hi": 53247
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-14",
+"h": 14,
+"model": "lgbm_nohol",
+"yhat": 47296,
+"lo": 41065,
+"hi": 51495
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-01",
+"h": 1,
+"model": "lgbm",
+"yhat": 48632,
+"lo": 44499,
+"hi": 51494
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-02",
+"h": 2,
+"model": "lgbm",
+"yhat": 49699,
+"lo": 45644,
+"hi": 54494
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-03",
+"h": 3,
+"model": "lgbm",
+"yhat": 48335,
+"lo": 45574,
+"hi": 52705
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-04",
+"h": 4,
+"model": "lgbm",
+"yhat": 50828,
+"lo": 47485,
+"hi": 55856
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-05",
+"h": 5,
+"model": "lgbm",
+"yhat": 46607,
+"lo": 42210,
+"hi": 50489
+},
+{
+"mode": "bus_rpn",
+"date": "2026-12-06",
 "h": 6,
 "model": "lgbm",
-"yhat": 53176,
-"lo": 49827,
-"hi": 57872
+"yhat": 47663,
+"lo": 43401,
+"hi": 53271
 },
 {
 "mode": "bus_rpn",
-"date": "2026-11-07",
+"date": "2026-12-07",
 "h": 7,
 "model": "lgbm",
-"yhat": 48166,
-"lo": 43634,
-"hi": 51887
+"yhat": 48689,
+"lo": 44337,
+"hi": 53935
 },
 {
 "mode": "bus_rpn",
-"date": "2026-11-08",
+"date": "2026-12-08",
 "h": 8,
 "model": "lgbm",
-"yhat": 44768,
-"lo": 39753,
-"hi": 49917
+"yhat": 48800,
+"lo": 43512,
+"hi": 53367
 },
 {
 "mode": "bus_rpn",
-"date": "2026-11-09",
+"date": "2026-12-09",
 "h": 9,
 "model": "lgbm",
-"yhat": 45180,
-"lo": 41082,
-"hi": 49474
+"yhat": 49907,
+"lo": 43473,
+"hi": 54037
 },
 {
 "mode": "bus_rpn",
-"date": "2026-11-10",
+"date": "2026-12-10",
 "h": 10,
 "model": "lgbm",
-"yhat": 48075,
-"lo": 43014,
-"hi": 53168
+"yhat": 48553,
+"lo": 42466,
+"hi": 52171
 },
 {
 "mode": "bus_rpn",
-"date": "2026-11-11",
+"date": "2026-12-11",
 "h": 11,
 "model": "lgbm",
-"yhat": 49346,
-"lo": 43156,
-"hi": 53307
+"yhat": 51001,
+"lo": 43944,
+"hi": 55153
 },
 {
 "mode": "bus_rpn",
-"date": "2026-11-12",
+"date": "2026-12-12",
 "h": 12,
 "model": "lgbm",
-"yhat": 48053,
-"lo": 41797,
-"hi": 51783
+"yhat": 46314,
+"lo": 40416,
+"hi": 52307
 },
 {
 "mode": "bus_rpn",
-"date": "2026-11-13",
+"date": "2026-12-13",
 "h": 13,
 "model": "lgbm",
-"yhat": 51761,
-"lo": 44442,
-"hi": 56777
+"yhat": 47336,
+"lo": 41103,
+"hi": 53944
 },
 {
 "mode": "bus_rpn",
-"date": "2026-11-14",
+"date": "2026-12-14",
 "h": 14,
 "model": "lgbm",
-"yhat": 44051,
-"lo": 38176,
-"hi": 49651
+"yhat": 47957,
+"lo": 43038,
+"hi": 51053
 }
 ]

@@ -2,181 +2,181 @@
 {
 "model": "ets",
 "day_type": "holiday",
-"n": 237,
-"mae": 34012.2619,
-"wape": 0.4392,
-"bias": 0.3383,
-"mase": 3.3611
+"n": 257,
+"mae": 35407.0949,
+"wape": 0.4481,
+"bias": 0.3703,
+"mase": 3.5598
 },
 {
 "model": "ets",
 "day_type": "holiday-adjacent",
-"n": 306,
-"mae": 14572.1381,
-"wape": 0.1351,
-"bias": 0.0169,
-"mase": 1.7981
+"n": 325,
+"mae": 14926.5829,
+"wape": 0.137,
+"bias": 0.0209,
+"mase": 1.7837
 },
 {
 "model": "ets",
 "day_type": "weekday",
-"n": 2690,
-"mae": 8624.6594,
-"wape": 0.0726,
-"bias": -0.0438,
-"mase": 1.0094
+"n": 2670,
+"mae": 8105.6671,
+"wape": 0.0681,
+"bias": -0.0375,
+"mase": 0.9992
 },
 {
 "model": "ets",
 "day_type": "weekend",
-"n": 1135,
-"mae": 5768.1851,
-"wape": 0.0746,
-"bias": -0.0006,
-"mase": 0.8259
+"n": 1116,
+"mae": 6733.1817,
+"wape": 0.0871,
+"bias": 0.0031,
+"mase": 1.0075
 },
 {
 "model": "lgbm",
 "day_type": "holiday",
-"n": 237,
-"mae": 8175.0896,
-"wape": 0.1056,
-"bias": 0.0183,
-"mase": 1.3008
+"n": 257,
+"mae": 9020.5959,
+"wape": 0.1141,
+"bias": 0.0352,
+"mase": 1.3918
 },
 {
 "model": "lgbm",
 "day_type": "holiday-adjacent",
-"n": 306,
-"mae": 12515.7481,
-"wape": 0.116,
-"bias": 0.0432,
-"mase": 1.4942
+"n": 325,
+"mae": 12343.7767,
+"wape": 0.1133,
+"bias": 0.0386,
+"mase": 1.4826
 },
 {
 "model": "lgbm",
 "day_type": "weekday",
-"n": 2690,
-"mae": 3859.9912,
-"wape": 0.0325,
-"bias": 0.0014,
-"mase": 0.6018
+"n": 2670,
+"mae": 3787.1669,
+"wape": 0.0318,
+"bias": 0.0029,
+"mase": 0.6213
 },
 {
 "model": "lgbm",
 "day_type": "weekend",
-"n": 1135,
-"mae": 5238.1176,
-"wape": 0.0677,
-"bias": 0.014,
-"mase": 0.7729
+"n": 1116,
+"mae": 5537.8308,
+"wape": 0.0716,
+"bias": 0.013,
+"mase": 0.8068
 },
 {
 "model": "lgbm_nohol",
 "day_type": "holiday",
-"n": 237,
-"mae": 36753.3459,
-"wape": 0.4746,
-"bias": 0.396,
-"mase": 3.5162
+"n": 257,
+"mae": 37435.8468,
+"wape": 0.4737,
+"bias": 0.3944,
+"mase": 3.6249
 },
 {
 "model": "lgbm_nohol",
 "day_type": "holiday-adjacent",
-"n": 306,
-"mae": 15251.9548,
-"wape": 0.1414,
-"bias": 0.0484,
-"mase": 1.7531
+"n": 325,
+"mae": 15289.3391,
+"wape": 0.1403,
+"bias": 0.0408,
+"mase": 1.7477
 },
 {
 "model": "lgbm_nohol",
 "day_type": "weekday",
-"n": 2690,
-"mae": 4467.1156,
-"wape": 0.0376,
-"bias": -0.0065,
-"mase": 0.6611
+"n": 2670,
+"mae": 4588.8895,
+"wape": 0.0385,
+"bias": -0.0052,
+"mase": 0.6887
 },
 {
 "model": "lgbm_nohol",
 "day_type": "weekend",
-"n": 1135,
-"mae": 5353.2998,
-"wape": 0.0692,
-"bias": 0.0158,
-"mase": 0.7806
+"n": 1116,
+"mae": 5662.7718,
+"wape": 0.0732,
+"bias": 0.0146,
+"mase": 0.8146
 },
 {
 "model": "seasonal_naive",
 "day_type": "holiday",
-"n": 237,
-"mae": 34847.5738,
-"wape": 0.45,
-"bias": 0.3629,
-"mase": 3.47
+"n": 257,
+"mae": 35058.7121,
+"wape": 0.4436,
+"bias": 0.3436,
+"mase": 3.5818
 },
 {
 "model": "seasonal_naive",
 "day_type": "holiday-adjacent",
-"n": 306,
-"mae": 18476.1601,
-"wape": 0.1713,
-"bias": 0.0068,
-"mase": 2.1056
+"n": 325,
+"mae": 18264.5938,
+"wape": 0.1676,
+"bias": 0.0193,
+"mase": 2.1305
 },
 {
 "model": "seasonal_naive",
 "day_type": "weekday",
-"n": 2690,
-"mae": 8267.5439,
-"wape": 0.0695,
-"bias": -0.0379,
-"mase": 1.0508
+"n": 2670,
+"mae": 8613.2981,
+"wape": 0.0723,
+"bias": -0.0397,
+"mase": 1.1096
 },
 {
 "model": "seasonal_naive",
 "day_type": "weekend",
-"n": 1135,
-"mae": 7568.6828,
-"wape": 0.0979,
-"bias": 0.0147,
-"mase": 1.0626
+"n": 1116,
+"mae": 7447.9928,
+"wape": 0.0963,
+"bias": 0.0066,
+"mase": 1.0697
 },
 {
 "model": "weekday_mean",
 "day_type": "holiday",
-"n": 237,
-"mae": 35922.5063,
-"wape": 0.4639,
-"bias": 0.3951,
-"mase": 3.5863
+"n": 257,
+"mae": 35505.0136,
+"wape": 0.4493,
+"bias": 0.3674,
+"mase": 3.588
 },
 {
 "model": "weekday_mean",
 "day_type": "holiday-adjacent",
-"n": 306,
-"mae": 15560.6364,
-"wape": 0.1443,
-"bias": 0.036,
-"mase": 1.9135
+"n": 325,
+"mae": 15363.5762,
+"wape": 0.141,
+"bias": 0.0342,
+"mase": 1.9301
 },
 {
 "model": "weekday_mean",
 "day_type": "weekday",
-"n": 2690,
-"mae": 6996.5573,
-"wape": 0.0589,
-"bias": -0.033,
-"mase": 0.9114
+"n": 2670,
+"mae": 6936.5918,
+"wape": 0.0583,
+"bias": -0.0318,
+"mase": 0.9308
 },
 {
 "model": "weekday_mean",
 "day_type": "weekend",
-"n": 1135,
-"mae": 6301.4366,
-"wape": 0.0815,
-"bias": 0.0077,
-"mase": 0.9291
+"n": 1116,
+"mae": 6163.1082,
+"wape": 0.0797,
+"bias": 0.0083,
+"mase": 0.9263
 }
 ]

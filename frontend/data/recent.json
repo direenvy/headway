@@ -1,156 +1,6 @@
 [
 {
 "mode": "rail_lrt_kj",
-"date": "2026-09-06",
-"trips": 142442.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-07",
-"trips": 281904.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-08",
-"trips": 295168.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-09",
-"trips": 297253.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-10",
-"trips": 290900.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-11",
-"trips": 284024.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-12",
-"trips": 184501.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-13",
-"trips": 148024.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-14",
-"trips": 276769.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-15",
-"trips": 287213.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-16",
-"trips": 153657.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-17",
-"trips": 273044.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-18",
-"trips": 270076.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-19",
-"trips": 170236.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-20",
-"trips": 125291.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-21",
-"trips": 274251.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-22",
-"trips": 290744.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-23",
-"trips": 292989.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-24",
-"trips": 287638.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-25",
-"trips": 284502.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-26",
-"trips": 165755.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-27",
-"trips": 142312.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-28",
-"trips": 278222.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-29",
-"trips": 288544.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-09-30",
-"trips": 298205.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-10-01",
-"trips": 297227.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-10-02",
-"trips": 303674.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-10-03",
-"trips": 202038.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-10-04",
-"trips": 162379.0
-},
-{
-"mode": "rail_lrt_kj",
-"date": "2026-10-05",
-"trips": 287480.0
-},
-{
-"mode": "rail_lrt_kj",
 "date": "2026-10-06",
 "trips": 296387.0
 },
@@ -280,154 +130,154 @@
 "trips": 177109.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-06",
-"trips": 133323.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-01",
+"trips": 151118.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-07",
-"trips": 221998.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-02",
+"trips": 285597.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-08",
-"trips": 227975.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-03",
+"trips": 301618.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-09",
-"trips": 228195.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-04",
+"trips": 307828.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-10",
-"trips": 226408.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-05",
+"trips": 308354.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-11",
-"trips": 228068.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-06",
+"trips": 297589.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-12",
-"trips": 158837.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-07",
+"trips": 187611.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-13",
-"trips": 135733.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-08",
+"trips": 176721.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-14",
-"trips": 219102.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-09",
+"trips": 149736.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-15",
-"trips": 222017.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-10",
+"trips": 270293.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-16",
-"trips": 134369.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-11",
+"trips": 286831.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-17",
-"trips": 215906.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-12",
+"trips": 288517.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-18",
-"trips": 215265.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-13",
+"trips": 276979.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-19",
-"trips": 145691.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-14",
+"trips": 160236.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-20",
-"trips": 116769.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-15",
+"trips": 141800.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-21",
-"trips": 218679.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-16",
+"trips": 278525.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-22",
-"trips": 224879.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-17",
+"trips": 298694.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-23",
-"trips": 225558.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-18",
+"trips": 301469.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-24",
-"trips": 223739.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-19",
+"trips": 299611.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-25",
-"trips": 224567.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-20",
+"trips": 292783.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-26",
-"trips": 156733.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-21",
+"trips": 180395.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-27",
-"trips": 134730.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-22",
+"trips": 153044.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-28",
-"trips": 220668.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-23",
+"trips": 279132.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-29",
-"trips": 222684.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-24",
+"trips": 293517.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-09-30",
-"trips": 227115.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-25",
+"trips": 296413.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-10-01",
-"trips": 228896.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-26",
+"trips": 282080.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-10-02",
-"trips": 241023.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-27",
+"trips": 284941.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-10-03",
-"trips": 181185.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-28",
+"trips": 174117.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-10-04",
-"trips": 145827.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-29",
+"trips": 150842.0
 },
 {
-"mode": "rail_lrt_ampang",
-"date": "2026-10-05",
-"trips": 227519.0
+"mode": "rail_lrt_kj",
+"date": "2026-11-30",
+"trips": 271218.0
 },
 {
 "mode": "rail_lrt_ampang",
@@ -560,154 +410,154 @@
 "trips": 159283.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-06",
-"trips": 177205.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-01",
+"trips": 149348.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-07",
-"trips": 291296.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-02",
+"trips": 227555.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-08",
-"trips": 304941.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-03",
+"trips": 233142.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-09",
-"trips": 307431.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-04",
+"trips": 290483.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-10",
-"trips": 300612.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-05",
+"trips": 295028.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-11",
-"trips": 298324.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-06",
+"trips": 242850.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-12",
-"trips": 217370.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-07",
+"trips": 180391.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-13",
-"trips": 184865.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-08",
+"trips": 167124.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-14",
-"trips": 286974.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-09",
+"trips": 140492.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-15",
-"trips": 300413.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-10",
+"trips": 211773.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-16",
-"trips": 224232.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-11",
+"trips": 225491.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-17",
-"trips": 289645.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-12",
+"trips": 222961.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-18",
-"trips": 287094.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-13",
+"trips": 220712.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-19",
-"trips": 207096.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-14",
+"trips": 155002.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-20",
-"trips": 160952.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-15",
+"trips": 135349.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-21",
-"trips": 288386.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-16",
+"trips": 222621.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-22",
-"trips": 301020.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-17",
+"trips": 236307.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-23",
-"trips": 304291.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-18",
+"trips": 231449.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-24",
-"trips": 301429.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-19",
+"trips": 265965.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-25",
-"trips": 302625.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-20",
+"trips": 268216.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-26",
-"trips": 216664.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-21",
+"trips": 158230.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-27",
-"trips": 184593.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-22",
+"trips": 140781.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-28",
-"trips": 293742.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-23",
+"trips": 220981.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-29",
-"trips": 301602.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-24",
+"trips": 223944.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-09-30",
-"trips": 308577.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-25",
+"trips": 227718.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-10-01",
-"trips": 308542.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-26",
+"trips": 223159.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-10-02",
-"trips": 323091.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-27",
+"trips": 227820.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-10-03",
-"trips": 247414.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-28",
+"trips": 181507.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-10-04",
-"trips": 195590.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-29",
+"trips": 156186.0
 },
 {
-"mode": "rail_mrt_kajang",
-"date": "2026-10-05",
-"trips": 301007.0
+"mode": "rail_lrt_ampang",
+"date": "2026-11-30",
+"trips": 214758.0
 },
 {
 "mode": "rail_mrt_kajang",
@@ -840,154 +690,154 @@
 "trips": 231488.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-06",
-"trips": 101817.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-01",
+"trips": 203965.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-07",
-"trips": 190682.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-02",
+"trips": 302404.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-08",
-"trips": 196548.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-03",
+"trips": 315998.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-09",
-"trips": 197992.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-04",
+"trips": 324160.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-10",
-"trips": 193770.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-05",
+"trips": 325693.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-11",
-"trips": 193473.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-06",
+"trips": 325788.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-12",
-"trips": 142673.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-07",
+"trips": 259923.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-13",
-"trips": 118262.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-08",
+"trips": 260497.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-14",
-"trips": 191386.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-09",
+"trips": 214406.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-15",
-"trips": 200181.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-10",
+"trips": 294017.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-16",
-"trips": 133124.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-11",
+"trips": 310192.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-17",
-"trips": 193078.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-12",
+"trips": 307734.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-18",
-"trips": 191255.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-13",
+"trips": 301140.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-19",
-"trips": 125377.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-14",
+"trips": 218819.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-20",
-"trips": 95639.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-15",
+"trips": 191285.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-21",
-"trips": 191802.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-16",
+"trips": 292796.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-22",
-"trips": 195629.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-17",
+"trips": 310151.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-23",
-"trips": 198020.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-18",
+"trips": 318597.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-24",
-"trips": 197200.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-19",
+"trips": 314682.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-25",
-"trips": 191114.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-20",
+"trips": 320101.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-26",
-"trips": 120987.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-21",
+"trips": 238996.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-27",
-"trips": 105160.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-22",
+"trips": 199696.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-28",
-"trips": 195489.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-23",
+"trips": 295477.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-29",
-"trips": 199288.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-24",
+"trips": 305628.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-09-30",
-"trips": 201045.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-25",
+"trips": 310820.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-10-01",
-"trips": 200345.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-26",
+"trips": 305948.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-10-02",
-"trips": 209544.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-27",
+"trips": 317828.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-10-03",
-"trips": 145112.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-28",
+"trips": 238892.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-10-04",
-"trips": 113870.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-29",
+"trips": 207478.0
 },
 {
-"mode": "rail_mrt_pjy",
-"date": "2026-10-05",
-"trips": 199996.0
+"mode": "rail_mrt_kajang",
+"date": "2026-11-30",
+"trips": 292086.0
 },
 {
 "mode": "rail_mrt_pjy",
@@ -1120,154 +970,154 @@
 "trips": 122946.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-06",
-"trips": 44043.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-01",
+"trips": 104239.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-07",
-"trips": 58960.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-02",
+"trips": 196672.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-08",
-"trips": 61662.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-03",
+"trips": 203835.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-09",
-"trips": 61594.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-04",
+"trips": 214269.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-10",
-"trips": 60251.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-05",
+"trips": 218961.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-11",
-"trips": 63181.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-06",
+"trips": 199139.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-12",
-"trips": 53525.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-07",
+"trips": 131905.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-13",
-"trips": 45040.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-08",
+"trips": 126054.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-14",
-"trips": 56040.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-09",
+"trips": 108985.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-15",
-"trips": 58335.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-10",
+"trips": 184738.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-16",
-"trips": 44632.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-11",
+"trips": 196621.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-17",
-"trips": 56369.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-12",
+"trips": 194558.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-18",
-"trips": 59122.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-13",
+"trips": 186166.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-19",
-"trips": 51632.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-14",
+"trips": 118607.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-20",
-"trips": 38954.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-15",
+"trips": 105347.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-21",
-"trips": 57327.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-16",
+"trips": 194270.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-22",
-"trips": 58490.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-17",
+"trips": 200274.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-23",
-"trips": 58211.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-18",
+"trips": 202812.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-24",
-"trips": 58722.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-19",
+"trips": 203710.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-25",
-"trips": 65264.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-20",
+"trips": 202356.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-26",
-"trips": 54939.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-21",
+"trips": 126544.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-27",
-"trips": 49095.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-22",
+"trips": 103386.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-28",
-"trips": 57991.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-23",
+"trips": 192619.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-29",
-"trips": 58213.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-24",
+"trips": 196006.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-09-30",
-"trips": 59900.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-25",
+"trips": 198710.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-10-01",
-"trips": 61394.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-26",
+"trips": 195344.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-10-02",
-"trips": 68284.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-27",
+"trips": 197399.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-10-03",
-"trips": 62297.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-28",
+"trips": 126541.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-10-04",
-"trips": 52017.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-29",
+"trips": 109306.0
 },
 {
-"mode": "rail_monorail",
-"date": "2026-10-05",
-"trips": 61797.0
+"mode": "rail_mrt_pjy",
+"date": "2026-11-30",
+"trips": 186956.0
 },
 {
 "mode": "rail_monorail",
@@ -1400,154 +1250,154 @@
 "trips": 54083.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-06",
-"trips": 10239.0
+"mode": "rail_monorail",
+"date": "2026-11-01",
+"trips": 47662.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-07",
-"trips": 22604.0
+"mode": "rail_monorail",
+"date": "2026-11-02",
+"trips": 60586.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-08",
-"trips": 23285.0
+"mode": "rail_monorail",
+"date": "2026-11-03",
+"trips": 62351.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-09",
-"trips": 22994.0
+"mode": "rail_monorail",
+"date": "2026-11-04",
+"trips": 64724.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-10",
-"trips": 22299.0
+"mode": "rail_monorail",
+"date": "2026-11-05",
+"trips": 66980.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-11",
-"trips": 22468.0
+"mode": "rail_monorail",
+"date": "2026-11-06",
+"trips": 68790.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-12",
-"trips": 10742.0
+"mode": "rail_monorail",
+"date": "2026-11-07",
+"trips": 65875.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-13",
-"trips": 10306.0
+"mode": "rail_monorail",
+"date": "2026-11-08",
+"trips": 68380.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-14",
-"trips": 22342.0
+"mode": "rail_monorail",
+"date": "2026-11-09",
+"trips": 51068.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-15",
-"trips": 22001.0
+"mode": "rail_monorail",
+"date": "2026-11-10",
+"trips": 58067.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-16",
-"trips": 10805.0
+"mode": "rail_monorail",
+"date": "2026-11-11",
+"trips": 61348.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-17",
-"trips": 21379.0
+"mode": "rail_monorail",
+"date": "2026-11-12",
+"trips": 60255.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-18",
-"trips": 21356.0
+"mode": "rail_monorail",
+"date": "2026-11-13",
+"trips": 61742.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-19",
-"trips": 10427.0
+"mode": "rail_monorail",
+"date": "2026-11-14",
+"trips": 52155.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-20",
-"trips": 9173.0
+"mode": "rail_monorail",
+"date": "2026-11-15",
+"trips": 45292.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-21",
-"trips": 22506.0
+"mode": "rail_monorail",
+"date": "2026-11-16",
+"trips": 60388.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-22",
-"trips": 22899.0
+"mode": "rail_monorail",
+"date": "2026-11-17",
+"trips": 62646.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-23",
-"trips": 22884.0
+"mode": "rail_monorail",
+"date": "2026-11-18",
+"trips": 65269.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-24",
-"trips": 23025.0
+"mode": "rail_monorail",
+"date": "2026-11-19",
+"trips": 65981.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-25",
-"trips": 23463.0
+"mode": "rail_monorail",
+"date": "2026-11-20",
+"trips": 70277.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-26",
-"trips": 12372.0
+"mode": "rail_monorail",
+"date": "2026-11-21",
+"trips": 57370.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-27",
-"trips": 10901.0
+"mode": "rail_monorail",
+"date": "2026-11-22",
+"trips": 48500.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-28",
-"trips": 23356.0
+"mode": "rail_monorail",
+"date": "2026-11-23",
+"trips": 60584.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-29",
-"trips": 23185.0
+"mode": "rail_monorail",
+"date": "2026-11-24",
+"trips": 60823.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-09-30",
-"trips": 20341.0
+"mode": "rail_monorail",
+"date": "2026-11-25",
+"trips": 60756.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-10-01",
-"trips": 22824.0
+"mode": "rail_monorail",
+"date": "2026-11-26",
+"trips": 60728.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-10-02",
-"trips": 24923.0
+"mode": "rail_monorail",
+"date": "2026-11-27",
+"trips": 66937.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-10-03",
-"trips": 13743.0
+"mode": "rail_monorail",
+"date": "2026-11-28",
+"trips": 58212.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-10-04",
-"trips": 12082.0
+"mode": "rail_monorail",
+"date": "2026-11-29",
+"trips": 53347.0
 },
 {
-"mode": "rail_komuter",
-"date": "2026-10-05",
-"trips": 23668.0
+"mode": "rail_monorail",
+"date": "2026-11-30",
+"trips": 58481.0
 },
 {
 "mode": "rail_komuter",
@@ -1680,154 +1530,154 @@
 "trips": 11737.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-06",
-"trips": 20479.0
+"mode": "rail_komuter",
+"date": "2026-11-01",
+"trips": 10651.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-07",
-"trips": 16298.0
+"mode": "rail_komuter",
+"date": "2026-11-02",
+"trips": 22874.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-08",
-"trips": 14079.0
+"mode": "rail_komuter",
+"date": "2026-11-03",
+"trips": 23559.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-09",
-"trips": 14009.0
+"mode": "rail_komuter",
+"date": "2026-11-04",
+"trips": 22464.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-10",
-"trips": 16093.0
+"mode": "rail_komuter",
+"date": "2026-11-05",
+"trips": 24062.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-11",
-"trips": 19888.0
+"mode": "rail_komuter",
+"date": "2026-11-06",
+"trips": 26707.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-12",
-"trips": 17671.0
+"mode": "rail_komuter",
+"date": "2026-11-07",
+"trips": 14912.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-13",
-"trips": 18701.0
+"mode": "rail_komuter",
+"date": "2026-11-08",
+"trips": 21350.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-14",
-"trips": 16377.0
+"mode": "rail_komuter",
+"date": "2026-11-09",
+"trips": 14870.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-15",
-"trips": 17546.0
+"mode": "rail_komuter",
+"date": "2026-11-10",
+"trips": 22035.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-16",
-"trips": 18789.0
+"mode": "rail_komuter",
+"date": "2026-11-11",
+"trips": 22812.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-17",
-"trips": 17816.0
+"mode": "rail_komuter",
+"date": "2026-11-12",
+"trips": 22807.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-18",
-"trips": 20840.0
+"mode": "rail_komuter",
+"date": "2026-11-13",
+"trips": 21999.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-19",
-"trips": 17600.0
+"mode": "rail_komuter",
+"date": "2026-11-14",
+"trips": 11187.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-20",
-"trips": 18527.0
+"mode": "rail_komuter",
+"date": "2026-11-15",
+"trips": 10637.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-21",
-"trips": 15920.0
+"mode": "rail_komuter",
+"date": "2026-11-16",
+"trips": 23304.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-22",
-"trips": 13617.0
+"mode": "rail_komuter",
+"date": "2026-11-17",
+"trips": 24338.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-23",
-"trips": 13812.0
+"mode": "rail_komuter",
+"date": "2026-11-18",
+"trips": 23978.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-24",
-"trips": 16796.0
+"mode": "rail_komuter",
+"date": "2026-11-19",
+"trips": 22801.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-25",
-"trips": 20451.0
+"mode": "rail_komuter",
+"date": "2026-11-20",
+"trips": 22779.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-26",
-"trips": 17678.0
+"mode": "rail_komuter",
+"date": "2026-11-21",
+"trips": 12119.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-27",
-"trips": 18621.0
+"mode": "rail_komuter",
+"date": "2026-11-22",
+"trips": 11481.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-28",
-"trips": 16039.0
+"mode": "rail_komuter",
+"date": "2026-11-23",
+"trips": 22911.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-29",
-"trips": 13505.0
+"mode": "rail_komuter",
+"date": "2026-11-24",
+"trips": 23574.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-09-30",
-"trips": 14124.0
+"mode": "rail_komuter",
+"date": "2026-11-25",
+"trips": 23112.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-10-01",
-"trips": 18937.0
+"mode": "rail_komuter",
+"date": "2026-11-26",
+"trips": 24005.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-10-02",
-"trips": 23757.0
+"mode": "rail_komuter",
+"date": "2026-11-27",
+"trips": 23605.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-10-03",
-"trips": 19886.0
+"mode": "rail_komuter",
+"date": "2026-11-28",
+"trips": 12509.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-10-04",
-"trips": 21525.0
+"mode": "rail_komuter",
+"date": "2026-11-29",
+"trips": 11744.0
 },
 {
-"mode": "rail_komuter_utara",
-"date": "2026-10-05",
-"trips": 16834.0
+"mode": "rail_komuter",
+"date": "2026-11-30",
+"trips": 22619.0
 },
 {
 "mode": "rail_komuter_utara",
@@ -1960,154 +1810,154 @@
 "trips": 18528.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-06",
-"trips": 24025.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-01",
+"trips": 19637.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-07",
-"trips": 16530.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-02",
+"trips": 17149.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-08",
-"trips": 13909.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-03",
+"trips": 15072.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-09",
-"trips": 14031.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-04",
+"trips": 14978.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-10",
-"trips": 16126.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-05",
+"trips": 22899.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-11",
-"trips": 19583.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-06",
+"trips": 26385.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-12",
-"trips": 19006.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-07",
+"trips": 21250.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-13",
-"trips": 20206.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-08",
+"trips": 22737.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-14",
-"trips": 16063.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-09",
+"trips": 25452.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-15",
-"trips": 16248.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-10",
+"trips": 20088.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-16",
-"trips": 17295.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-11",
+"trips": 16539.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-17",
-"trips": 15844.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-12",
+"trips": 17053.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-18",
-"trips": 19547.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-13",
+"trips": 20147.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-19",
-"trips": 18752.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-14",
+"trips": 19375.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-20",
-"trips": 20335.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-15",
+"trips": 19667.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-21",
-"trips": 16434.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-16",
+"trips": 17360.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-22",
-"trips": 13815.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-17",
+"trips": 14631.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-23",
-"trips": 13957.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-18",
+"trips": 14066.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-24",
-"trips": 16763.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-19",
+"trips": 17910.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-25",
-"trips": 20998.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-20",
+"trips": 20314.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-26",
-"trips": 20264.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-21",
+"trips": 18602.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-27",
-"trips": 22072.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-22",
+"trips": 19233.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-28",
-"trips": 16452.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-23",
+"trips": 16239.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-29",
-"trips": 13612.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-24",
+"trips": 13803.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-09-30",
-"trips": 13746.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-25",
+"trips": 14003.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-10-01",
-"trips": 16088.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-26",
+"trips": 18181.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-10-02",
-"trips": 20575.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-27",
+"trips": 21443.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-10-03",
-"trips": 19857.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-28",
+"trips": 19662.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-10-04",
-"trips": 21576.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-29",
+"trips": 20407.0
 },
 {
-"mode": "rail_ets",
-"date": "2026-10-05",
-"trips": 16624.0
+"mode": "rail_komuter_utara",
+"date": "2026-11-30",
+"trips": 17088.0
 },
 {
 "mode": "rail_ets",
@@ -2240,154 +2090,154 @@
 "trips": 18507.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-06",
-"trips": 4074.0
+"mode": "rail_ets",
+"date": "2026-11-01",
+"trips": 20812.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-07",
-"trips": 2217.0
+"mode": "rail_ets",
+"date": "2026-11-02",
+"trips": 16038.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-08",
-"trips": 2013.0
+"mode": "rail_ets",
+"date": "2026-11-03",
+"trips": 13763.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-09",
-"trips": 2139.0
+"mode": "rail_ets",
+"date": "2026-11-04",
+"trips": 16283.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-10",
-"trips": 2466.0
+"mode": "rail_ets",
+"date": "2026-11-05",
+"trips": 21524.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-11",
-"trips": 3343.0
+"mode": "rail_ets",
+"date": "2026-11-06",
+"trips": 24071.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-12",
-"trips": 4110.0
+"mode": "rail_ets",
+"date": "2026-11-07",
+"trips": 22345.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-13",
-"trips": 3632.0
+"mode": "rail_ets",
+"date": "2026-11-08",
+"trips": 21750.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-14",
-"trips": 1877.0
+"mode": "rail_ets",
+"date": "2026-11-09",
+"trips": 24768.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-15",
-"trips": 2183.0
+"mode": "rail_ets",
+"date": "2026-11-10",
+"trips": 19567.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-16",
-"trips": 4315.0
+"mode": "rail_ets",
+"date": "2026-11-11",
+"trips": 16760.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-17",
-"trips": 2765.0
+"mode": "rail_ets",
+"date": "2026-11-12",
+"trips": 16580.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-18",
-"trips": 3580.0
+"mode": "rail_ets",
+"date": "2026-11-13",
+"trips": 19501.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-19",
-"trips": 4028.0
+"mode": "rail_ets",
+"date": "2026-11-14",
+"trips": 19912.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-20",
-"trips": 3451.0
+"mode": "rail_ets",
+"date": "2026-11-15",
+"trips": 20430.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-21",
-"trips": 1750.0
+"mode": "rail_ets",
+"date": "2026-11-16",
+"trips": 16637.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-22",
-"trips": 1584.0
+"mode": "rail_ets",
+"date": "2026-11-17",
+"trips": 13876.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-23",
-"trips": 1838.0
+"mode": "rail_ets",
+"date": "2026-11-18",
+"trips": 14912.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-24",
-"trips": 2762.0
+"mode": "rail_ets",
+"date": "2026-11-19",
+"trips": 15184.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-25",
-"trips": 3339.0
+"mode": "rail_ets",
+"date": "2026-11-20",
+"trips": 19852.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-26",
-"trips": 4003.0
+"mode": "rail_ets",
+"date": "2026-11-21",
+"trips": 19303.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-27",
-"trips": 3197.0
+"mode": "rail_ets",
+"date": "2026-11-22",
+"trips": 20267.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-28",
-"trips": 3611.0
+"mode": "rail_ets",
+"date": "2026-11-23",
+"trips": 16451.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-29",
-"trips": 3242.0
+"mode": "rail_ets",
+"date": "2026-11-24",
+"trips": 13744.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-09-30",
-"trips": 3343.0
+"mode": "rail_ets",
+"date": "2026-11-25",
+"trips": 14600.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-10-01",
-"trips": 3290.0
+"mode": "rail_ets",
+"date": "2026-11-26",
+"trips": 16787.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-10-02",
-"trips": 3716.0
+"mode": "rail_ets",
+"date": "2026-11-27",
+"trips": 20506.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-10-03",
-"trips": 4136.0
+"mode": "rail_ets",
+"date": "2026-11-28",
+"trips": 19782.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-10-04",
-"trips": 3418.0
+"mode": "rail_ets",
+"date": "2026-11-29",
+"trips": 21562.0
 },
 {
-"mode": "rail_intercity",
-"date": "2026-10-05",
-"trips": 1923.0
+"mode": "rail_ets",
+"date": "2026-11-30",
+"trips": 16996.0
 },
 {
 "mode": "rail_intercity",
@@ -2520,154 +2370,154 @@
 "trips": 4282.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-06",
-"trips": 7817.0
+"mode": "rail_intercity",
+"date": "2026-11-01",
+"trips": 3217.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-07",
-"trips": 8727.0
+"mode": "rail_intercity",
+"date": "2026-11-02",
+"trips": 2234.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-08",
-"trips": 9230.0
+"mode": "rail_intercity",
+"date": "2026-11-03",
+"trips": 1688.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-09",
-"trips": 9565.0
+"mode": "rail_intercity",
+"date": "2026-11-04",
+"trips": 1806.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-10",
-"trips": 9102.0
+"mode": "rail_intercity",
+"date": "2026-11-05",
+"trips": 3216.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-11",
-"trips": 9836.0
+"mode": "rail_intercity",
+"date": "2026-11-06",
+"trips": 4948.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-12",
-"trips": 8403.0
+"mode": "rail_intercity",
+"date": "2026-11-07",
+"trips": 5334.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-13",
-"trips": 7061.0
+"mode": "rail_intercity",
+"date": "2026-11-08",
+"trips": 5219.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-14",
-"trips": 8507.0
+"mode": "rail_intercity",
+"date": "2026-11-09",
+"trips": 5164.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-15",
-"trips": 8634.0
+"mode": "rail_intercity",
+"date": "2026-11-10",
+"trips": 2724.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-16",
-"trips": 8982.0
+"mode": "rail_intercity",
+"date": "2026-11-11",
+"trips": 2593.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-17",
-"trips": 8515.0
+"mode": "rail_intercity",
+"date": "2026-11-12",
+"trips": 2864.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-18",
-"trips": 9708.0
+"mode": "rail_intercity",
+"date": "2026-11-13",
+"trips": 3223.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-19",
-"trips": 8453.0
+"mode": "rail_intercity",
+"date": "2026-11-14",
+"trips": 3724.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-20",
-"trips": 7057.0
+"mode": "rail_intercity",
+"date": "2026-11-15",
+"trips": 3244.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-21",
-"trips": 8365.0
+"mode": "rail_intercity",
+"date": "2026-11-16",
+"trips": 1868.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-22",
-"trips": 8349.0
+"mode": "rail_intercity",
+"date": "2026-11-17",
+"trips": 1490.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-23",
-"trips": 8354.0
+"mode": "rail_intercity",
+"date": "2026-11-18",
+"trips": 1626.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-24",
-"trips": 8353.0
+"mode": "rail_intercity",
+"date": "2026-11-19",
+"trips": 2480.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-25",
-"trips": 9499.0
+"mode": "rail_intercity",
+"date": "2026-11-20",
+"trips": 2666.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-26",
-"trips": 8492.0
+"mode": "rail_intercity",
+"date": "2026-11-21",
+"trips": 3172.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-27",
-"trips": 6990.0
+"mode": "rail_intercity",
+"date": "2026-11-22",
+"trips": 2563.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-28",
-"trips": 8306.0
+"mode": "rail_intercity",
+"date": "2026-11-23",
+"trips": 1828.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-29",
-"trips": 8391.0
+"mode": "rail_intercity",
+"date": "2026-11-24",
+"trips": 1454.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-09-30",
-"trips": 8449.0
+"mode": "rail_intercity",
+"date": "2026-11-25",
+"trips": 1428.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-10-01",
-"trips": 8851.0
+"mode": "rail_intercity",
+"date": "2026-11-26",
+"trips": 2894.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-10-02",
-"trips": 9724.0
+"mode": "rail_intercity",
+"date": "2026-11-27",
+"trips": 2668.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-10-03",
-"trips": 8479.0
+"mode": "rail_intercity",
+"date": "2026-11-28",
+"trips": 3532.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-10-04",
-"trips": 7060.0
+"mode": "rail_intercity",
+"date": "2026-11-29",
+"trips": 3506.0
 },
 {
-"mode": "rail_tebrau",
-"date": "2026-10-05",
-"trips": 8221.0
+"mode": "rail_intercity",
+"date": "2026-11-30",
+"trips": 1709.0
 },
 {
 "mode": "rail_tebrau",
@@ -2800,154 +2650,154 @@
 "trips": 8443.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-06",
-"trips": 178487.0
+"mode": "rail_tebrau",
+"date": "2026-11-01",
+"trips": 6994.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-07",
-"trips": 238522.0
+"mode": "rail_tebrau",
+"date": "2026-11-02",
+"trips": 8593.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-08",
-"trips": 244812.0
+"mode": "rail_tebrau",
+"date": "2026-11-03",
+"trips": 8336.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-09",
-"trips": 242796.0
+"mode": "rail_tebrau",
+"date": "2026-11-04",
+"trips": 8752.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-10",
-"trips": 242172.0
+"mode": "rail_tebrau",
+"date": "2026-11-05",
+"trips": 9555.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-11",
-"trips": 236950.0
+"mode": "rail_tebrau",
+"date": "2026-11-06",
+"trips": 9602.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-12",
-"trips": 159542.0
+"mode": "rail_tebrau",
+"date": "2026-11-07",
+"trips": 9121.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-13",
-"trips": 142624.0
+"mode": "rail_tebrau",
+"date": "2026-11-08",
+"trips": 8194.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-14",
-"trips": 234126.0
+"mode": "rail_tebrau",
+"date": "2026-11-09",
+"trips": 7427.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-15",
-"trips": 240268.0
+"mode": "rail_tebrau",
+"date": "2026-11-10",
+"trips": 8727.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-16",
-"trips": 134934.0
+"mode": "rail_tebrau",
+"date": "2026-11-11",
+"trips": 8696.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-17",
-"trips": 234030.0
+"mode": "rail_tebrau",
+"date": "2026-11-12",
+"trips": 8500.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-18",
-"trips": 224365.0
+"mode": "rail_tebrau",
+"date": "2026-11-13",
+"trips": 9542.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-19",
-"trips": 144525.0
+"mode": "rail_tebrau",
+"date": "2026-11-14",
+"trips": 8452.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-20",
-"trips": 122425.0
+"mode": "rail_tebrau",
+"date": "2026-11-15",
+"trips": 7104.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-21",
-"trips": 228370.0
+"mode": "rail_tebrau",
+"date": "2026-11-16",
+"trips": 8497.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-22",
-"trips": 232876.0
+"mode": "rail_tebrau",
+"date": "2026-11-17",
+"trips": 8582.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-23",
-"trips": 239279.0
+"mode": "rail_tebrau",
+"date": "2026-11-18",
+"trips": 8875.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-24",
-"trips": 236019.0
+"mode": "rail_tebrau",
+"date": "2026-11-19",
+"trips": 8657.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-25",
-"trips": 232512.0
+"mode": "rail_tebrau",
+"date": "2026-11-20",
+"trips": 9566.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-26",
-"trips": 153851.0
+"mode": "rail_tebrau",
+"date": "2026-11-21",
+"trips": 8575.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-27",
-"trips": 136880.0
+"mode": "rail_tebrau",
+"date": "2026-11-22",
+"trips": 7289.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-28",
-"trips": 242427.0
+"mode": "rail_tebrau",
+"date": "2026-11-23",
+"trips": 8546.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-29",
-"trips": 244284.0
+"mode": "rail_tebrau",
+"date": "2026-11-24",
+"trips": 8858.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-09-30",
-"trips": 246604.0
+"mode": "rail_tebrau",
+"date": "2026-11-25",
+"trips": 9068.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-10-01",
-"trips": 249755.0
+"mode": "rail_tebrau",
+"date": "2026-11-26",
+"trips": 8961.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-10-02",
-"trips": 346109.0
+"mode": "rail_tebrau",
+"date": "2026-11-27",
+"trips": 9799.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-10-03",
-"trips": 306182.0
+"mode": "rail_tebrau",
+"date": "2026-11-28",
+"trips": 8705.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-10-04",
-"trips": 276160.0
+"mode": "rail_tebrau",
+"date": "2026-11-29",
+"trips": 7512.0
 },
 {
-"mode": "bus_rkl",
-"date": "2026-10-05",
-"trips": 252263.0
+"mode": "rail_tebrau",
+"date": "2026-11-30",
+"trips": 8644.0
 },
 {
 "mode": "bus_rkl",
@@ -3080,154 +2930,154 @@
 "trips": 190358.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-06",
-"trips": 44173.0
+"mode": "bus_rkl",
+"date": "2026-11-01",
+"trips": 188965.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-07",
-"trips": 47492.0
+"mode": "bus_rkl",
+"date": "2026-11-02",
+"trips": 242737.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-08",
-"trips": 47306.0
+"mode": "bus_rkl",
+"date": "2026-11-03",
+"trips": 251543.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-09",
-"trips": 48850.0
+"mode": "bus_rkl",
+"date": "2026-11-04",
+"trips": 250868.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-10",
-"trips": 46423.0
+"mode": "bus_rkl",
+"date": "2026-11-05",
+"trips": 248178.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-11",
-"trips": 48673.0
+"mode": "bus_rkl",
+"date": "2026-11-06",
+"trips": 242858.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-12",
-"trips": 42053.0
+"mode": "bus_rkl",
+"date": "2026-11-07",
+"trips": 167785.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-13",
-"trips": 44361.0
+"mode": "bus_rkl",
+"date": "2026-11-08",
+"trips": 159467.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-14",
-"trips": 47454.0
+"mode": "bus_rkl",
+"date": "2026-11-09",
+"trips": 138054.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-15",
-"trips": 49257.0
+"mode": "bus_rkl",
+"date": "2026-11-10",
+"trips": 224812.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-16",
-"trips": 43276.0
+"mode": "bus_rkl",
+"date": "2026-11-11",
+"trips": 241913.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-17",
-"trips": 47663.0
+"mode": "bus_rkl",
+"date": "2026-11-12",
+"trips": 243219.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-18",
-"trips": 46041.0
+"mode": "bus_rkl",
+"date": "2026-11-13",
+"trips": 231918.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-19",
-"trips": 41589.0
+"mode": "bus_rkl",
+"date": "2026-11-14",
+"trips": 154953.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-20",
-"trips": 38684.0
+"mode": "bus_rkl",
+"date": "2026-11-15",
+"trips": 147079.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-21",
-"trips": 48357.0
+"mode": "bus_rkl",
+"date": "2026-11-16",
+"trips": 238959.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-22",
-"trips": 47073.0
+"mode": "bus_rkl",
+"date": "2026-11-17",
+"trips": 239711.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-23",
-"trips": 48365.0
+"mode": "bus_rkl",
+"date": "2026-11-18",
+"trips": 247677.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-24",
-"trips": 48418.0
+"mode": "bus_rkl",
+"date": "2026-11-19",
+"trips": 242338.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-25",
-"trips": 48670.0
+"mode": "bus_rkl",
+"date": "2026-11-20",
+"trips": 238638.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-26",
-"trips": 42328.0
+"mode": "bus_rkl",
+"date": "2026-11-21",
+"trips": 161115.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-27",
-"trips": 43372.0
+"mode": "bus_rkl",
+"date": "2026-11-22",
+"trips": 146775.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-28",
-"trips": 48728.0
+"mode": "bus_rkl",
+"date": "2026-11-23",
+"trips": 241149.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-29",
-"trips": 48138.0
+"mode": "bus_rkl",
+"date": "2026-11-24",
+"trips": 244376.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-09-30",
-"trips": 47871.0
+"mode": "bus_rkl",
+"date": "2026-11-25",
+"trips": 247945.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-10-01",
-"trips": 51159.0
+"mode": "bus_rkl",
+"date": "2026-11-26",
+"trips": 244022.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-10-02",
-"trips": 52591.0
+"mode": "bus_rkl",
+"date": "2026-11-27",
+"trips": 235899.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-10-03",
-"trips": 47443.0
+"mode": "bus_rkl",
+"date": "2026-11-28",
+"trips": 160596.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-10-04",
-"trips": 44742.0
+"mode": "bus_rkl",
+"date": "2026-11-29",
+"trips": 146964.0
 },
 {
-"mode": "bus_rpn",
-"date": "2026-10-05",
-"trips": 51338.0
+"mode": "bus_rkl",
+"date": "2026-11-30",
+"trips": 227392.0
 },
 {
 "mode": "bus_rpn",
@@ -3358,5 +3208,155 @@
 "mode": "bus_rpn",
 "date": "2026-10-31",
 "trips": 45713.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-01",
+"trips": 44431.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-02",
+"trips": 48101.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-03",
+"trips": 49214.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-04",
+"trips": 49655.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-05",
+"trips": 49513.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-06",
+"trips": 49046.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-07",
+"trips": 45921.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-08",
+"trips": 48818.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-09",
+"trips": 43093.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-10",
+"trips": 46425.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-11",
+"trips": 51832.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-12",
+"trips": 48819.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-13",
+"trips": 50421.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-14",
+"trips": 42239.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-15",
+"trips": 41637.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-16",
+"trips": 47189.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-17",
+"trips": 47060.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-18",
+"trips": 48015.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-19",
+"trips": 46724.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-20",
+"trips": 51745.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-21",
+"trips": 42792.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-22",
+"trips": 44186.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-23",
+"trips": 46950.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-24",
+"trips": 46544.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-25",
+"trips": 47133.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-26",
+"trips": 45640.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-27",
+"trips": 50047.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-28",
+"trips": 45366.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-29",
+"trips": 43636.0
+},
+{
+"mode": "bus_rpn",
+"date": "2026-11-30",
+"trips": 47966.0
 }
 ]

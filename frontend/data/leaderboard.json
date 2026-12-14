@@ -2,46 +2,46 @@
 {
 "model": "lgbm",
 "n": 4368,
-"mae": 5058.5977,
-"wape": 0.0481,
-"bias": 0.0075,
-"mase": 0.7462,
+"mae": 5179.0237,
+"wape": 0.0492,
+"bias": 0.009,
+"mase": 0.7772,
 "label": "LightGBM"
 },
 {
 "model": "lgbm_nohol",
 "n": 4368,
-"mae": 7204.7109,
-"wape": 0.0686,
-"bias": 0.0178,
-"mase": 0.9231,
+"mae": 7592.0412,
+"wape": 0.0721,
+"bias": 0.0197,
+"mase": 0.9728,
 "label": "LightGBM, no calendar"
 },
 {
 "model": "weekday_mean",
 "n": 4368,
-"mae": 8985.3614,
-"wape": 0.0855,
-"bias": -0.0032,
-"mase": 1.1297,
+"mae": 9046.8589,
+"wape": 0.0859,
+"bias": -0.0016,
+"mase": 1.1597,
 "label": "Weekday mean"
 },
 {
 "model": "ets",
 "n": 4368,
-"mae": 9676.5577,
-"wape": 0.0921,
-"bias": -0.0159,
-"mase": 1.1431,
+"mae": 9868.8472,
+"wape": 0.0937,
+"bias": -0.0074,
+"mase": 1.2102,
 "label": "ETS"
 },
 {
 "model": "seasonal_naive",
 "n": 4368,
-"mae": 10243.2985,
-"wape": 0.0975,
-"bias": -0.0086,
-"mase": 1.2573,
+"mae": 10589.6401,
+"wape": 0.1006,
+"bias": -0.0095,
+"mase": 1.3191,
 "label": "Seasonal naive"
 }
 ]
